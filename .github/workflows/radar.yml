@@ -1,0 +1,46 @@
+name: Job radar cycle
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode: sweep, watch or journal"
+        required: false
+        default: "sweep"
+
+permissions:
+  contents: write
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run LinkedIn sweep
+        if: github.event_name == 'schedule' || inputs.mode == 'sweep'
+        env:
+          RADAR_ALERT_WEBHOOK: ${{ secrets.RADAR_ALERT_WEBHOOK }}
+        run: python3 radar.py sweep --source linkedin --max-results 5 --no-commit
+      - name: Run employer watchlist
+        if: github.event_name == 'schedule' || inputs.mode == 'watch'
+        env:
+          RADAR_ALERT_WEBHOOK: ${{ secrets.RADAR_ALERT_WEBHOOK }}
+        run: python3 radar.py watch --all --no-commit
+      - name: Regenerate journal
+        run: python3 radar.py journal --no-commit
+      - name: Commit journal and data
+        run: |
+          git config user.name "Job Radar"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Scheduled cycle: update verified jobs and journal $(date -u +%Y-%m-%d)"
+            git push
+          fi
