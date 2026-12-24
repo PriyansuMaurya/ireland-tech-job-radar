@@ -16,14 +16,14 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 
 | Metric | Value |
 | --- | --- |
-| Last cycle | 2026-12-24T18:27:48Z |
+| Last cycle | 2026-12-24T23:25:22Z |
 | Journal date | 2026-12-24 |
-| Verified unique jobs (new to this repo) | 29 |
-| Strong open jobs | 6 |
-| Rejected false positives | 48 |
-| Candidate attempts | 315 |
+| Verified unique jobs (new to this repo) | 35 |
+| Strong open jobs | 8 |
+| Rejected false positives | 78 |
+| Candidate attempts | 438 |
 | Seed roles loaded | 353 |
-| Runs logged | 10 |
+| Runs logged | 12 |
 
 ## Commands
 
@@ -151,10 +151,10 @@ Rank tiers:
 | 0.899 | 1 | Dun & Bradstreet | Associate Software Engineer (R-20349) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0 | https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0/apply |
 | 0.915 | 1 | Dun & Bradstreet | Associate AI Software Engineer (R-20368) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349 | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349/apply |
 | 0.899 | 1 | Dun & Bradstreet | Associate Data Engineer (R-20378) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961 | https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961/apply |
+| 0.934 | 1 | McKesson | Associate Software Engineer, Incentives | Cork, IE | Hybrid | 0-2 years (entry or graduate targeted) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/associate-software-engineer-incentives-at-mckesson-4506166336 | https://ie.linkedin.com/jobs/view/associate-software-engineer-incentives-at-mckesson-4506166336 |
 | 0.909 | 1 | Demonware | 2027 Summer Co-Ops - Software Development - Demonware (Dublin) | Dublin, Ireland | Onsite | Graduate or entry level (description) | Internship | 2026-12-23 | Sponsorship possible or unclear | Workday | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 |
 | 0.847 | 1 | Aptiv | Enterprise Architect Analyst | Dublin 2, IE | Onsite | Graduate or entry level (description) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/enterprise-architect-analyst-at-aptiv-4481591526 | https://ie.linkedin.com/jobs/view/enterprise-architect-analyst-at-aptiv-4481591526 |
-| 0.729 | 4 | TikTok | Site Reliability Engineer - Cloud Infrastructure | Dublin, IE | Onsite | Not stated | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/site-reliability-engineer-cloud-infrastructure-at-tiktok-4505204767 | https://ie.linkedin.com/jobs/view/site-reliability-engineer-cloud-infrastructure-at-tiktok-4505204767 |
-| 0.729 | 4 | EPRI | Energy Systems - Software & Data Platform Engineer | Dublin, IE | Hybrid | Not stated | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/energy-systems-software-data-platform-engineer-at-epri-4496969706 | https://ie.linkedin.com/jobs/view/energy-systems-software-data-platform-engineer-at-epri-4496969706 |
+| 0.835 | 2 | NNIT | POMS MES Engineer | Dublin, IE | Onsite | Graduate or entry level (description) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/poms-mes-engineer-at-nnit-4488228877 | https://ie.linkedin.com/jobs/view/poms-mes-engineer-at-nnit-4488228877 |
 
 ## Repo layout
 

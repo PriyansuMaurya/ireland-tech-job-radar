@@ -130,42 +130,64 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Viatel | Telecoms and cloud | 2 | - | no | https://www.viatel.ie/careers | Dublin, Cork | seed | 2026-12-24 |
 | Wayflyer | Fintech | 2 | - | no | https://www.wayflyer.com/careers | Dublin | seed | 2026-12-24 |
 | ASML | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| AXA MPS Financial DAC | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | AXIS (AXIS Capital) | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Abbott | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Acuity | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
+| Alignerr | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Amazon Web Services (AWS) | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Anduril Industries | Defense technology | 3 | greenhouse | yes | https://www.anduril.com/careers | Dublin | Greenhouse | 2026-12-24 |
+| Anord Mardix | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Aptiv | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Archer Recruitment | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Ashby | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Astreya | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Atlas Copco Group | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| BNY | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Bentley Systems | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Blacknight | Hosting and domains | 3 | - | no | https://www.blacknight.com/careers | Carlow | seed | 2026-12-24 |
 | CSC | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Camunda | discovered employer | 3 | - | no |  | Galway | LinkedIn | 2026-12-24 |
 | Canonical | discovered employer | 3 | greenhouse | yes | https://canonical.com/careers | Remote EMEA | LinkedIn | 2026-12-24 |
 | Cognizant | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Cpl | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Currys plc | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Demonware | discovered employer | 3 | workday | yes | https://careers.activision.com | Dublin | LinkedIn | 2026-12-24 |
 | Dexcom Ireland - Athenry | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | EPRI | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Ekco | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Foxit | discovered employer | 3 | lever | yes | https://jobs.lever.co/foxitsoftware | Dublin | Lever | 2026-12-24 |
 | GRUNDFOS | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Impact Engineering | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Indra Group UK & Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Integrity360 | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | JPMorganChase | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Johnson Controls | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Kirby Group Engineering | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Logitech | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | MEG Support Tools | Healthcare software | 3 | - | no | https://www.megsupporttools.com/careers | Dublin | seed | 2026-12-24 |
 | Marsh | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| McKesson | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
 | Morgan McKinley | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| NETGEAR | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| NNIT | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | NetApp | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
 | Northern Trust | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | PM Group | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | PartnerRe | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Payward | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Ponsse | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Quora | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Realta | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| SEI | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | SLB | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | South East Energy Agency | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | TELUS Digital | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| TOMRA | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Takeda | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Tate | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Teleflex | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Telnyx | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | TikTok | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Two Wombats | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Viatris | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
@@ -173,7 +195,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
 | mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 168. Verified ATS boards: 29.
+Total employers: 190. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -220,3 +242,25 @@ Total employers: 168. Verified ATS boards: 29.
 | 2026-12-24 | GRUNDFOS | LinkedIn | unknown |
 | 2026-12-24 | Kirby Group Engineering | LinkedIn | unknown |
 | 2026-12-24 | Takeda | LinkedIn | unknown |
+| 2026-12-24 | Cpl | LinkedIn | unknown |
+| 2026-12-24 | BNY | LinkedIn | unknown |
+| 2026-12-24 | McKesson | LinkedIn | unknown |
+| 2026-12-24 | SEI | LinkedIn | unknown |
+| 2026-12-24 | Payward | LinkedIn | unknown |
+| 2026-12-24 | NNIT | LinkedIn | unknown |
+| 2026-12-24 | AXA MPS Financial DAC | LinkedIn | unknown |
+| 2026-12-24 | Ekco | LinkedIn | unknown |
+| 2026-12-24 | Astreya | LinkedIn | unknown |
+| 2026-12-24 | Amazon Web Services (AWS) | LinkedIn | unknown |
+| 2026-12-24 | NETGEAR | LinkedIn | unknown |
+| 2026-12-24 | Teleflex | LinkedIn | unknown |
+| 2026-12-24 | Abbott | LinkedIn | unknown |
+| 2026-12-24 | Anord Mardix | LinkedIn | unknown |
+| 2026-12-24 | Impact Engineering | LinkedIn | unknown |
+| 2026-12-24 | Camunda | LinkedIn | unknown |
+| 2026-12-24 | Telnyx | LinkedIn | unknown |
+| 2026-12-24 | Ashby | LinkedIn | unknown |
+| 2026-12-24 | TOMRA | LinkedIn | unknown |
+| 2026-12-24 | Ponsse | LinkedIn | unknown |
+| 2026-12-24 | Johnson Controls | LinkedIn | unknown |
+| 2026-12-24 | Alignerr | LinkedIn | unknown |
