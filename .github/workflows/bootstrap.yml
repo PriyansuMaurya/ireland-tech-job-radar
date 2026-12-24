@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download prepared repository bundle
         run: |
-          curl -fsSL -A "Mozilla/5.0" "https://tmpfiles.org/dl/wUAemWVr89Zf/ireland-tech-job-radar.tar.gz" -o /tmp/repo.tar.gz
+          curl -fsSL -A "Mozilla/5.0" "https://tmpfiles.org/dl/1798080408.1f90603e284620e4/wUAemWVr89Zf/ireland-tech-job-radar.tar.gz" -o /tmp/repo.tar.gz
           tar -xzf /tmp/repo.tar.gz -C .
       - name: Commit prepared files
         run: |
