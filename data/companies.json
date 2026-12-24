@@ -824,7 +824,10 @@
       "domain": "qualcomm.com",
       "tier": 1,
       "category": "Semiconductors",
-      "ats": null,
+      "ats": {
+        "type": "eightfold",
+        "host": "qualcomm.eightfold.ai"
+      },
       "ats_verified": false,
       "careers_url": "https://careers.qualcomm.com",
       "locations": [
@@ -834,7 +837,7 @@
       "discovered_via": "seed",
       "needs_discovery": true,
       "active": true,
-      "notes": "Needs ATS or careers page discovery.",
+      "notes": "Qualcomm careers uses Eightfold job IDs. Direct job pages are readable with JSON-LD.",
       "jobs_seen": 0,
       "last_seen_in_jobs": "2026-12-24"
     },
@@ -2480,14 +2483,17 @@
     {
       "name": "Canonical",
       "aliases": [],
-      "domain": "",
+      "domain": "canonical.com",
       "tier": 3,
       "category": "discovered employer",
-      "ats": null,
-      "ats_verified": false,
-      "careers_url": "",
+      "ats": {
+        "type": "greenhouse",
+        "token": "canonical"
+      },
+      "ats_verified": true,
+      "careers_url": "https://canonical.com/careers",
       "locations": [
-        "Dublin"
+        "Remote EMEA"
       ],
       "discovered_at": "2026-12-24",
       "discovered_via": "LinkedIn",
@@ -2527,36 +2533,138 @@
     {
       "name": "eBay",
       "aliases": [],
-      "domain": "",
+      "domain": "ebay.com",
       "tier": 3,
       "category": "discovered employer",
-      "ats": null,
+      "ats": {
+        "type": "workday",
+        "host": "ebay.wd5.myworkdayjobs.com",
+        "tenant": "ebay",
+        "site": "apply"
+      },
       "ats_verified": false,
-      "careers_url": "",
+      "careers_url": "https://careers.ebayinc.com",
       "locations": [
         "Dublin"
       ],
       "discovered_at": "2026-12-24",
       "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Workday returns 429 from this VM. Original job pages at jobs.ebayinc.com can be read with read_url."
+    },
+    {
+      "name": "Demonware",
+      "aliases": [
+        "Activision",
+        "Activision Blizzard"
+      ],
+      "domain": "demonware.net",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": {
+        "type": "workday",
+        "host": "xboxgaming.wd1.myworkdayjobs.com",
+        "tenant": "xboxgaming",
+        "site": "External"
+      },
+      "ats_verified": true,
+      "careers_url": "https://careers.activision.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Demonware is an Activision studio. Workday board site External."
+    },
+    {
+      "name": "Whippy",
+      "aliases": [],
+      "domain": "whippy.ai",
+      "tier": 3,
+      "category": "AI communications platform",
+      "ats": {
+        "type": "ashby",
+        "token": "whippy"
+      },
+      "ats_verified": true,
+      "careers_url": "https://jobs.ashbyhq.com/whippy",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "Ashby",
       "needs_discovery": true,
       "active": true
     },
     {
-      "name": "Demonware",
-      "aliases": [],
-      "domain": "",
+      "name": "Anduril Industries",
+      "aliases": [
+        "Anduril"
+      ],
+      "domain": "anduril.com",
       "tier": 3,
-      "category": "discovered employer",
-      "ats": null,
-      "ats_verified": false,
-      "careers_url": "",
+      "category": "Defense technology",
+      "ats": {
+        "type": "greenhouse",
+        "token": "andurilindustries"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.anduril.com/careers",
       "locations": [
         "Dublin"
       ],
       "discovered_at": "2026-12-24",
-      "discovered_via": "LinkedIn",
+      "discovered_via": "Greenhouse",
       "needs_discovery": true,
       "active": true
+    },
+    {
+      "name": "mthree",
+      "aliases": [
+        "mthree Recruiting Portal"
+      ],
+      "domain": "mthree.com",
+      "tier": 3,
+      "category": "Graduate training and placement",
+      "ats": {
+        "type": "greenhouse",
+        "token": "mthreerecruitingportal"
+      },
+      "ats_verified": true,
+      "careers_url": "https://job-boards.greenhouse.io/mthreerecruitingportal",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "Greenhouse",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Foxit",
+      "aliases": [
+        "Foxit Software"
+      ],
+      "domain": "foxit.com",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": {
+        "type": "lever",
+        "token": "foxitsoftware"
+      },
+      "ats_verified": true,
+      "careers_url": "https://jobs.lever.co/foxitsoftware",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "Lever",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Lever board API lists six other roles. Dublin Software Development Engineer is unlisted on the API but readable on its Lever page with read_url; direct requests return 404."
     }
   ]
 }

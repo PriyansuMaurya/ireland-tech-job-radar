@@ -47,7 +47,7 @@ This file holds the durable rules and learnings for Pre's Ireland technology job
 - If a job is only on an aggregator, try to find the original through the employer board registry, requisition IDs, or an external apply link.
 - One job across LinkedIn, Indeed, Google, Greenhouse, the company site, Glassdoor and Reddit is one job. Dedupe by ATS canonical ID, requisition ID, URL, employer plus title plus city, then fuzzy title for the same employer and city.
 - Reject dead, expired, closed, duplicate and obviously scraped jobs. Never report them as new.
-- Record the best date when the exact posting time is missing and mark it approximate.
+- If the posting date is missing, keep it unknown and never rank the role as new or fresh. If only a date is shown, mark it approximate.
 - Do not re-report a job unless something meaningful changed, such as salary appearing, a closing date appearing, reopening, or a confirmed posting date.
 
 ## Query rules
@@ -73,3 +73,5 @@ This file holds the durable rules and learnings for Pre's Ireland technology job
 - 2026-12-24 [filters] Job-radar reposts can appear on LinkedIn as if they were employers. Descriptions that say they only track postings are rejected as scraped aggregator posts; the real employer must be found separately.
 - 2026-12-24 [pilot] Dun & Bradstreet, Qualcomm, eBay, Demonware, Analog Devices and Canonical all posted fresh 23 December 2026 roles that match a 0 to 1 year graduate profile.
 - 2026-12-24 [strategy] ATS watchlists give cleaner canonical URLs, exact posting dates and full descriptions than aggregator pages. Prioritise watchlists for employers with verified boards and use LinkedIn for discovery.
+- 2026-12-24 [verification] Original pages can show older dates or missing dates than the LinkedIn card. Qualcomm's original posting date is 2026-06-11, Canonical's is 2025-11-28 and the eBay page shows no date. Replacing the link also corrects the freshness rank and stops reposts being treated as new.
+- 2026-12-24 [source] eBay blocks direct requests from this VM with HTTP 403 and Foxit returns HTTP 404 on Lever direct requests, while read_url reads both pages. Keep the verified snapshot route and record it in verification.verified_via.

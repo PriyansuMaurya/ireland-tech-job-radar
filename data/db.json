@@ -2,9 +2,11 @@
   "schema_version": 1,
   "meta": {
     "created_at": "2026-12-24T02:37:04Z",
-    "updated_at": "2026-12-24T02:40:22Z",
-    "last_cycle_at": "2026-12-24T02:38:01Z",
-    "cycles": 4
+    "updated_at": "2026-12-24T02:58:28Z",
+    "last_cycle_at": "2026-12-24T02:54:37Z",
+    "cycles": 6,
+    "active_arm": "B",
+    "active_arm_hour_utc": 2
   },
   "jobs": {
     "1734374fe0b0": {
@@ -160,8 +162,8 @@
       "company": "Canonical",
       "company_raw": "Canonical",
       "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-      "location": "Dublin, IE",
-      "city": "Dublin",
+      "location": "Home Based - EMEA (global remote; Ireland eligible)",
+      "city": "Remote",
       "location_class": {
         "valid": true,
         "reason": "",
@@ -191,10 +193,10 @@
       "eligibility_notes": [],
       "job_type": "Full-time (assumed)",
       "employment_type": "FULL_TIME",
-      "posted_at": "2026-12-23T15:27:40Z",
-      "posted_date": "2026-12-23",
-      "posted_approx": false,
-      "closing_date": "2027-02-09",
+      "posted_at": "2025-11-28T20:19:56Z",
+      "posted_date": "2025-11-28",
+      "posted_approx": true,
+      "closing_date": null,
       "salary": null,
       "technologies": [
         "Python",
@@ -228,33 +230,34 @@
       "sponsorship": "Sponsorship possible or unclear",
       "sponsorship_evidence": [],
       "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
-      "source_platform": "LinkedIn",
+      "source_platform": "Greenhouse",
       "discovery_platform": "LinkedIn",
-      "original_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
-      "apply_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
-      "ats_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+      "original_url": "https://job-boards.greenhouse.io/canonical/jobs/7432750",
+      "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/7432750",
+      "ats_url": "https://job-boards.greenhouse.io/canonical/jobs/7432750",
       "discovery_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
-      "canonical_id": null,
-      "needs_original": true,
+      "canonical_id": "greenhouse:canonical:7432750",
+      "needs_original": false,
       "req_ids": [
         "8375466"
       ],
-      "verification_timestamp": "2026-12-24T02:37:28Z",
+      "verification_timestamp": "2026-12-24T02:55:37Z",
       "verified": true,
       "verification": {
         "http_status": 200,
         "fetch_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
         "extraction": "jsonld",
         "resolved_from": null,
-        "checked_at": "2026-12-24T02:37:14Z",
-        "has_description": true
+        "checked_at": "2026-12-24T02:55:37Z",
+        "has_description": true,
+        "verified_via": "read_url + Greenhouse API"
       },
       "status": "verified",
       "rejection_reasons": [],
       "rejection_codes": [],
       "first_seen": "2026-12-24T02:37:14Z",
-      "last_seen": "2026-12-24T02:37:28Z",
-      "last_verified_at": "2026-12-24T02:37:28Z",
+      "last_seen": "2026-12-24T02:55:37Z",
+      "last_verified_at": "2026-12-24T02:55:37Z",
       "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical's Partner Engineering Team is looking for open-source enthusiasts to work across the full Linux stack to ensure new silicon technologies, such as new hardware accelerators, AI stacks, confidential computing, networking, virtualization, and containerization stacks, are optimized for new silicons. Partner Engineering works closely with worldwide silicon companies to optimize Ubuntu for their new silicon, from x86, ARM, RISC-V, PowerPC and s390x architectures. Location: This is...",
       "aliases": {
         "titles": [],
@@ -263,29 +266,38 @@
           "LinkedIn"
         ]
       },
-      "change_log": [],
+      "change_log": [
+        {
+          "at": "2026-12-24T02:55:37Z",
+          "changes": [
+            "original employer/ATS URL resolved and verified live",
+            "new original: https://job-boards.greenhouse.io/canonical/jobs/7432750"
+          ]
+        }
+      ],
       "source_id": "linkedin-guest",
       "query_id": "linkedin-graduate-software",
-      "match_score": 0.721,
+      "match_score": 0.639,
       "score_breakdown": {
         "experience_fit": 0.45,
         "graduate_status": 0.4,
         "technical_relevance": 1.0,
         "skills_match": 1.0,
         "ireland_location": 0.9,
-        "freshness": 0.92,
+        "freshness": 0.1,
         "employer_quality": 0.6,
         "sponsorship_potential": 0.55,
         "progression": 0.6
       },
-      "age_hours": 11.16,
+      "age_hours": 9366.59,
       "employer_quality_note": "tier 3 (discovered employer)",
-      "rank_tier": 4,
+      "rank_tier": 5,
       "_dedupe_keys": {
         "ctc:canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels|dublin": true,
         "ct:canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": true,
         "req:canonical|8375466": true,
-        "url:https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278": true
+        "canon:greenhouse:canonical:7432750": true,
+        "url:https://job-boards.greenhouse.io/canonical/jobs/7432750": true
       },
       "is_seed": false,
       "seed_match": "",
@@ -300,7 +312,12 @@
         "employer_quality": 0.05,
         "sponsorship_potential": 0.05,
         "progression": 0.05
-      }
+      },
+      "posted_unknown": false,
+      "original_gap_resolved": true,
+      "caveats": [
+        "Original Greenhouse posting is globally remote (Home Based - Americas, APAC, EMEA), not an Ireland-only role. Ireland-based remote work appears eligible; confirm location terms before applying."
+      ]
     },
     "d49300480338": {
       "id": "d49300480338",
@@ -596,7 +613,7 @@
       "company": "eBay",
       "company_raw": "eBay",
       "title": "Intern SWE, Cloud Platform",
-      "location": "Dublin, IE",
+      "location": "Dublin, Ireland",
       "city": "Dublin",
       "location_class": {
         "valid": true,
@@ -609,7 +626,7 @@
         "arrangement": "Onsite",
         "evidence": []
       },
-      "work_arrangement": "Onsite",
+      "work_arrangement": "Hybrid",
       "experience_requirement": "Graduate / intern / junior",
       "min_years": null,
       "max_years": null,
@@ -626,10 +643,10 @@
       "eligibility_notes": [],
       "job_type": "Internship",
       "employment_type": "FULL_TIME",
-      "posted_at": "2026-12-23T16:56:21Z",
-      "posted_date": "2026-12-23",
-      "posted_approx": false,
-      "closing_date": "2027-01-22",
+      "posted_at": null,
+      "posted_date": "Unknown",
+      "posted_approx": true,
+      "closing_date": null,
       "salary": null,
       "technologies": [
         "Python",
@@ -663,66 +680,93 @@
       "sponsorship": "Sponsorship possible or unclear",
       "sponsorship_evidence": [],
       "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
-      "source_platform": "LinkedIn",
+      "source_platform": "eBay Careers",
       "discovery_platform": "LinkedIn",
-      "original_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
-      "apply_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
-      "ats_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+      "original_url": "https://jobs.ebayinc.com/us/en/job/R0078074/Intern-SWE-Cloud-Platform",
+      "apply_url": "https://jobs.ebayinc.com/us/en/apply?jobSeqNo=EBAEBAUSR0078074EXTERNALENUS",
+      "ats_url": "https://jobs.ebayinc.com/us/en/job/R0078074/Intern-SWE-Cloud-Platform",
       "discovery_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
-      "canonical_id": null,
-      "needs_original": true,
+      "canonical_id": "ebay:R0078074",
+      "needs_original": false,
       "req_ids": [
         "R0078074"
       ],
-      "verification_timestamp": "2026-12-24T02:37:36Z",
+      "verification_timestamp": "2026-12-24T02:55:37Z",
       "verified": true,
       "verification": {
         "http_status": 200,
         "fetch_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
         "extraction": "jsonld",
         "resolved_from": null,
-        "checked_at": "2026-12-24T02:37:36Z",
-        "has_description": true
+        "checked_at": "2026-12-24T02:55:37Z",
+        "has_description": true,
+        "verified_via": "read_url"
       },
       "status": "verified",
       "rejection_reasons": [],
       "rejection_codes": [],
       "first_seen": "2026-12-24T02:37:36Z",
-      "last_seen": "2026-12-24T02:37:36Z",
-      "last_verified_at": "2026-12-24T02:37:36Z",
-      "description_excerpt": "At eBay, we're more than a global ecommerce leader - we're changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We're committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts. Our customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work - every day. We're in this together, sustaining the future of our customers, our company, and our planet. Join a team of passionate thinkers, innovators, and dreamers - and help us connect people and build communities to create economic opportunity for all. Intern SWE - Cloud Platform 6 months - full time - student status required - starting from January/February/March 2027 About The Team And The Role The eBay Cloud Engineering team powers the foundational infrastructure that supports thousands of eBay applications. We operate and manage one of the industry's largest private cloud platforms based on open-source technology, including hundreds of Kubernetes clusters and millions of compute instances. Our mission is to provide end-to-end governance a...",
+      "last_seen": "2026-12-24T02:55:37Z",
+      "last_verified_at": "2026-12-24T02:55:37Z",
+      "description_excerpt": "Intern SWE, Cloud Platform. Dublin, Ireland. Hybrid. 6 months, full time, student status required, starting January to March 2027. No prior full-time professional experience is required. Work with Kubernetes, Docker, Go, Java, Python, CI/CD, REST APIs and cloud platform tooling.",
       "aliases": {
         "titles": [],
         "urls": [],
         "sources": []
       },
-      "change_log": [],
+      "change_log": [
+        {
+          "at": "2026-12-24T02:55:37Z",
+          "changes": [
+            "original employer/ATS URL resolved and verified live",
+            "new original: https://jobs.ebayinc.com/us/en/job/R0078074/Intern-SWE-Cloud-Platform"
+          ]
+        }
+      ],
       "source_id": "linkedin-guest",
       "query_id": "linkedin-software-intern",
-      "match_score": 0.934,
+      "match_score": 0.885,
       "score_breakdown": {
         "experience_fit": 1.0,
         "graduate_status": 1.0,
         "technical_relevance": 1.0,
         "skills_match": 1.0,
         "ireland_location": 0.9,
-        "freshness": 0.92,
-        "employer_quality": 0.55,
+        "freshness": 0.4,
+        "employer_quality": 0.6,
         "sponsorship_potential": 0.55,
         "progression": 0.95
       },
-      "age_hours": 9.69,
-      "employer_quality_note": "unranked employer",
-      "rank_tier": 1,
+      "age_hours": null,
+      "employer_quality_note": "tier 3 (discovered employer)",
+      "rank_tier": 5,
       "_dedupe_keys": {
         "ctc:ebay|intern swe cloud platform|dublin": true,
         "ct:ebay|intern swe cloud platform": true,
         "req:ebay|R0078074": true,
-        "url:https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478": true
+        "canon:ebay:R0078074": true,
+        "url:https://jobs.ebayinc.com/us/en/job/R0078074/Intern-SWE-Cloud-Platform": true,
+        "url:https://jobs.ebayinc.com/us/en/apply?jobSeqNo=EBAEBAUSR0078074EXTERNALENUS": true
       },
       "is_seed": false,
       "seed_match": "",
-      "alerted": true
+      "alerted": true,
+      "posted_unknown": true,
+      "original_gap_resolved": true,
+      "caveats": [
+        "Posting date is not shown on the employer page. Recorded as unknown and not ranked as new or fresh. Direct requests from this VM get HTTP 403; the page was verified live with read_url."
+      ],
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
     },
     "0938e687ecdd": {
       "id": "0938e687ecdd",
@@ -730,7 +774,7 @@
       "company": "Qualcomm",
       "company_raw": "Qualcomm",
       "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
-      "location": "Cork, IE",
+      "location": "Cork, Ireland",
       "city": "Cork",
       "location_class": {
         "valid": true,
@@ -760,10 +804,10 @@
       "eligibility_notes": [],
       "job_type": "Internship",
       "employment_type": "FULL_TIME",
-      "posted_at": "2026-12-23T11:29:00Z",
-      "posted_date": "2026-12-23",
-      "posted_approx": false,
-      "closing_date": "2027-04-08",
+      "posted_at": "2026-06-11T00:00:00Z",
+      "posted_date": "2026-06-11",
+      "posted_approx": true,
+      "closing_date": "2026-12-08",
       "salary": null,
       "technologies": [
         "Python",
@@ -799,63 +843,90 @@
       "sponsorship": "Sponsorship possible or unclear",
       "sponsorship_evidence": [],
       "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
-      "source_platform": "LinkedIn",
+      "source_platform": "Qualcomm Careers",
       "discovery_platform": "LinkedIn",
-      "original_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
-      "apply_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
-      "ats_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+      "original_url": "https://careers.qualcomm.com/careers/job/446718947455",
+      "apply_url": "https://careers.qualcomm.com/careers/apply?pid=446718947455",
+      "ats_url": "https://careers.qualcomm.com/careers/job/446718947455",
       "discovery_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
-      "canonical_id": null,
-      "needs_original": true,
+      "canonical_id": "qualcomm:446718947455",
+      "needs_original": false,
       "req_ids": [],
-      "verification_timestamp": "2026-12-24T02:37:39Z",
+      "verification_timestamp": "2026-12-24T02:55:37Z",
       "verified": true,
       "verification": {
         "http_status": 200,
         "fetch_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
         "extraction": "jsonld",
         "resolved_from": null,
-        "checked_at": "2026-12-24T02:37:39Z",
-        "has_description": true
+        "checked_at": "2026-12-24T02:55:37Z",
+        "has_description": true,
+        "verified_via": "read_url"
       },
       "status": "verified",
       "rejection_reasons": [],
       "rejection_codes": [],
       "first_seen": "2026-12-24T02:37:39Z",
-      "last_seen": "2026-12-24T02:37:39Z",
-      "last_verified_at": "2026-12-24T02:37:39Z",
+      "last_seen": "2026-12-24T02:55:37Z",
+      "last_verified_at": "2026-12-24T02:55:37Z",
       "description_excerpt": "Company QT Technologies Ireland Limited Job Area Interns Group, Interns Group > Interim Intern General Summary Role Overview We are seeking a motivated and versatile Software Engineering Intern to join our Data Center (Cloud-AI) Business Unit in Cork. This role provides hands-on experience across system software, cloud infrastructure, and AI-based platforms. The ideal candidate is a strong problem solver, eager to learn, and capable of contributing to real-world engineering challenges across both Linux and Windows environments. Key Responsibilities Develop and maintain software primarily in modern C++, with opportunities in C, C#, Rust and Python depending on project needs Work with latest AI models, as well as small test models, that can be run on Qualcomm hardware using Cloud AI SDKs. Work across Linux and Windows environments including bare metal machines, VMs and docker containers for builds, debugging and deployment. Contribute to feature development, triaging of issues, and supporting test teams for validation of features being developed. Collaborate with engineers on design, implementation, design reviews, knowledge sharing sessions. Participate in code reviews, testing, an...",
       "aliases": {
         "titles": [],
         "urls": [],
         "sources": []
       },
-      "change_log": [],
+      "change_log": [
+        {
+          "at": "2026-12-24T02:55:37Z",
+          "changes": [
+            "original employer/ATS URL resolved and verified live",
+            "new original: https://careers.qualcomm.com/careers/job/446718947455"
+          ]
+        }
+      ],
       "source_id": "linkedin-guest",
       "query_id": "linkedin-software-intern",
-      "match_score": 0.96,
+      "match_score": 0.885,
       "score_breakdown": {
         "experience_fit": 1.0,
         "graduate_status": 1.0,
         "technical_relevance": 1.0,
         "skills_match": 1.0,
         "ireland_location": 1.0,
-        "freshness": 0.85,
+        "freshness": 0.1,
         "employer_quality": 1.0,
         "sponsorship_potential": 0.55,
         "progression": 0.95
       },
-      "age_hours": 15.14,
+      "age_hours": 4706.93,
       "employer_quality_note": "tier 1 (Semiconductors)",
-      "rank_tier": 1,
+      "rank_tier": 5,
       "_dedupe_keys": {
         "ctc:qualcomm|fy27 intern software intern data center cloud ai engineering|cork": true,
         "ct:qualcomm|fy27 intern software intern data center cloud ai engineering": true,
-        "url:https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152": true
+        "canon:qualcomm:446718947455": true,
+        "url:https://careers.qualcomm.com/careers/job/446718947455": true,
+        "url:https://careers.qualcomm.com/careers/apply?pid=446718947455": true
       },
       "is_seed": false,
       "seed_match": "",
-      "alerted": true
+      "alerted": true,
+      "posted_unknown": false,
+      "original_gap_resolved": true,
+      "caveats": [
+        "Original page is live with an Apply Now link, but the structured closing date is 2026-12-08 and has passed. The original posting date is 2026-06-11, so this is an older role, not a fresh posting. Confirm with Qualcomm before applying."
+      ],
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
     },
     "22eeb25d04e3": {
       "id": "22eeb25d04e3",
@@ -863,7 +934,7 @@
       "company": "Demonware",
       "company_raw": "Demonware",
       "title": "2027 Summer Co-Ops - Software Development - Demonware (Dublin)",
-      "location": "Dublin, IE",
+      "location": "Dublin, Ireland",
       "city": "Dublin",
       "location_class": {
         "valid": true,
@@ -893,10 +964,10 @@
       "eligibility_notes": [],
       "job_type": "Internship",
       "employment_type": "INTERN",
-      "posted_at": "2026-12-23T17:27:57Z",
+      "posted_at": "2026-12-23T00:00:00Z",
       "posted_date": "2026-12-23",
-      "posted_approx": false,
-      "closing_date": "2027-01-22",
+      "posted_approx": true,
+      "closing_date": null,
       "salary": null,
       "technologies": [
         "Python",
@@ -930,66 +1001,92 @@
       "sponsorship": "Sponsorship possible or unclear",
       "sponsorship_evidence": [],
       "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
-      "source_platform": "LinkedIn",
+      "source_platform": "Workday",
       "discovery_platform": "LinkedIn",
-      "original_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
-      "apply_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
-      "ats_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+      "original_url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401",
+      "apply_url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401",
+      "ats_url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401",
       "discovery_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
-      "canonical_id": null,
-      "needs_original": true,
+      "canonical_id": "workday:xboxgaming.wd1.myworkdayjobs.com:/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401",
+      "needs_original": false,
       "req_ids": [
         "DNOEUSR028401EXTERNAL"
       ],
-      "verification_timestamp": "2026-12-24T02:37:41Z",
+      "verification_timestamp": "2026-12-24T02:55:37Z",
       "verified": true,
       "verification": {
         "http_status": 200,
         "fetch_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
         "extraction": "jsonld",
         "resolved_from": null,
-        "checked_at": "2026-12-24T02:37:41Z",
-        "has_description": true
+        "checked_at": "2026-12-24T02:55:37Z",
+        "has_description": true,
+        "verified_via": "Workday API"
       },
       "status": "verified",
       "rejection_reasons": [],
       "rejection_codes": [],
       "first_seen": "2026-12-24T02:37:41Z",
-      "last_seen": "2026-12-24T02:37:41Z",
-      "last_verified_at": "2026-12-24T02:37:41Z",
+      "last_seen": "2026-12-24T02:55:37Z",
+      "last_verified_at": "2026-12-24T02:55:37Z",
       "description_excerpt": "Job Title: 2027 Summer Co-Ops - Software Development - Demonware (Dublin) Requisition ID: R028401 Job Description: This role is based onsite at the Demonware Dublin office, onsite. About Demonware Demonware is a member of the Activision family of studios, partnering with engineers and creatives across AAA game studios to deliver the online and data services that power some of the world's biggest franchises - including Call of Duty and Crash Bandicoot. We're a technology company that values openness and collaboration. We believe the best ideas win, everyone should feel empowered to contribute, and while we take our work seriously, we don't take ourselves too seriously. At Demonware, you'll find big-company challenges with a small-company culture. We support millions of concurrent users and work with technologies such as Python, C++, Java, Linux, MySQL, Erlang, and Kubernetes. Our co-op students make real contributions - many see their code running in production within days of joining. Co-op Program Requirements Currently enrolled in a post-secondary or graduate program Expected graduation between May 2027 and December 2028 Available for an 8-month, in-person co-op starting May 2027...",
       "aliases": {
         "titles": [],
         "urls": [],
         "sources": []
       },
-      "change_log": [],
+      "change_log": [
+        {
+          "at": "2026-12-24T02:55:37Z",
+          "changes": [
+            "original employer/ATS URL resolved and verified live",
+            "new original: https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401"
+          ]
+        }
+      ],
       "source_id": "linkedin-guest",
       "query_id": "linkedin-software-intern",
-      "match_score": 0.934,
+      "match_score": 0.909,
       "score_breakdown": {
         "experience_fit": 1.0,
         "graduate_status": 1.0,
         "technical_relevance": 1.0,
         "skills_match": 1.0,
         "ireland_location": 0.9,
-        "freshness": 0.92,
-        "employer_quality": 0.55,
+        "freshness": 0.64,
+        "employer_quality": 0.6,
         "sponsorship_potential": 0.55,
         "progression": 0.95
       },
-      "age_hours": 9.16,
-      "employer_quality_note": "unranked employer",
+      "age_hours": 26.93,
+      "employer_quality_note": "tier 3 (discovered employer)",
       "rank_tier": 1,
       "_dedupe_keys": {
         "ctc:demonware|2027 summer co ops software development demonware|dublin": true,
         "ct:demonware|2027 summer co ops software development demonware": true,
         "req:demonware|DNOEUSR028401EXTERNAL": true,
-        "url:https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081": true
+        "canon:workday:xboxgaming.wd1.myworkdayjobs.com:/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401": true,
+        "url:https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401": true
       },
       "is_seed": false,
       "seed_match": "",
-      "alerted": true
+      "alerted": true,
+      "posted_unknown": false,
+      "original_gap_resolved": true,
+      "caveats": [
+        "Verified through the Activision Workday CXS API. The Workday HTML page could not be rendered by read_url (HTTP 200 with no readable text); the API detail confirms the live posting."
+      ],
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
     },
     "50c2dfe3fcce": {
       "id": "50c2dfe3fcce",
@@ -997,8 +1094,8 @@
       "company": "Analog Devices",
       "company_raw": "Analog Devices",
       "title": "FY27 Intern Opportunities",
-      "location": "Dublin, IE",
-      "city": "Dublin",
+      "location": "Limerick, Cork, Dublin, Ireland",
+      "city": "Limerick",
       "location_class": {
         "valid": true,
         "reason": "",
@@ -1027,10 +1124,10 @@
       "eligibility_notes": [],
       "job_type": "Internship",
       "employment_type": "VOLUNTEER",
-      "posted_at": "2026-12-23T16:24:42Z",
-      "posted_date": "2026-12-23",
-      "posted_approx": false,
-      "closing_date": "2027-03-05",
+      "posted_at": "2026-09-06T00:00:00Z",
+      "posted_date": "2026-09-06",
+      "posted_approx": true,
+      "closing_date": null,
       "salary": null,
       "technologies": [
         "Observability",
@@ -1054,66 +1151,93 @@
       "sponsorship": "Sponsorship possible or unclear",
       "sponsorship_evidence": [],
       "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
-      "source_platform": "LinkedIn",
+      "source_platform": "Workday",
       "discovery_platform": "LinkedIn",
-      "original_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
-      "apply_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
-      "ats_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+      "original_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/FY27-Intern-Opportunities_R265819",
+      "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/FY27-Intern-Opportunities_R265819/apply",
+      "ats_url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/FY27-Intern-Opportunities_R265819",
       "discovery_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
-      "canonical_id": null,
-      "needs_original": true,
+      "canonical_id": "workday:analogdevices.wd1.myworkdayjobs.com:/job/FY27-Intern-Opportunities_R265819",
+      "needs_original": false,
       "req_ids": [
         "R265819"
       ],
-      "verification_timestamp": "2026-12-24T02:37:42Z",
+      "verification_timestamp": "2026-12-24T02:55:37Z",
       "verified": true,
       "verification": {
         "http_status": 200,
         "fetch_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
         "extraction": "jsonld",
         "resolved_from": null,
-        "checked_at": "2026-12-24T02:37:42Z",
-        "has_description": true
+        "checked_at": "2026-12-24T02:55:37Z",
+        "has_description": true,
+        "verified_via": "read_url + Workday API"
       },
       "status": "verified",
       "rejection_reasons": [],
       "rejection_codes": [],
       "first_seen": "2026-12-24T02:37:42Z",
-      "last_seen": "2026-12-24T02:37:42Z",
-      "last_verified_at": "2026-12-24T02:37:42Z",
+      "last_seen": "2026-12-24T02:55:37Z",
+      "last_verified_at": "2026-12-24T02:55:37Z",
       "description_excerpt": "Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you intellectually and professionally? About Analog Devices Analog Devices, Inc. (NASDAQ: ADI) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X. At ADI, you will learn from the brightest minds who are here to help you grow and succeed. During your internship, you will make an impact through work on meaningful projects alongside a team of experts. Collaborating with colleagues in an environment of respect and responsibility, you will create connections that will become a part of your professional network. ADI's culture values aligned goals, work-life balance, continu...",
       "aliases": {
         "titles": [],
         "urls": [],
         "sources": []
       },
-      "change_log": [],
+      "change_log": [
+        {
+          "at": "2026-12-24T02:55:37Z",
+          "changes": [
+            "original employer/ATS URL resolved and verified live",
+            "new original: https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/FY27-Intern-Opportunities_R265819"
+          ]
+        }
+      ],
       "source_id": "linkedin-guest",
       "query_id": "linkedin-software-intern",
-      "match_score": 0.899,
+      "match_score": 0.817,
       "score_breakdown": {
         "experience_fit": 1.0,
         "graduate_status": 1.0,
         "technical_relevance": 0.68,
         "skills_match": 1.0,
         "ireland_location": 0.9,
-        "freshness": 0.92,
+        "freshness": 0.1,
         "employer_quality": 1.0,
         "sponsorship_potential": 0.55,
         "progression": 0.95
       },
-      "age_hours": 10.22,
+      "age_hours": 2618.93,
       "employer_quality_note": "tier 1 (Semiconductors and embedded)",
-      "rank_tier": 1,
+      "rank_tier": 5,
       "_dedupe_keys": {
         "ctc:analog devices|fy27 intern opportunities|dublin": true,
         "ct:analog devices|fy27 intern opportunities": true,
         "req:analog devices|R265819": true,
-        "url:https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209": true
+        "canon:workday:analogdevices.wd1.myworkdayjobs.com:/job/FY27-Intern-Opportunities_R265819": true,
+        "url:https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/FY27-Intern-Opportunities_R265819": true,
+        "url:https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/FY27-Intern-Opportunities_R265819/apply": true
       },
       "is_seed": false,
       "seed_match": "",
-      "alerted": true
+      "alerted": true,
+      "posted_unknown": false,
+      "original_gap_resolved": true,
+      "caveats": [
+        "Workday page lists Limerick, Cork and Dublin, Ireland. The API returns Limerick first. Eligibility requires current enrolment in third level education, so final-year students may fit but a December 2026 graduate should confirm eligibility."
+      ],
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
     },
     "59c05c41ce1a": {
       "id": "59c05c41ce1a",
@@ -1899,6 +2023,543 @@
       "is_seed": false,
       "seed_match": "",
       "alerted": true
+    },
+    "2049c9de575e": {
+      "id": "2049c9de575e",
+      "dedupe_key": "ctc:whippy|forward deployed engineer new graduate|dublin",
+      "company": "Whippy",
+      "company_raw": "Whippy",
+      "title": "Forward Deployed Engineer - New Graduate",
+      "location": "Dublin, Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'New Graduate'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "caveats": [],
+      "arm": "A",
+      "job_type": "Graduate role",
+      "employment_type": "FullTime",
+      "posted_at": "2026-11-16T11:55:52Z",
+      "posted_date": "2026-11-16",
+      "posted_approx": false,
+      "posted_unknown": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Observability",
+        "AI",
+        "Solutions Engineering"
+      ],
+      "skills": [
+        "Observability",
+        "AI",
+        "Solutions Engineering"
+      ],
+      "technical_relevance": 0.9,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Ashby",
+      "discovery_platform": "Ashby",
+      "original_url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f",
+      "apply_url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f/application",
+      "ats_url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f",
+      "discovery_url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f",
+      "canonical_id": "ashby:whippy:978fa940-e3e0-4e39-98b3-e686db13b70f",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:53:57Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://api.ashbyhq.com/posting-api/job-board/whippy",
+        "extraction": "ashby",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:53:57Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:53:57Z",
+      "last_seen": "2026-12-24T02:53:57Z",
+      "last_verified_at": "2026-12-24T02:53:57Z",
+      "description_excerpt": "Overview Location: Dublin, Ireland, on-site Requirement: Degree in Maths, Engineering or Computer Science (completed or final year) About Whippy Whippy is an AI-powered communication platform that automates real business workflows across voice, SMS, chat, and APIs. We integrate with telephony providers, CRMs, ATS platforms, and internal enterprise systems to power AI agents that handle inbound calls, qualification flows, onboarding processes, support queries, and operational tasks. The Role As a Forward Deployed Engineer, you will work inside real enterprise deployments and ship production code that connects Whippy to customer systems. You will operate at the intersection of APIs, telephony, databases, and AI workflows. This is not a research role and not a shadowing internship. You will build and debug real systems used by live customers. What You'll Do • Build and extend API integrations with third-party systems (CRM, ATS, telephony, internal tools) • Implement data flows between Whippy and external platforms • Debug production issues involving webhooks, retries, and async workflows • Improve logging, monitoring, and visibility across deployment systems • Document integration ar...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "ashby",
+      "query_id": "exp-004-arm-a",
+      "match_score": 0.835,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 0.9,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 0.55,
+        "sponsorship_potential": 0.55,
+        "progression": 0.85
+      },
+      "age_hours": 902.97,
+      "employer_quality_note": "unranked employer",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:whippy|forward deployed engineer new graduate|dublin": true,
+        "ct:whippy|forward deployed engineer new graduate": true,
+        "canon:ashby:whippy:978fa940-e3e0-4e39-98b3-e686db13b70f": true,
+        "url:https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f": true,
+        "url:https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f/application": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
+    },
+    "f957fd7e5d96": {
+      "id": "f957fd7e5d96",
+      "dedupe_key": "ctc:anduril industries|2027 early career software engineer|dublin",
+      "company": "Anduril Industries",
+      "company_raw": "Anduril Industries",
+      "title": "2027 Early Career Software Engineer",
+      "location": "Dublin, Dublin, Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Entry level / associate",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Early Career'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "caveats": [
+        "Start date: July 2027. Degree must be completed before start."
+      ],
+      "arm": "A",
+      "job_type": "Full-time",
+      "employment_type": "",
+      "posted_at": "2026-10-22T17:00:44Z",
+      "posted_date": "2026-10-22",
+      "posted_approx": false,
+      "posted_unknown": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "C++",
+        "Rust",
+        "Networking",
+        "Observability",
+        "AI",
+        "Computer Vision",
+        "Embedded",
+        "Firmware"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Rust",
+        "Networking",
+        "Observability",
+        "AI",
+        "Computer Vision",
+        "Embedded",
+        "Firmware"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007",
+      "ats_url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007",
+      "discovery_url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007",
+      "canonical_id": "greenhouse:andurilindustries:5272481007",
+      "needs_original": false,
+      "req_ids": [
+        "15826"
+      ],
+      "verification_timestamp": "2026-12-24T02:53:57Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs/5272481007",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:53:57Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:53:57Z",
+      "last_seen": "2026-12-24T02:53:57Z",
+      "last_verified_at": "2026-12-24T02:53:57Z",
+      "description_excerpt": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century's most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril's family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About The Team The Voyager team at Anduril Industries is an engineering and design division with vast experience in developing innovative computing and communications solutions for the network edge. We specialise in integrating enterprise networking capabilities from global IT leaders with purpose-built hardware and software platforms designed to meet the most stringent environmental requirements. We are looking for Software Engineers to join our rapidly growing team! We...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": "exp-004-arm-a",
+      "match_score": 0.837,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 0.935,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 0.55,
+        "sponsorship_potential": 0.55,
+        "progression": 0.7
+      },
+      "age_hours": 1497.89,
+      "employer_quality_note": "unranked employer",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:anduril industries|2027 early career software engineer|dublin": true,
+        "ct:anduril industries|2027 early career software engineer": true,
+        "req:anduril industries|15826": true,
+        "canon:greenhouse:andurilindustries:5272481007": true,
+        "url:https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007": true,
+        "url:https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
+    },
+    "a5e9278ffe04": {
+      "id": "a5e9278ffe04",
+      "dedupe_key": "ctc:mthree|junior full stack software engineer java and react|ireland",
+      "company": "mthree",
+      "company_raw": "mthree",
+      "title": "Junior Full Stack Software Engineer (Java & React)",
+      "location": "Dublin, Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Entry level / associate",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'Junior'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "caveats": [
+        "Contract caveat: 6 to 8 weeks of mthree Academy training, then a 12-month placement with an investment bank client. A permanent role is possible after placement, subject to performance and business needs, but is not guaranteed.",
+        "Requires the right to work in Ireland without visa sponsorship."
+      ],
+      "arm": "A",
+      "job_type": "Full-time (assumed)",
+      "employment_type": "",
+      "posted_at": "2026-12-08T16:27:00Z",
+      "posted_date": "2026-12-08",
+      "posted_approx": false,
+      "posted_unknown": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Java",
+        "React",
+        "REST APIs",
+        "Microservices",
+        "SQL",
+        "Observability",
+        "AI",
+        "Technical Support",
+        "Agile"
+      ],
+      "skills": [
+        "Java",
+        "React",
+        "REST APIs",
+        "Microservices",
+        "SQL",
+        "Observability",
+        "AI",
+        "Technical Support",
+        "Agile"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "No sponsorship",
+      "sponsorship_evidence": [
+        "Requires the right to work in Ireland without visa sponsorship. Application asks for permanent unrestricted right to work in Dublin for at least 3 years."
+      ],
+      "work_authorisation": "Requires existing work authorisation. No visa sponsorship.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+      "apply_url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+      "ats_url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+      "discovery_url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+      "canonical_id": "greenhouse:mthreerecruitingportal:4734645006",
+      "needs_original": false,
+      "req_ids": [
+        "10035"
+      ],
+      "verification_timestamp": "2026-12-24T02:53:57Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/mthreerecruitingportal/jobs/4734645006",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:53:57Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:53:57Z",
+      "last_seen": "2026-12-24T02:53:57Z",
+      "last_verified_at": "2026-12-24T02:53:57Z",
+      "description_excerpt": "Join our 2027 Winter Cohort in Dublin! We're looking for Full Stack Software Engineers (Java & React) to join our Investment Banking client this coming January 2027! Overview As part of the client's Payments Division, you'll have the opportunity to work on business-critical payment platforms that support the movement of funds across global markets and financial institutions. You'll combine your Java backend and React frontend development skills to build, enhance and maintain scalable, secure and high-performing applications. Working alongside experienced engineers and international technology teams, you'll contribute to systems that play a vital role in global banking operations. The successful candidate will combine strong Java backend development and React frontend development expertise to deliver scalable, secure, and high-performing applications within a fast-paced banking environment. Key Responsibilities Design, develop, and maintain scalable full stack applications using Java and React. Build and enhance payment processing systems supporting investment banking clients and operations. Develop RESTful APIs, microservices, and event-driven services supporting critical payment...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": "exp-004-arm-a",
+      "match_score": 0.86,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.35,
+        "employer_quality": 0.6,
+        "sponsorship_potential": 0.15,
+        "progression": 0.95
+      },
+      "age_hours": 370.48,
+      "employer_quality_note": "tier 3 (Graduate training and placement)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:mthree|junior full stack software engineer java and react|ireland": true,
+        "ct:mthree|junior full stack software engineer java and react": true,
+        "req:mthree|10035": true,
+        "canon:greenhouse:mthreerecruitingportal:4734645006": true,
+        "url:https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false,
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
+    },
+    "0161e31e0c78": {
+      "id": "0161e31e0c78",
+      "dedupe_key": "ctc:foxit|software development engineer|dublin",
+      "company": "Foxit",
+      "company_raw": "Foxit",
+      "title": "Software Development Engineer",
+      "location": "Dublin, Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Graduate or entry level (description)",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Description targets early career: 'recent graduate'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "caveats": [
+        "Posting date is not shown on the Lever page. Recorded as unknown and not ranked as new or fresh.",
+        "Direct requests from this VM get HTTP 404 from Lever and the board API does not list this posting. Verified live with read_url on the employer Lever page."
+      ],
+      "arm": "A",
+      "job_type": "Full-time",
+      "employment_type": "Full-time",
+      "posted_at": null,
+      "posted_date": "Unknown",
+      "posted_approx": true,
+      "posted_unknown": true,
+      "closing_date": null,
+      "salary": "Not stated",
+      "technologies": [
+        "Python",
+        "REST APIs",
+        "AI",
+        "LLMs"
+      ],
+      "skills": [
+        "Python",
+        "REST APIs",
+        "AI",
+        "LLMs"
+      ],
+      "technical_relevance": 0.92,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Lever",
+      "discovery_platform": "Lever",
+      "original_url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+      "apply_url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc/apply",
+      "ats_url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+      "discovery_url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+      "canonical_id": "lever:foxitsoftware:e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:54:37Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+        "extraction": "read_url",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:54:37Z",
+        "has_description": true,
+        "verified_via": "read_url"
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:54:37Z",
+      "last_seen": "2026-12-24T02:54:37Z",
+      "last_verified_at": "2026-12-24T02:54:37Z",
+      "description_excerpt": "Software Development Engineer Dublin EMEA R&D - International Engineering Center / Full-time / Hybrid Junior Software Engineer (AI & Document Systems) Location: Ireland (Hybrid - Dublin area) Type: Full-time About the role Foxit is hiring a Junior Software Engineer to join our Ireland-based team building AI-powered, document-centric applications. This role is a strong fit for a recent graduate or early-career engineer with solid Python fundamentals and genuine curiosity about LLMs and document systems. You'll learn by doing, working alongside senior engineers to build and improve software that processes, manages, and analyses documents (especially PDFs) using modern AI techniques. What you'll do Develop and maintain Python-based applications and services Support delivery of AI-powered features using LLMs in document workflows Assist with prompting and context management for document-focused use cases Contribute to document ingestion and management workflows Help process and extract information from PDF documents (text + structure basics) Work with embeddings and introductory semantic search concepts Write clean, tested, and well-documented code Collaborate via code reviews, team d...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "lever",
+      "query_id": "exp-004-arm-a",
+      "match_score": 0.868,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 0.92,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.4,
+        "employer_quality": 0.55,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": null,
+      "employer_quality_note": "unranked employer",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:foxit|software development engineer|dublin": true,
+        "ct:foxit|software development engineer": true,
+        "canon:lever:foxitsoftware:e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc": true,
+        "url:https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc": true,
+        "url:https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc/apply": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
     }
   },
   "rejected": {
@@ -2474,11 +3135,97 @@
     }
   },
   "seed": {
-    "keys": {},
-    "urls": {},
+    "keys": {
+      "ctc:tines|account executive french speaking|dublin  ireland  hybrid": {
+        "company": "Tines",
+        "title": "Account Executive - French Speaking",
+        "location": "Dublin, Ireland (Hybrid)",
+        "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
+      },
+      "ct:tines|account executive french speaking": {
+        "company": "Tines",
+        "title": "Account Executive - French Speaking",
+        "location": "Dublin, Ireland (Hybrid)",
+        "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
+      }
+    },
+    "urls": {
+      "https://job-boards.greenhouse.io/tines/jobs/6272374004": {
+        "company": "Tines",
+        "title": "Account Executive - French Speaking",
+        "location": "Dublin, Ireland (Hybrid)"
+      }
+    },
     "count": 0,
-    "imported_at": null,
-    "source_file": null
+    "imported_at": "2026-12-24T02:58:27Z",
+    "source_file": "seed-db.json",
+    "container": "vacancies",
+    "schema": {
+      "container": "vacancies",
+      "records_seen": 1,
+      "records_imported": 0,
+      "duplicates_skipped": 1,
+      "field_mapping": {
+        "company": [
+          "company",
+          "employer",
+          "company_name"
+        ],
+        "title": [
+          "title",
+          "job_title",
+          "role",
+          "name"
+        ],
+        "location": [
+          "location",
+          "job_location"
+        ],
+        "url": [
+          "url",
+          "apply_url",
+          "original_url",
+          "link",
+          "job_url"
+        ],
+        "source": [
+          "source",
+          "platform",
+          "ats",
+          "source_platform"
+        ],
+        "ats": [
+          "ats",
+          "platform",
+          "source"
+        ],
+        "first_detected": [
+          "first_detected",
+          "first_seen",
+          "discovered_at"
+        ],
+        "updated": [
+          "updated",
+          "last_checked",
+          "last_seen"
+        ],
+        "status": [
+          "status",
+          "application_status",
+          "state"
+        ]
+      },
+      "field_presence": {},
+      "missing_counts": {},
+      "source_values": {},
+      "status_values": {},
+      "mapping_note": "Imported by mapping platform to source and ats, last_checked to updated, and application_status to status. Original fields are preserved in data/seed-db.json.",
+      "truncated": true,
+      "expected_roles": 349
+    },
+    "meta_note": "The chat attachment was truncated at 1,000,000 characters in the middle of a JSON string. Only the first complete vacancy object could be read. The full file has about 349 roles and must be re-supplied to import all of them. The record below keeps the original field names and values.",
+    "truncated": true,
+    "expected_roles": 349
   },
   "submissions": [
     {
@@ -2998,6 +3745,90 @@
       "company": "Dun & Bradstreet",
       "title": "Associate Software Engineer (R-20349)",
       "changes": []
+    },
+    {
+      "at": "2026-12-24T02:53:57Z",
+      "input": {
+        "url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f",
+        "company": "Whippy",
+        "title": "Forward Deployed Engineer - New Graduate",
+        "location": "Dublin, Ireland",
+        "source": "ashby",
+        "source_id": "ashby",
+        "source_platform": "Ashby",
+        "query_id": "exp-004-arm-a",
+        "arm": "A"
+      },
+      "outcome": "new_verified",
+      "job_id": "2049c9de575e",
+      "company": "Whippy",
+      "title": "Forward Deployed Engineer - New Graduate",
+      "url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f"
+    },
+    {
+      "at": "2026-12-24T02:53:57Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007",
+        "company": "Anduril Industries",
+        "title": "2027 Early Career Software Engineer",
+        "location": "Dublin, Ireland",
+        "source": "greenhouse",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "query_id": "exp-004-arm-a",
+        "arm": "A"
+      },
+      "outcome": "new_verified",
+      "job_id": "f957fd7e5d96",
+      "company": "Anduril Industries",
+      "title": "2027 Early Career Software Engineer",
+      "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007"
+    },
+    {
+      "at": "2026-12-24T02:53:57Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+        "company": "mthree",
+        "title": "Junior Full Stack Software Engineer (Java & React)",
+        "location": "Dublin, Ireland",
+        "source": "greenhouse",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "query_id": "exp-004-arm-a",
+        "arm": "A",
+        "caveats": [
+          "Contract caveat: 6 to 8 weeks of mthree Academy training, then a 12-month placement with an investment bank client. A permanent role is possible after placement, subject to performance and business needs, but is not guaranteed.",
+          "Requires the right to work in Ireland without visa sponsorship."
+        ]
+      },
+      "outcome": "new_verified",
+      "job_id": "a5e9278ffe04",
+      "company": "mthree",
+      "title": "Junior Full Stack Software Engineer (Java & React)",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006"
+    },
+    {
+      "at": "2026-12-24T02:54:37Z",
+      "input": {
+        "url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+        "company": "Foxit",
+        "title": "Software Development Engineer",
+        "location": "Dublin, Ireland",
+        "source": "lever",
+        "source_id": "lever",
+        "source_platform": "Lever",
+        "arm": "A",
+        "query_id": "exp-004-arm-a",
+        "caveats": [
+          "Posting date is not shown on the Lever page. Recorded as unknown and not ranked as new or fresh.",
+          "Direct requests from this VM get HTTP 404 from Lever and the board API does not list this posting. Verified live with read_url on the employer Lever page."
+        ]
+      },
+      "outcome": "new_verified",
+      "job_id": "0161e31e0c78",
+      "company": "Foxit",
+      "title": "Software Development Engineer",
+      "url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc"
     }
   ],
   "runs": [
@@ -3377,6 +4208,120 @@
         "greenhouse",
         "lever"
       ]
+    },
+    {
+      "id": "run-20261224025357-submit",
+      "type": "submit-batch",
+      "started_at": "2026-12-24T02:53:57Z",
+      "finished_at": "2026-12-24T02:53:57Z",
+      "queries": [],
+      "found": 3,
+      "valid": 3,
+      "new": 3,
+      "duplicates": 0,
+      "rejected": 0,
+      "unverified": 0,
+      "errors": [],
+      "outcomes": [
+        {
+          "input": {
+            "url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f",
+            "company": "Whippy",
+            "title": "Forward Deployed Engineer - New Graduate",
+            "location": "Dublin, Ireland",
+            "source": "ashby",
+            "source_id": "ashby",
+            "source_platform": "Ashby",
+            "query_id": "exp-004-arm-a",
+            "arm": "A"
+          },
+          "outcome": "new_verified",
+          "job_id": "2049c9de575e",
+          "reasons": []
+        },
+        {
+          "input": {
+            "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007",
+            "company": "Anduril Industries",
+            "title": "2027 Early Career Software Engineer",
+            "location": "Dublin, Ireland",
+            "source": "greenhouse",
+            "source_id": "greenhouse",
+            "source_platform": "Greenhouse",
+            "query_id": "exp-004-arm-a",
+            "arm": "A"
+          },
+          "outcome": "new_verified",
+          "job_id": "f957fd7e5d96",
+          "reasons": []
+        },
+        {
+          "input": {
+            "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+            "company": "mthree",
+            "title": "Junior Full Stack Software Engineer (Java & React)",
+            "location": "Dublin, Ireland",
+            "source": "greenhouse",
+            "source_id": "greenhouse",
+            "source_platform": "Greenhouse",
+            "query_id": "exp-004-arm-a",
+            "arm": "A",
+            "caveats": [
+              "Contract caveat: 6 to 8 weeks of mthree Academy training, then a 12-month placement with an investment bank client. A permanent role is possible after placement, subject to performance and business needs, but is not guaranteed.",
+              "Requires the right to work in Ireland without visa sponsorship."
+            ]
+          },
+          "outcome": "new_verified",
+          "job_id": "a5e9278ffe04",
+          "reasons": []
+        }
+      ],
+      "source_ids": [
+        "ashby",
+        "greenhouse"
+      ]
+    },
+    {
+      "id": "run-20261224025437-submit",
+      "type": "submit-batch",
+      "started_at": "2026-12-24T02:54:37Z",
+      "finished_at": "2026-12-24T02:54:37Z",
+      "queries": [
+        "exp-004-arm-a"
+      ],
+      "found": 1,
+      "valid": 1,
+      "new": 1,
+      "duplicates": 0,
+      "rejected": 0,
+      "unverified": 0,
+      "errors": [],
+      "outcomes": [
+        {
+          "input": {
+            "url": "https://jobs.lever.co/foxitsoftware/e47b16ac-9552-4fe3-8a49-cb52cfe9ddbc",
+            "company": "Foxit",
+            "title": "Software Development Engineer",
+            "location": "Dublin, Ireland",
+            "source": "lever",
+            "source_id": "lever",
+            "source_platform": "Lever",
+            "arm": "A",
+            "query_id": "exp-004-arm-a",
+            "caveats": [
+              "Posting date is not shown on the Lever page. Recorded as unknown and not ranked as new or fresh.",
+              "Direct requests from this VM get HTTP 404 from Lever and the board API does not list this posting. Verified live with read_url on the employer Lever page."
+            ]
+          },
+          "outcome": "new_verified",
+          "job_id": "0161e31e0c78",
+          "reasons": []
+        }
+      ],
+      "source_ids": [
+        "lever"
+      ],
+      "arm": "A"
     }
   ],
   "query_stats": {
@@ -3421,6 +4366,18 @@
       "entry_yes": 5,
       "tech_yes": 5,
       "sponsor_positive": 5
+    },
+    "exp-004-arm-a": {
+      "attempts": 4,
+      "valid": 4,
+      "duplicates": 0,
+      "false_positives": 0,
+      "new": 4,
+      "verified_now": 4,
+      "entry_yes": 4,
+      "tech_yes": 4,
+      "sponsor_positive": 3,
+      "last_run": "2026-12-24T02:54:37Z"
     }
   },
   "source_stats": {
@@ -3437,28 +4394,40 @@
       "last_run": "2026-12-24T02:37:42Z"
     },
     "lever": {
-      "attempts": 4,
-      "valid": 4,
+      "attempts": 5,
+      "valid": 5,
       "duplicates": 2,
       "false_positives": 0,
-      "new": 2,
-      "verified_now": 2,
-      "entry_yes": 4,
-      "tech_yes": 4,
-      "sponsor_positive": 4,
-      "last_run": "2026-12-24T02:38:01Z"
+      "new": 3,
+      "verified_now": 3,
+      "entry_yes": 5,
+      "tech_yes": 5,
+      "sponsor_positive": 5,
+      "last_run": "2026-12-24T02:54:37Z"
     },
     "greenhouse": {
-      "attempts": 7,
-      "valid": 6,
+      "attempts": 9,
+      "valid": 8,
       "duplicates": 2,
       "false_positives": 1,
-      "new": 4,
-      "verified_now": 4,
-      "entry_yes": 7,
-      "tech_yes": 6,
-      "sponsor_positive": 7,
-      "last_run": "2026-12-24T02:37:51Z"
+      "new": 6,
+      "verified_now": 6,
+      "entry_yes": 9,
+      "tech_yes": 8,
+      "sponsor_positive": 8,
+      "last_run": "2026-12-24T02:53:57Z"
+    },
+    "ashby": {
+      "attempts": 1,
+      "valid": 1,
+      "duplicates": 0,
+      "false_positives": 0,
+      "new": 1,
+      "verified_now": 1,
+      "entry_yes": 1,
+      "tech_yes": 1,
+      "sponsor_positive": 1,
+      "last_run": "2026-12-24T02:53:57Z"
     }
   },
   "alerts": [
@@ -3548,6 +4517,13 @@
       "hypothesis": "IrishJobs.ie and Jobs.ie can be automated from the server.",
       "result": "Blocked. IrishJobs.ie returned HTTP 403 and Jobs.ie returned a JavaScript shell. Both stay in the source registry for manual discovery and original-URL submission only.",
       "status": "done"
+    },
+    {
+      "at": "2026-12-24T02:55:37Z",
+      "name": "Resolve five LinkedIn-only roles to original employer or ATS pages",
+      "hypothesis": "Original employer pages can replace LinkedIn links for the five gaps left after the pilot.",
+      "result": "Resolved all five. Canonical to Greenhouse (globally remote, Ireland eligible), eBay to jobs.ebayinc.com (date unknown), Qualcomm to careers.qualcomm.com (posted June 2026, structured closing date passed though page shows Apply Now), Demonware to Activision Workday (API verified), Analog Devices to Workday (Limerick, Cork, Dublin).",
+      "status": "done"
     }
   ],
   "insights": [
@@ -3580,6 +4556,16 @@
       "at": "2026-12-24T02:40:15Z",
       "kind": "strategy",
       "text": "ATS watchlists give cleaner canonical URLs, exact posting dates and full descriptions than aggregator pages. Prioritise watchlists for employers with verified boards and use LinkedIn for discovery."
+    },
+    {
+      "at": "2026-12-24T02:55:37Z",
+      "kind": "verification",
+      "text": "Original pages can show older dates or missing dates than the LinkedIn card. Qualcomm's original posting date is 2026-06-11, Canonical's is 2025-11-28 and the eBay page shows no date. Replacing the link also corrects the freshness rank and stops reposts being treated as new."
+    },
+    {
+      "at": "2026-12-24T02:55:37Z",
+      "kind": "source",
+      "text": "eBay blocks direct requests from this VM with HTTP 403 and Foxit returns HTTP 404 on Lever direct requests, while read_url reads both pages. Keep the verified snapshot route and record it in verification.verified_via."
     }
   ],
   "discovered_companies": [
@@ -3612,6 +4598,75 @@
       "at": "2026-12-24T02:37:41Z",
       "via": "LinkedIn",
       "domain": ""
+    },
+    {
+      "name": "Whippy",
+      "at": "2026-12-24T02:53:57Z",
+      "via": "Ashby",
+      "domain": ""
+    },
+    {
+      "name": "Anduril Industries",
+      "at": "2026-12-24T02:53:57Z",
+      "via": "Greenhouse",
+      "domain": ""
+    },
+    {
+      "name": "mthree",
+      "at": "2026-12-24T02:53:57Z",
+      "via": "Greenhouse",
+      "domain": ""
+    },
+    {
+      "name": "Foxit",
+      "at": "2026-12-24T02:54:37Z",
+      "via": "Lever",
+      "domain": ""
+    }
+  ],
+  "arm_stats": {
+    "A": {
+      "attempts": 4,
+      "valid": 4,
+      "duplicates": 0,
+      "false_positives": 0,
+      "new": 4,
+      "verified_now": 4,
+      "entry_yes": 4,
+      "tech_yes": 4,
+      "sponsor_positive": 3,
+      "last_run": "2026-12-24T02:54:37Z"
+    }
+  },
+  "arm_runs": [
+    {
+      "at": "2026-12-24T02:56:28Z",
+      "experiment": "exp-004",
+      "utc_hour": 2,
+      "arm": "B",
+      "query_ids": [
+        "exp-004-arm-b-dublin",
+        "exp-004-arm-b-regions"
+      ]
+    },
+    {
+      "at": "2026-12-24T02:58:27Z",
+      "experiment": "exp-004",
+      "utc_hour": 1,
+      "arm": "A",
+      "query_ids": [
+        "exp-004-arm-a"
+      ]
+    },
+    {
+      "at": "2026-12-24T02:58:28Z",
+      "experiment": "exp-004",
+      "utc_hour": 2,
+      "arm": "B",
+      "query_ids": [
+        "exp-004-arm-b-dublin",
+        "exp-004-arm-b-regions"
+      ]
     }
   ]
 }

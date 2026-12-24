@@ -58,7 +58,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Pinterest | Consumer technology | 1 | greenhouse | yes | https://www.pinterestcareers.com | Dublin | seed | 2026-12-24 |
 | Proofpoint | Cybersecurity | 1 | - | no | https://www.proofpoint.com/us/company/careers | Cork, Dublin | seed | 2026-12-24 |
 | PwC | Technology and professional services | 1 | - | no | https://www.pwc.ie/careers.html | Dublin, Cork, Galway, Limerick | seed | 2026-12-24 |
-| Qualcomm | Semiconductors | 1 | - | no | https://careers.qualcomm.com | Cork | seed | 2026-12-24 |
+| Qualcomm | Semiconductors | 1 | eightfold | no | https://careers.qualcomm.com | Cork | seed | 2026-12-24 |
 | Rapid7 | Cybersecurity | 1 | - | no | https://careers.rapid7.com | Dublin | seed | 2026-12-24 |
 | Reddit | Consumer technology | 1 | greenhouse | yes | https://redditinc.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
 | Revolut | Fintech | 1 | - | no | https://www.revolut.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
@@ -129,15 +129,19 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | University of Limerick | University and research | 2 | - | no | https://www.ul.ie/careers | Limerick | seed | 2026-12-24 |
 | Viatel | Telecoms and cloud | 2 | - | no | https://www.viatel.ie/careers | Dublin, Cork | seed | 2026-12-24 |
 | Wayflyer | Fintech | 2 | - | no | https://www.wayflyer.com/careers | Dublin | seed | 2026-12-24 |
+| Anduril Industries | Defense technology | 3 | greenhouse | yes | https://www.anduril.com/careers | Dublin | Greenhouse | 2026-12-24 |
 | Blacknight | Hosting and domains | 3 | - | no | https://www.blacknight.com/careers | Carlow | seed | 2026-12-24 |
-| Canonical | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
-| Demonware | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Canonical | discovered employer | 3 | greenhouse | yes | https://canonical.com/careers | Remote EMEA | LinkedIn | 2026-12-24 |
+| Demonware | discovered employer | 3 | workday | yes | https://careers.activision.com | Dublin | LinkedIn | 2026-12-24 |
+| Foxit | discovered employer | 3 | lever | yes | https://jobs.lever.co/foxitsoftware | Dublin | Lever | 2026-12-24 |
 | JPMorganChase | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | MEG Support Tools | Healthcare software | 3 | - | no | https://www.megsupporttools.com/careers | Dublin | seed | 2026-12-24 |
 | Morgan McKinley | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
-| eBay | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Whippy | AI communications platform | 3 | ashby | yes | https://jobs.ashbyhq.com/whippy | Dublin | Ashby | 2026-12-24 |
+| eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
+| mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 132. Verified ATS boards: 23.
+Total employers: 136. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -148,3 +152,7 @@ Total employers: 132. Verified ATS boards: 23.
 | 2026-12-24 | JPMorganChase | LinkedIn | unknown |
 | 2026-12-24 | eBay | LinkedIn | unknown |
 | 2026-12-24 | Demonware | LinkedIn | unknown |
+| 2026-12-24 | Whippy | Ashby | unknown |
+| 2026-12-24 | Anduril Industries | Greenhouse | unknown |
+| 2026-12-24 | mthree | Greenhouse | unknown |
+| 2026-12-24 | Foxit | Lever | unknown |

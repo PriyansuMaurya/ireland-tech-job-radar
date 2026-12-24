@@ -26,6 +26,8 @@ def new_db() -> dict:
         "query_stats": {},
         "source_stats": {},
         "alerts": [],
+        "arm_stats": {},
+        "arm_runs": [],
         "tuning_log": [],
         "experiments": [],
         "insights": [],
@@ -239,7 +241,7 @@ def merge_into_existing(existing: dict, record: dict, companies_registry: dict |
                   "posted_approx", "closing_date", "employment_type", "job_type", "salary", "req_ids",
                   "technologies", "skills", "technical_relevance", "experience_requirement", "entry_level",
                   "exact_entry", "is_intern", "is_graduate", "graduate_friendly", "min_years", "max_years",
-                  "sponsorship", "sponsorship_evidence", "work_authorisation", "eligibility_notes"):
+                  "sponsorship", "sponsorship_evidence", "work_authorisation", "eligibility_notes", "caveats", "arm", "posted_unknown", "posted_date"):
             if record.get(f) not in (None, "", []):
                 existing[f] = record[f]
         if record.get("discovery_url"):
@@ -266,10 +268,32 @@ def merge_into_existing(existing: dict, record: dict, companies_registry: dict |
     return changes
 
 
+# Field mapping for external seen-job databases such as job-intel db.json.
+SEED_FIELD_MAP = {
+    "company": ["company", "employer", "company_name"],
+    "title": ["title", "job_title", "role", "name"],
+    "location": ["location", "job_location"],
+    "url": ["url", "apply_url", "original_url", "link", "job_url"],
+    "source": ["source", "platform", "ats", "source_platform"],
+    "ats": ["ats", "platform", "source"],
+    "first_detected": ["first_detected", "first_seen", "discovered_at"],
+    "updated": ["updated", "last_checked", "last_seen"],
+    "status": ["status", "application_status", "state"],
+}
+
+
+def _seed_pick(item: dict, target: str):
+    for field in SEED_FIELD_MAP.get(target, [target]):
+        val = item.get(field)
+        if val not in (None, ""):
+            return val
+    return None
+
+
 def seed_key_for(item: dict) -> dict:
-    comp = norm_company(item.get("company") or item.get("employer") or item.get("company_name"))
-    title = norm_title(item.get("title") or item.get("job_title") or item.get("role") or item.get("name"))
-    loc = item.get("location") or item.get("job_location") or ""
+    comp = norm_company(_seed_pick(item, "company"))
+    title = norm_title(_seed_pick(item, "title"))
+    loc = str(_seed_pick(item, "location") or "")
     city = lower_norm(re.sub(r"\b(?:county|co\.?)\b", "", loc))
     city = re.sub(r"[^a-z0-9 ]+", " ", city).strip()
     city_first = city.split(",")[0].strip() if city else "ireland"
@@ -282,38 +306,66 @@ def seed_key_for(item: dict) -> dict:
         u = norm_url(item.get(f))
         if u:
             keys[f"url:{u}"] = True
-    return {"keys": list(keys), "company": item.get("company") or item.get("employer"), "title": item.get("title"), "location": loc, "url": item.get("url") or item.get("apply_url") or item.get("link")}
+    return {
+        "keys": list(keys),
+        "company": _seed_pick(item, "company"), "title": _seed_pick(item, "title"),
+        "location": loc, "url": _seed_pick(item, "url"),
+        "source": _seed_pick(item, "source"), "ats": _seed_pick(item, "ats"),
+        "first_detected": _seed_pick(item, "first_detected"),
+        "updated": _seed_pick(item, "updated"), "status": _seed_pick(item, "status"),
+        "present_fields": sorted(k for k in item.keys() if not str(k).startswith("_")),
+    }
 
 
-def import_seed(db: dict, seed_path: str) -> int:
+def import_seed(db: dict, seed_path: str) -> dict:
     data = load_json(seed_path)
     if data is None:
         raise FileNotFoundError(seed_path)
     items: list[dict] = []
+    container = ""
     if isinstance(data, list):
         items = [x for x in data if isinstance(x, dict)]
+        container = "list"
     elif isinstance(data, dict):
-        if isinstance(data.get("jobs"), dict):
-            items = [v for v in data["jobs"].values() if isinstance(v, dict)]
-        elif isinstance(data.get("jobs"), list):
-            items = [x for x in data["jobs"] if isinstance(x, dict)]
-        elif isinstance(data.get("seen"), (list, dict)):
-            seen = data["seen"]
-            if isinstance(seen, dict):
-                items = [v if isinstance(v, dict) else {"title": k} for k, v in seen.items()]
+        for key in ("vacancies", "jobs"):
+            val = data.get(key)
+            if isinstance(val, dict):
+                items = [v if isinstance(v, dict) else {"title": k} for k, v in val.items()]
+                container = key
+                break
+            if isinstance(val, list):
+                items = [x for x in val if isinstance(x, dict)]
+                container = key
+                break
+        if not container:
+            if isinstance(data.get("seen"), (list, dict)):
+                seen = data["seen"]
+                if isinstance(seen, dict):
+                    items = [v if isinstance(v, dict) else {"title": k} for k, v in seen.items()]
+                else:
+                    items = [x for x in seen if isinstance(x, dict)]
+                container = "seen"
+            elif isinstance(data.get("records"), list):
+                items = [x for x in data["records"] if isinstance(x, dict)]
+                container = "records"
             else:
-                items = [x for x in seen if isinstance(x, dict)]
-        elif isinstance(data.get("records"), list):
-            items = [x for x in data["records"] if isinstance(x, dict)]
-        else:
-            # A flat mapping of ids to job dicts.
-            vals = [v for v in data.values() if isinstance(v, dict) and ("title" in v or "job_title" in v)]
-            items = vals
-    seed = db["seed"]
+                vals = [v for v in data.values() if isinstance(v, dict) and ("title" in v or "job_title" in v)]
+                items = vals
+                container = "flat-mapping"
+    seed = db.setdefault("seed", {"keys": {}, "urls": {}, "count": 0, "imported_at": None, "source_file": None})
     added = 0
+    skipped_duplicates = 0
+    missing_counts: dict[str, int] = {}
+    field_presence: dict[str, int] = {}
+    source_values: dict[str, int] = {}
+    status_values: dict[str, int] = {}
     for item in items:
         info = seed_key_for(item)
         if not info["keys"]:
+            continue
+        # Skip an entry when all of its keys are already present in the seed.
+        if all((k in seed.get("keys", {}) if not k.startswith("url:") else k[4:] in seed.get("urls", {})) for k in info["keys"]):
+            skipped_duplicates += 1
             continue
         for k in info["keys"]:
             if k.startswith("url:"):
@@ -321,10 +373,39 @@ def import_seed(db: dict, seed_path: str) -> int:
             else:
                 seed["keys"][k] = {"company": info["company"], "title": info["title"], "location": info["location"], "url": info["url"]}
         added += 1
-    seed["count"] = len(items)
+        for target in ("company", "title", "location", "url", "source", "ats", "first_detected", "updated", "status"):
+            if info.get(target) in (None, ""):
+                missing_counts[target] = missing_counts.get(target, 0) + 1
+            else:
+                field_presence[target] = field_presence.get(target, 0) + 1
+        if info.get("source"):
+            source_values[str(info["source"])] = source_values.get(str(info["source"]), 0) + 1
+        if info.get("status"):
+            status_values[str(info["status"])] = status_values.get(str(info["status"]), 0) + 1
+    seed["count"] = added
     seed["imported_at"] = iso()
     seed["source_file"] = os.path.basename(seed_path)
-    return added
+    seed["container"] = container
+    if isinstance(data, dict) and isinstance(data.get("_meta"), dict):
+        seed["meta_note"] = data["_meta"].get("note", "")
+        seed["truncated"] = bool(data["_meta"].get("truncated"))
+        seed["expected_roles"] = data["_meta"].get("expected_roles")
+    seed["schema"] = {
+        "container": container,
+        "records_seen": len(items),
+        "records_imported": added,
+        "duplicates_skipped": skipped_duplicates,
+        "field_mapping": SEED_FIELD_MAP,
+        "field_presence": field_presence,
+        "missing_counts": missing_counts,
+        "source_values": source_values,
+        "status_values": status_values,
+        "mapping_note": "Imported by mapping platform to source and ats, last_checked to updated, and application_status to status. Original fields are preserved in data/seed-db.json.",
+        "truncated": seed.get("truncated", False),
+        "expected_roles": seed.get("expected_roles"),
+    }
+    return {"imported": added, "duplicates_skipped": skipped_duplicates, "records_seen": len(items), "container": container,
+            "missing_counts": missing_counts, "source_values": source_values, "status_values": status_values}
 
 
 # ---------------------------------------------------------------------------

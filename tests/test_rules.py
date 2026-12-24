@@ -10,7 +10,11 @@ from radar.classify import (  # noqa: E402
     classify_experience, classify_job_type, classify_location, classify_sponsorship, classify_tech,
     extract_salary,
 )
-from radar.store import norm_company, norm_title  # noqa: E402
+import json  # noqa: E402
+import tempfile  # noqa: E402
+
+from radar.score import is_strong_alert, rank_tier, sort_newest  # noqa: E402
+from radar.store import import_seed, norm_company, norm_title  # noqa: E402
 
 
 class LocationTests(unittest.TestCase):
@@ -139,6 +143,54 @@ class MiscTests(unittest.TestCase):
         self.assertEqual(norm_company("Dun & Bradstreet, Ltd."), "dun and bradstreet")
         self.assertEqual(norm_title("Associate Software Engineer (R-20349)"), "associate software engineer")
         self.assertEqual(norm_title("Software Engineer, New Grad - Dublin"), "software engineer new grad")
+
+
+class UnknownDateAndArmTests(unittest.TestCase):
+    def test_missing_date_is_unknown_and_never_new(self):
+        job = {"posted_at": None, "posted_date": "Unknown", "posted_unknown": True, "entry_level": True,
+               "exact_entry": True, "is_graduate": True, "match_score": 0.95, "status": "verified"}
+        self.assertEqual(rank_tier(job), 5)
+        self.assertFalse(is_strong_alert(job))
+        dated = dict(job, posted_at="2026-12-23T10:00:00Z", posted_unknown=False, posted_date="2026-12-23")
+        self.assertEqual(rank_tier(dated), 1)
+        self.assertEqual(sort_newest([job, dated])[0], dated)
+
+    def test_exp004_query_arms(self):
+        with open(os.path.join(ROOT, "data", "queries.json"), encoding="utf-8") as f:
+            queries = json.load(f)["queries"]
+        exp = [q for q in queries if q.get("experiment") == "exp-004"]
+        arm_a = [q for q in exp if str(q.get("arm")).upper() == "A"]
+        arm_b = [q for q in exp if str(q.get("arm")).upper() == "B"]
+        self.assertEqual(len(arm_a), 1)
+        self.assertEqual(len(arm_b), 2)
+        for site in ("greenhouse.io", "jobs.lever.co", "jobs.ashbyhq.com", "smartrecruiters.com", "workable.com"):
+            self.assertIn(site, arm_a[0]["query"])
+        self.assertIn("Dublin", arm_b[0]["query"])
+        regional = arm_b[1]["query"]
+        for city in ("Galway", "Cork", "Limerick", "Waterford"):
+            self.assertIn(city, regional)
+
+    def test_seed_import_maps_fields(self):
+        seed = {"vacancies": {"X::1": {
+            "company": "X", "title": "Graduate Software Engineer", "location": "Dublin, Ireland",
+            "url": "https://example.com/jobs/1", "platform": "greenhouse",
+            "first_detected": "2026-12-19 01:56", "last_checked": "2026-12-24 02:00",
+            "application_status": "unknown"}}}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(seed, f)
+            path = f.name
+        try:
+            db = {}
+            stats = import_seed(db, path)
+            self.assertEqual(stats["imported"], 1)
+            self.assertEqual(stats["duplicates_skipped"], 0)
+            self.assertEqual(db["seed"]["count"], 1)
+            self.assertEqual(stats["source_values"], {"greenhouse": 1})
+            self.assertEqual(stats["status_values"], {"unknown": 1})
+            self.assertEqual(len(db["seed"]["urls"]), 1)
+            self.assertIn("https://example.com/jobs/1", db["seed"]["urls"])
+        finally:
+            os.unlink(path)
 
 
 if __name__ == "__main__":

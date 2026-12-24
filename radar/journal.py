@@ -6,6 +6,7 @@ import os
 import subprocess
 from collections import Counter, defaultdict
 
+from .daily_report import render_daily_report
 from .report import public_record, select_new, verified_jobs
 from .score import is_strong_alert, sort_newest, sort_ranked
 from .util import iso, load_json, md_escape, now_utc, parse_iso, save_json, truncate
@@ -61,7 +62,7 @@ This file holds the durable rules and learnings for Pre's Ireland technology job
 - If a job is only on an aggregator, try to find the original through the employer board registry, requisition IDs, or an external apply link.
 - One job across LinkedIn, Indeed, Google, Greenhouse, the company site, Glassdoor and Reddit is one job. Dedupe by ATS canonical ID, requisition ID, URL, employer plus title plus city, then fuzzy title for the same employer and city.
 - Reject dead, expired, closed, duplicate and obviously scraped jobs. Never report them as new.
-- Record the best date when the exact posting time is missing and mark it approximate.
+- If the posting date is missing, keep it unknown and never rank the role as new or fresh. If only a date is shown, mark it approximate.
 - Do not re-report a job unless something meaningful changed, such as salary appearing, a closing date appearing, reopening, or a confirmed posting date.
 
 ## Query rules
@@ -91,7 +92,7 @@ def _job_row(r: dict) -> list:
     return [
         r.get("match_score"), r.get("rank_tier"), r.get("company"), r.get("title"),
         r.get("location"), r.get("work_arrangement"), r.get("experience_requirement"),
-        r.get("job_type"), r.get("posted_date"), r.get("sponsorship"),
+        r.get("job_type"), "Unknown" if r.get("posted_unknown") or not r.get("posted_at") else (r.get("posted_date") or str(r.get("posted_at"))[:10]), r.get("sponsorship"),
         r.get("source_platform"), r.get("original_url"), r.get("apply_url"),
     ]
 
@@ -110,7 +111,7 @@ def _job_details(r: dict, heading_level: str = "###") -> str:
         ["Remote, hybrid or onsite", r.get("work_arrangement")],
         ["Experience requirement", r.get("experience_requirement")],
         ["Job type", r.get("job_type")],
-        ["Posting date and time", f"{r.get('posted_at')} ({'approximate' if r.get('posted_approx') else 'exact'})"],
+        ["Posting date and time", "Unknown (posting date not shown; never ranked as new)" if r.get('posted_unknown') or not r.get('posted_at') else f"{r.get('posted_at')} ({'approximate' if r.get('posted_approx') else 'exact'})"],
         ["Closing date", r.get("closing_date") or "Not stated"],
         ["Salary", r.get("salary") or "Not stated"],
         ["Technologies and skills", ", ".join(r.get("technologies", [])) or "Not detected"],
@@ -122,9 +123,13 @@ def _job_details(r: dict, heading_level: str = "###") -> str:
         ["Apply URL", r.get("apply_url")],
         ["Discovery URL", r.get("discovery_url") or "Same as original"],
         ["Verification timestamp", r.get("verification_timestamp")],
+        ["Query arm (exp-004)", r.get("arm") or "not assigned"],
         ["Match score breakdown", ", ".join(f"{k} {v}" for k, v in (r.get("score_breakdown") or {}).items())],
     ]
     lines.append(_table(["Field", "Value"], rows))
+    if r.get("caveats"):
+        lines.append("")
+        lines.append("**Caveats:** " + "; ".join(r["caveats"]))
     if r.get("eligibility_notes"):
         lines.append("")
         lines.append("**Eligibility check:** " + "; ".join(r["eligibility_notes"]))
@@ -236,7 +241,12 @@ def render_readme(db: dict, companies_reg, sources_reg, queries_reg, profile: di
         "python3 radar.py scoreboard",
         "python3 radar.py tune",
         "",
-        "# Import the 349-role seed database from Buffy's work folder",
+        "# Activate the exp-004 query arm for the current UTC hour (odd = arm A, even = arm B)",
+        "python3 radar.py arm",
+        "python3 radar.py arm --hour 1 --no-journal",
+        "",
+        "# Import the seed database (maps platform to source and ats, last_checked to updated, application_status to status)",
+        "python3 radar.py import-seed data/seed-db.json",
         "python3 radar.py import-seed /mnt/archil/buffy/work/job-intel/db.json",
         "",
         "# Rebuild all journal files, or verify one stored job again",
@@ -268,14 +278,20 @@ def render_readme(db: dict, companies_reg, sources_reg, queries_reg, profile: di
         "}",
         "```",
         "",
-        "Accepted fields: `company`, `title`, `location`, `url` (required), `source`, `source_platform`, `query_id`, `posted_hint`. The pipeline then:",
+        "Accepted fields: `company`, `title`, `location`, `url` (required), `source`, `source_platform`, `query_id`, `arm`, `caveats`, `posted_hint`. Use `query_id` from `data/queries.json` or pass `arm` as A or B so the scoreboard can compare exp-004 arms. The pipeline then:",
         "",
         "1. Fetches the page. For aggregator links it tries to resolve the original employer or ATS posting through the company registry, requisition IDs or external apply links.",
         "2. Verifies the job is live, in the Republic of Ireland, a technology role, and entry-level suitable. It reads the description, not the board label.",
         "3. Extracts experience, job type, dates, salary, technologies and sponsorship evidence.",
         "4. Scores the match from 0 to 1 and assigns a rank tier from 1 to 5.",
         "5. Dedupes by ATS ID, requisition ID, URL, employer plus title plus city and fuzzy title. The original employer or ATS page is canonical.",
-        "6. Updates `data/db.json`, writes the journal files and commits if the repo is a git clone. It prints an alert at once for a strong new job.",
+        "6. Updates `data/db.json`, writes the journal files and the daily report, and commits if the repo is a git clone. It prints an alert at once for a strong new job.",
+        "",
+        "Hard rules: a missing posting date stays unknown and is never ranked as a new or fresh role; a role must be in the Republic of Ireland or Ireland-based remote; genuine 2+ years experience is rejected even if the label says junior; agency ads that hide the employer are rejected; never apply to anything and never contact an employer. Only new or materially changed roles are reported.",
+        "",
+        "## Query arms (exp-004)",
+        "",
+        "The 2-hourly workflow alternates arms by UTC hour. Odd UTC hours activate arm A, the top ATS bundle query for Greenhouse, Lever, Ashby, SmartRecruiters and Workable with Ireland graduate or junior terms. Even UTC hours activate arm B, one broad Dublin query and one broad Galway, Cork, Limerick or Waterford query. The scheduled workflow runs hourly so each arm gets one run every two hours. `python3 radar.py arm` writes `data/active-arm.json` and logs the active arm. Every verified job records the arm from its query id or candidate file, and `scoreboard` compares arms.",
         "",
         "Set `RADAR_ALERT_WEBHOOK` to a Slack, Discord or ntfy webhook URL to push strong alerts out of the terminal. The value stays in the environment, never in the repo.",
         "",
@@ -289,12 +305,13 @@ def render_readme(db: dict, companies_reg, sources_reg, queries_reg, profile: di
         "- [metrics.md](metrics.md): overall metrics, source and query scoreboard, ranking tiers and daily trend.",
         "- [experiments.md](experiments.md): tests run and results.",
         "- [knowledge/job-search.md](knowledge/job-search.md): durable rules and learnings.",
+        "- [reports/daily/](reports/daily/): one progress report per day with the 11 fixed sections, badges, emoji and tables. Green marks new or success, blue marks open, amber marks a warning and red marks a failure.",
         "",
         "## Data model",
         "",
         "`data/db.json` stores verified jobs, rejected candidates, submissions, runs, query stats, source stats, alerts, tuning log and experiments. Each job record has:",
         "",
-        "`id`, `company`, `title`, `location`, `city`, `work_arrangement`, `experience_requirement`, `min_years`, `max_years`, `entry_level`, `exact_entry`, `job_type`, `posted_at`, `posted_date`, `posted_approx`, `closing_date`, `salary`, `technologies`, `skills`, `technical_relevance`, `sponsorship`, `sponsorship_evidence`, `work_authorisation`, `source_platform`, `discovery_platform`, `original_url`, `apply_url`, `discovery_url`, `canonical_id`, `req_ids`, `verification_timestamp`, `verified`, `match_score`, `score_breakdown`, `rank_tier`, `status`, `eligibility_notes`, `aliases`, `change_log`, `first_seen`, `last_seen`.",
+        "`id`, `company`, `title`, `location`, `city`, `work_arrangement`, `experience_requirement`, `min_years`, `max_years`, `entry_level`, `exact_entry`, `job_type`, `posted_at`, `posted_date`, `posted_approx`, `closing_date`, `salary`, `technologies`, `skills`, `technical_relevance`, `sponsorship`, `sponsorship_evidence`, `work_authorisation`, `source_platform`, `discovery_platform`, `original_url`, `apply_url`, `discovery_url`, `canonical_id`, `req_ids`, `verification_timestamp`, `verified`, `match_score`, `score_breakdown`, `rank_tier`, `status`, `eligibility_notes`, `caveats`, `arm`, `posted_unknown`, `aliases`, `change_log`, `first_seen`, `last_seen`.",
         "",
         "`data/queries.json`, `data/sources.json` and `data/companies.json` are the living registries. `data/db.json` is the operational database.",
         "",
@@ -308,7 +325,7 @@ def render_readme(db: dict, companies_reg, sources_reg, queries_reg, profile: di
         "2. Fresh graduate or intern technology role.",
         "3. Fresh 0 to 1 year technical role.",
         "4. Strong technical role with unclear experience.",
-        "5. Older but still-open relevant role.",
+        "5. Older or still-open role with unknown posting date. Missing dates are never ranked as new or fresh.",
         "",
         "`report` defaults to newest first, then entry-level fit, technical match, sponsorship potential and employer quality. `report --sort rank` uses the tier order above. Daily journals use the tier order.",
         "",
@@ -746,6 +763,7 @@ def write_journal(root: str, db: dict, profile: dict, settings: dict, companies_
     write("metrics.md", render_metrics(db, queries_reg, sources_reg))
     write("experiments.md", render_experiments(db))
     write("knowledge/job-search.md", render_knowledge(db))
+    write(f"reports/daily/{day}.md", render_daily_report(db, day, companies_reg, sources_reg, queries_reg))
     return written
 
 

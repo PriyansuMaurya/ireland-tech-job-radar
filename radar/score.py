@@ -155,10 +155,13 @@ def compute_score(record: dict, companies_registry: dict | None = None, profile:
 
 
 def rank_tier(record: dict) -> int:
-    """1 best, 5 weakest. Ranking order from the brief."""
+    """1 best, 5 weakest. Ranking order from the brief.
+
+    A missing posting date is unknown and is never ranked as a fresh or new role.
+    """
+    if record.get("posted_unknown") or not record.get("posted_at"):
+        return 5
     age_h = age_hours(record.get("posted_at"))
-    if age_h is None:
-        age_h = age_hours(record.get("first_seen"))
     fresh = age_h is not None and age_h <= 168  # fresh = posted within 7 days
     if not fresh:
         return 5
@@ -175,7 +178,7 @@ def rank_tier(record: dict) -> int:
 def sort_newest(records: list[dict]) -> list[dict]:
     """Newest first, then entry-level fit, technical match, sponsorship, employer quality."""
     def key(r):
-        posted = parse_iso(r.get("posted_at") or r.get("first_seen"))
+        posted = None if r.get("posted_unknown") else parse_iso(r.get("posted_at"))
         ts = posted.timestamp() if posted else 0
         sb = r.get("score_breakdown", {})
         return (-ts, r.get("rank_tier", 5), -float(sb.get("experience_fit", 0)),
@@ -187,7 +190,7 @@ def sort_newest(records: list[dict]) -> list[dict]:
 def sort_ranked(records: list[dict]) -> list[dict]:
     """Fresh exact entry-level first, then fresh graduate/intern, fresh 0-1, unclear, older."""
     def key(r):
-        posted = parse_iso(r.get("posted_at") or r.get("first_seen"))
+        posted = None if r.get("posted_unknown") else parse_iso(r.get("posted_at"))
         ts = posted.timestamp() if posted else 0
         sb = r.get("score_breakdown", {})
         return (r.get("rank_tier", 5), -float(sb.get("experience_fit", 0)),

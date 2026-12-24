@@ -8,11 +8,11 @@ Access legend: `api` = public JSON endpoint used by the pipeline; `html` = publi
 
 | Source | Access | Adapter | Priority | Enabled | URL | Candidates | New | Valid rate | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Greenhouse | api | greenhouse | high | yes | https://boards-api.greenhouse.io/v1/boards/{token}/jobs | 7 | 4 | 86% | Public board and job API with full descriptions and posting dates. |
+| Greenhouse | api | greenhouse | high | yes | https://boards-api.greenhouse.io/v1/boards/{token}/jobs | 9 | 6 | 89% | Public board and job API with full descriptions and posting dates. |
 | Workday | api | workday | high | yes | https://myworkdayjobs.com | 0 | 0 | n/a | Public CXS list and job detail API on each tenant; can return HTTP 429. |
-| Lever | api | lever | high | yes | https://api.lever.co/v0/postings/{token}?mode=json | 4 | 2 | 100% | Public postings API with full descriptions and creation times. |
+| Lever | api | lever | high | yes | https://api.lever.co/v0/postings/{token}?mode=json | 5 | 3 | 100% | Public postings API with full descriptions and creation times. |
 | SmartRecruiters | api | smartrecruiters | high | yes | https://api.smartrecruiters.com/v1/companies/{company}/postings | 0 | 0 | n/a | Public postings API. |
-| Ashby | api | ashby | high | yes | https://api.ashbyhq.com/posting-api/job-board/{token} | 0 | 0 | n/a | Public job board API. |
+| Ashby | api | ashby | high | yes | https://api.ashbyhq.com/posting-api/job-board/{token} | 1 | 1 | 100% | Public job board API. |
 | Teamtailor | submit | - | normal | yes | https://*.teamtailor.com | 0 | 0 | n/a | Manual discovery. Submit the original posting URL. |
 | Workable | submit | - | normal | yes | https://apply.workable.com | 0 | 0 | n/a | Manual discovery. Submit the original posting URL. |
 | Personio | submit | - | normal | yes | https://*.personio.de | 0 | 0 | n/a | Manual discovery. Submit the original posting URL. |

@@ -1,0 +1,19 @@
+{
+  "experiment": "exp-004",
+  "utc_hour": 2,
+  "active_arm": "B",
+  "rule": "odd UTC hours run arm A (top ATS bundle); even UTC hours run arm B (Dublin broad query and regional broad query)",
+  "queries": [
+    {
+      "id": "exp-004-arm-b-dublin",
+      "query": "Dublin (graduate OR junior OR \"entry level\" OR intern) (software OR developer OR engineer OR data OR cloud) job",
+      "group": "exp-004 arm B: broad Dublin query"
+    },
+    {
+      "id": "exp-004-arm-b-regions",
+      "query": "(Galway OR Cork OR Limerick OR Waterford) (graduate OR junior OR \"entry level\" OR intern) (software OR developer OR engineer OR data OR cloud) job",
+      "group": "exp-004 arm B: broad regional query"
+    }
+  ],
+  "activated_at": "2026-12-24T02:58:28Z"
+}

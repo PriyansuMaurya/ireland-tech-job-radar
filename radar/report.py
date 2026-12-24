@@ -49,7 +49,9 @@ def _fmt_job_text(r: dict, idx: int | None = None) -> str:
     lines.append(f"  Match score: {r.get('match_score')} | Rank tier: {r.get('rank_tier')} | Status: {r.get('status')}")
     lines.append(f"  Location: {r.get('location')} | Work arrangement: {r.get('work_arrangement')} | City: {r.get('city')}")
     lines.append(f"  Experience requirement: {r.get('experience_requirement')} | Entry level: {r.get('entry_level')} | Job type: {r.get('job_type')}")
-    lines.append(f"  Posted: {r.get('posted_at')} ({'approximate' if r.get('posted_approx') else 'exact'}) | Closing date: {r.get('closing_date') or 'Not stated'} | Salary: {r.get('salary') or 'Not stated'}")
+    posted_label = "Unknown (posting date not shown)" if r.get("posted_unknown") or not r.get("posted_at") else f"{r.get('posted_at')} ({'approximate' if r.get('posted_approx') else 'exact'})"
+    lines.append(f"  Posted: {posted_label} | Closing date: {r.get('closing_date') or 'Not stated'} | Salary: {r.get('salary') or 'Not stated'}")
+    lines.append(f"  Arm: {r.get('arm') or 'not assigned'} | Ranked as new: {'no' if r.get('posted_unknown') else 'yes'}")
     lines.append(f"  Technologies and skills: {', '.join(r.get('technologies', [])) or 'Not detected'}")
     lines.append(f"  Sponsorship: {r.get('sponsorship')} | Work authorisation: {r.get('work_authorisation')}")
     lines.append(f"  Source platform: {r.get('source_platform')} | Discovery platform: {r.get('discovery_platform') or 'Direct submit'}")
@@ -61,6 +63,8 @@ def _fmt_job_text(r: dict, idx: int | None = None) -> str:
     lines.append(f"  Score breakdown: " + ", ".join(f"{k}={v}" for k, v in sb.items()))
     if r.get("eligibility_notes"):
         lines.append("  Eligibility notes: " + "; ".join(r["eligibility_notes"]))
+    if r.get("caveats"):
+        lines.append("  Caveats: " + "; ".join(r["caveats"]))
     if r.get("experience_reasons"):
         lines.append("  Experience evidence: " + "; ".join(r["experience_reasons"][:2]))
     lines.append(f"  Description excerpt: {r.get('description_excerpt', '')[:400]}")

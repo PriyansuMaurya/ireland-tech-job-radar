@@ -1370,6 +1370,48 @@
       "status": "active",
       "interval_hours": 2,
       "notes": "University, research and public sector discovery. Check entry-level suitability in the description."
+    },
+    {
+      "id": "exp-004-arm-a",
+      "group": "exp-004 arm A: top ATS bundle",
+      "adapter": "google",
+      "engine": "google",
+      "arm": "A",
+      "experiment": "exp-004",
+      "query": "(site:job-boards.greenhouse.io OR site:boards.greenhouse.io OR site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:jobs.smartrecruiters.com OR site:apply.workable.com) Ireland (graduate OR junior OR intern OR \"entry level\") (software OR developer OR engineer)",
+      "location": "Ireland",
+      "enabled": true,
+      "status": "active",
+      "interval_hours": 2,
+      "notes": "exp-004 arm A. Runs on odd UTC hours. Top ATS bundle with Ireland graduate or junior terms."
+    },
+    {
+      "id": "exp-004-arm-b-dublin",
+      "group": "exp-004 arm B: broad Dublin query",
+      "adapter": "google",
+      "engine": "google",
+      "arm": "B",
+      "experiment": "exp-004",
+      "query": "Dublin (graduate OR junior OR \"entry level\" OR intern) (software OR developer OR engineer OR data OR cloud) job",
+      "location": "Dublin, Ireland",
+      "enabled": true,
+      "status": "active",
+      "interval_hours": 2,
+      "notes": "exp-004 arm B. Runs on even UTC hours. One broad Dublin query."
+    },
+    {
+      "id": "exp-004-arm-b-regions",
+      "group": "exp-004 arm B: broad regional query",
+      "adapter": "google",
+      "engine": "google",
+      "arm": "B",
+      "experiment": "exp-004",
+      "query": "(Galway OR Cork OR Limerick OR Waterford) (graduate OR junior OR \"entry level\" OR intern) (software OR developer OR engineer OR data OR cloud) job",
+      "location": "Ireland",
+      "enabled": true,
+      "status": "active",
+      "interval_hours": 2,
+      "notes": "exp-004 arm B. Runs on even UTC hours. One broad query for Galway, Cork, Limerick or Waterford."
     }
   ]
 }

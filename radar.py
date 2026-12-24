@@ -75,7 +75,16 @@ def _source_id_from_input(src: str | None, url: str) -> tuple[str, str]:
     return sid, plat
 
 
-def _normalize_cli_candidate(args) -> dict:
+def _query_arm(queries: dict, query_id: str | None) -> str:
+    if not query_id:
+        return ""
+    for q in queries.get("queries", []):
+        if q.get("id") == query_id:
+            return str(q.get("arm") or "")
+    return ""
+
+
+def _normalize_cli_candidate(args, queries: dict | None = None) -> dict:
     url = (args.url or "").strip()
     src = args.source or ""
     sid, plat = _source_id_from_input(src, url)
@@ -85,10 +94,17 @@ def _normalize_cli_candidate(args) -> dict:
     }
     if args.query_id:
         cand["query_id"] = args.query_id
+    arm = (getattr(args, "arm", "") or "").strip().upper()
+    if not arm and args.query_id and queries:
+        arm = _query_arm(queries, args.query_id).upper()
+    if arm:
+        cand["arm"] = arm
+    for c in (getattr(args, "caveat", None) or []):
+        cand.setdefault("caveats", []).append(c)
     return cand
 
 
-def _normalize_file_candidate(obj: dict) -> dict:
+def _normalize_file_candidate(obj: dict, queries: dict | None = None) -> dict:
     url = (obj.get("url") or obj.get("apply_url") or obj.get("original_url") or obj.get("link") or "").strip()
     src = obj.get("source") or obj.get("source_id") or obj.get("discovery_platform") or ""
     sid, plat = _source_id_from_input(src, url)
@@ -99,6 +115,15 @@ def _normalize_file_candidate(obj: dict) -> dict:
     }
     if obj.get("query_id"):
         cand["query_id"] = obj["query_id"]
+    arm = str(obj.get("arm") or "").strip().upper()
+    if not arm and obj.get("query_id") and queries:
+        arm = _query_arm(queries, obj["query_id"]).upper()
+    if arm:
+        cand["arm"] = arm
+    if obj.get("caveats"):
+        cand["caveats"] = [str(x) for x in obj["caveats"]] if isinstance(obj["caveats"], list) else [str(obj["caveats"])]
+    if obj.get("posted_hint"):
+        cand["posted_hint"] = obj["posted_hint"]
     return cand
 
 
@@ -118,9 +143,9 @@ def cmd_submit(args):
         if not isinstance(data, list):
             print("Candidate file must contain one JSON object or a list of objects.")
             return 1
-        candidates.extend(_normalize_file_candidate(x) for x in data if isinstance(x, dict))
+        candidates.extend(_normalize_file_candidate(x, queries) for x in data if isinstance(x, dict))
     if args.url:
-        candidates.append(_normalize_cli_candidate(args))
+        candidates.append(_normalize_cli_candidate(args, queries))
     if not candidates:
         print("Give --url ... or --file path.json")
         return 1
@@ -247,6 +272,21 @@ def cmd_scoreboard(args):
         for sid, s in sorted(data.items(), key=lambda kv: (kv[1].get("new", 0), kv[1].get("valid", 0)), reverse=True):
             a = max(1, s.get("attempts", 0))
             print(f"  {sid:<22} {s.get('attempts',0):>5} {s.get('valid',0):>5} {s.get('duplicates',0):>4} {s.get('false_positives',0):>4} {s.get('new',0):>4} {100*s.get('entry_yes',0)/a:>5.0f}% {100*s.get('tech_yes',0)/a:>4.0f}% {100*s.get('sponsor_positive',0)/a:>6.0f}% {100*s.get('valid',0)/a:>8.0f}%")
+    print("\nQUERY ARM SCOREBOARD (exp-004)")
+    arms = db.get("arm_stats", {})
+    if not arms:
+        print("  No arm statistics yet. Run `python3 radar.py arm --activate` or submit candidates with arm A or B.")
+    else:
+        print(f"  {'arm':<6} {'found':>5} {'valid':>5} {'dup':>4} {'fp':>4} {'new':>4} {'entry':>6} {'tech':>5} {'sponsor':>7} {'precision':>9}")
+        for arm, s in sorted(arms.items()):
+            a = max(1, s.get("attempts", 0))
+            print(f"  {arm:<6} {s.get('attempts',0):>5} {s.get('valid',0):>5} {s.get('duplicates',0):>4} {s.get('false_positives',0):>4} {s.get('new',0):>4} {100*s.get('entry_yes',0)/a:>5.0f}% {100*s.get('tech_yes',0)/a:>4.0f}% {100*s.get('sponsor_positive',0)/a:>6.0f}% {100*s.get('valid',0)/a:>8.0f}%")
+        by_arm = {}
+        for j in db.get("jobs", {}).values():
+            if j.get("status") == "verified" and j.get("arm"):
+                by_arm[j["arm"]] = by_arm.get(j["arm"], 0) + 1
+        if by_arm:
+            print("  Verified jobs by arm: " + ", ".join(f"{k}: {v}" for k, v in sorted(by_arm.items())))
     print("\nQUERY SCOREBOARD")
     qs = db.get("query_stats", {})
     if not qs:
@@ -276,6 +316,33 @@ def cmd_tune(args):
             print(f"Changed {c['target']}: {c['from']} -> {c['to']} ({c['reason']})")
     else:
         print("No tuning changes. Thresholds: runs >= %s and candidates >= %s per query." % (settings.get("tuning_min_runs", 3), settings.get("tuning_min_attempts", 6)))
+    return 0
+
+
+def cmd_arm(args):
+    root = args.root
+    profile, settings, companies, sources_reg, queries = _context(root)
+    db = store.load_db(_paths(root)["db"])
+    hour = args.hour if args.hour is not None else now_utc().hour
+    arm = "A" if int(hour) % 2 == 1 else "B"
+    arm_queries = [q for q in queries.get("queries", []) if q.get("experiment") == "exp-004" and str(q.get("arm")).upper() == arm and q.get("enabled", True) and q.get("status") != "retired"]
+    state = {
+        "experiment": "exp-004", "utc_hour": int(hour), "active_arm": arm,
+        "rule": "odd UTC hours run arm A (top ATS bundle); even UTC hours run arm B (Dublin broad query and regional broad query)",
+        "queries": [{"id": q["id"], "query": q.get("query"), "group": q.get("group")} for q in arm_queries],
+        "activated_at": iso(),
+    }
+    if not args.no_save:
+        save_json(os.path.join(root, "data", "active-arm.json"), state)
+        db.setdefault("meta", {})["active_arm"] = arm
+        db.setdefault("meta", {})["active_arm_hour_utc"] = int(hour)
+        db.setdefault("arm_runs", []).append({"at": iso(), "experiment": "exp-004", "utc_hour": int(hour), "arm": arm, "query_ids": [q["id"] for q in arm_queries]})
+        if not args.no_journal:
+            write_journal(root, db, profile, settings, companies, sources_reg, queries)
+        _save_all(root, db, companies, queries, sources_reg)
+    print(f"exp-004 arm {arm} active for UTC hour {int(hour):02d} ({'odd' if int(hour) % 2 else 'even'} hour): {len(arm_queries)} queries")
+    for q in arm_queries:
+        print(f"  {q['id']}: {q.get('query')}")
     return 0
 
 
@@ -336,10 +403,11 @@ def cmd_import_seed(args):
     profile, settings, companies, sources_reg, queries = _context(root)
     db = store.load_db(_paths(root)["db"])
     try:
-        n = store.import_seed(db, args.path)
+        result = store.import_seed(db, args.path)
     except FileNotFoundError:
         print(f"Seed file not found: {args.path}")
         return 1
+    n = result["imported"]
     # Mark existing jobs that are in the seed as already seen.
     marked = 0
     for job in db.get("jobs", {}).values():
@@ -352,7 +420,15 @@ def cmd_import_seed(args):
     _save_all(root, db, companies, queries, sources_reg)
     if not args.no_commit:
         git_commit(root, f"Import seed database: {n} roles")
-    print(f"Imported {n} roles from {args.path}. Seed keys: {len(db['seed'].get('keys', {}))}, URLs: {len(db['seed'].get('urls', {}))}. Existing jobs marked seed: {marked}.")
+    print(f"Imported {n} roles from {args.path} (container: {result.get('container')}, records seen: {result.get('records_seen')}, skipped as duplicates: {result.get('duplicates_skipped')}).")
+    print(f"Seed keys: {len(db['seed'].get('keys', {}))}, URLs: {len(db['seed'].get('urls', {}))}. Existing jobs marked seed: {marked}.")
+    print("Field mapping: platform -> source and ats; last_checked -> updated; application_status -> status. Original fields stay unchanged in the seed file.")
+    if result.get("missing_counts"):
+        print("Missing fields in source records: " + ", ".join(f"{k}={v}" for k, v in sorted(result['missing_counts'].items())))
+    if result.get("source_values"):
+        print("Source/platform values: " + ", ".join(f"{k}={v}" for k, v in sorted(result['source_values'].items(), key=lambda kv: -kv[1])[:12]))
+    if result.get("status_values"):
+        print("Status values: " + ", ".join(f"{k}={v}" for k, v in sorted(result['status_values'].items(), key=lambda kv: -kv[1])[:8]))
     return 0
 
 
@@ -384,6 +460,8 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--source", default="", help="Discovery source id, eg linkedin-guest, google-ats-greenhouse, reddit-develeire")
     sp.add_argument("--source-platform", default="")
     sp.add_argument("--query-id", default="")
+    sp.add_argument("--arm", default="", help="exp-004 query arm: A or B")
+    sp.add_argument("--caveat", action="append", default=[], help="caveat to show on the job record (repeatable)")
     sp.add_argument("--file", default="", help="JSON file with one candidate or a list (use - for stdin)")
     sp.add_argument("--no-journal", action="store_true")
     sp.add_argument("--no-commit", action="store_true")
@@ -426,6 +504,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     sp = sub.add_parser("tune", help="apply learning-loop tuning rules")
     sp.set_defaults(func=cmd_tune)
+
+    sp = sub.add_parser("arm", help="activate or show the exp-004 query arm for a UTC hour")
+    sp.add_argument("--hour", type=int, default=None, help="UTC hour (default: current UTC hour)")
+    sp.add_argument("--no-save", action="store_true")
+    sp.add_argument("--no-journal", action="store_true")
+    sp.set_defaults(func=cmd_arm)
 
     sp = sub.add_parser("journal", help="regenerate journal files")
     sp.add_argument("--day", default=None)

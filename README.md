@@ -16,14 +16,14 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 
 | Metric | Value |
 | --- | --- |
-| Last cycle | 2026-12-24T02:38:01Z |
+| Last cycle | 2026-12-24T02:54:37Z |
 | Journal date | 2026-12-24 |
-| Verified unique jobs (new to this repo) | 14 |
-| Strong open jobs | 7 |
+| Verified unique jobs (new to this repo) | 18 |
+| Strong open jobs | 4 |
 | Rejected false positives | 5 |
-| Candidate attempts | 27 |
+| Candidate attempts | 31 |
 | Seed roles loaded | 0 |
-| Runs logged | 4 |
+| Runs logged | 6 |
 
 ## Commands
 
@@ -55,7 +55,12 @@ python3 radar.py report --json --limit 20
 python3 radar.py scoreboard
 python3 radar.py tune
 
-# Import the 349-role seed database from Buffy's work folder
+# Activate the exp-004 query arm for the current UTC hour (odd = arm A, even = arm B)
+python3 radar.py arm
+python3 radar.py arm --hour 1 --no-journal
+
+# Import the seed database (maps platform to source and ats, last_checked to updated, application_status to status)
+python3 radar.py import-seed data/seed-db.json
 python3 radar.py import-seed /mnt/archil/buffy/work/job-intel/db.json
 
 # Rebuild all journal files, or verify one stored job again
@@ -87,14 +92,20 @@ python3 radar.py submit --company "Dun & Bradstreet" --title "Graduate Software 
 }
 ```
 
-Accepted fields: `company`, `title`, `location`, `url` (required), `source`, `source_platform`, `query_id`, `posted_hint`. The pipeline then:
+Accepted fields: `company`, `title`, `location`, `url` (required), `source`, `source_platform`, `query_id`, `arm`, `caveats`, `posted_hint`. Use `query_id` from `data/queries.json` or pass `arm` as A or B so the scoreboard can compare exp-004 arms. The pipeline then:
 
 1. Fetches the page. For aggregator links it tries to resolve the original employer or ATS posting through the company registry, requisition IDs or external apply links.
 2. Verifies the job is live, in the Republic of Ireland, a technology role, and entry-level suitable. It reads the description, not the board label.
 3. Extracts experience, job type, dates, salary, technologies and sponsorship evidence.
 4. Scores the match from 0 to 1 and assigns a rank tier from 1 to 5.
 5. Dedupes by ATS ID, requisition ID, URL, employer plus title plus city and fuzzy title. The original employer or ATS page is canonical.
-6. Updates `data/db.json`, writes the journal files and commits if the repo is a git clone. It prints an alert at once for a strong new job.
+6. Updates `data/db.json`, writes the journal files and the daily report, and commits if the repo is a git clone. It prints an alert at once for a strong new job.
+
+Hard rules: a missing posting date stays unknown and is never ranked as a new or fresh role; a role must be in the Republic of Ireland or Ireland-based remote; genuine 2+ years experience is rejected even if the label says junior; agency ads that hide the employer are rejected; never apply to anything and never contact an employer. Only new or materially changed roles are reported.
+
+## Query arms (exp-004)
+
+The 2-hourly workflow alternates arms by UTC hour. Odd UTC hours activate arm A, the top ATS bundle query for Greenhouse, Lever, Ashby, SmartRecruiters and Workable with Ireland graduate or junior terms. Even UTC hours activate arm B, one broad Dublin query and one broad Galway, Cork, Limerick or Waterford query. The scheduled workflow runs hourly so each arm gets one run every two hours. `python3 radar.py arm` writes `data/active-arm.json` and logs the active arm. Every verified job records the arm from its query id or candidate file, and `scoreboard` compares arms.
 
 Set `RADAR_ALERT_WEBHOOK` to a Slack, Discord or ntfy webhook URL to push strong alerts out of the terminal. The value stays in the environment, never in the repo.
 
@@ -108,12 +119,13 @@ Set `RADAR_ALERT_WEBHOOK` to a Slack, Discord or ntfy webhook URL to push strong
 - [metrics.md](metrics.md): overall metrics, source and query scoreboard, ranking tiers and daily trend.
 - [experiments.md](experiments.md): tests run and results.
 - [knowledge/job-search.md](knowledge/job-search.md): durable rules and learnings.
+- [reports/daily/](reports/daily/): one progress report per day with the 11 fixed sections, badges, emoji and tables. Green marks new or success, blue marks open, amber marks a warning and red marks a failure.
 
 ## Data model
 
 `data/db.json` stores verified jobs, rejected candidates, submissions, runs, query stats, source stats, alerts, tuning log and experiments. Each job record has:
 
-`id`, `company`, `title`, `location`, `city`, `work_arrangement`, `experience_requirement`, `min_years`, `max_years`, `entry_level`, `exact_entry`, `job_type`, `posted_at`, `posted_date`, `posted_approx`, `closing_date`, `salary`, `technologies`, `skills`, `technical_relevance`, `sponsorship`, `sponsorship_evidence`, `work_authorisation`, `source_platform`, `discovery_platform`, `original_url`, `apply_url`, `discovery_url`, `canonical_id`, `req_ids`, `verification_timestamp`, `verified`, `match_score`, `score_breakdown`, `rank_tier`, `status`, `eligibility_notes`, `aliases`, `change_log`, `first_seen`, `last_seen`.
+`id`, `company`, `title`, `location`, `city`, `work_arrangement`, `experience_requirement`, `min_years`, `max_years`, `entry_level`, `exact_entry`, `job_type`, `posted_at`, `posted_date`, `posted_approx`, `closing_date`, `salary`, `technologies`, `skills`, `technical_relevance`, `sponsorship`, `sponsorship_evidence`, `work_authorisation`, `source_platform`, `discovery_platform`, `original_url`, `apply_url`, `discovery_url`, `canonical_id`, `req_ids`, `verification_timestamp`, `verified`, `match_score`, `score_breakdown`, `rank_tier`, `status`, `eligibility_notes`, `caveats`, `arm`, `posted_unknown`, `aliases`, `change_log`, `first_seen`, `last_seen`.
 
 `data/queries.json`, `data/sources.json` and `data/companies.json` are the living registries. `data/db.json` is the operational database.
 
@@ -127,7 +139,7 @@ Rank tiers:
 2. Fresh graduate or intern technology role.
 3. Fresh 0 to 1 year technical role.
 4. Strong technical role with unclear experience.
-5. Older but still-open relevant role.
+5. Older or still-open role with unknown posting date. Missing dates are never ranked as new or fresh.
 
 `report` defaults to newest first, then entry-level fit, technical match, sponsorship potential and employer quality. `report --sort rank` uses the tier order above. Daily journals use the tier order.
 
@@ -135,14 +147,14 @@ Rank tiers:
 
 | Score | Tier | Company | Title | Location | Arrangement | Experience | Job type | Posted | Sponsorship | Source | Original URL | Apply URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0.96 | 1 | Qualcomm | FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork | Cork, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-23 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152 | https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152 |
 | 0.899 | 1 | Dun & Bradstreet | Associate Software Engineer (R-20349) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0 | https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0/apply |
 | 0.915 | 1 | Dun & Bradstreet | Associate AI Software Engineer (R-20368) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349 | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349/apply |
 | 0.899 | 1 | Dun & Bradstreet | Associate Data Engineer (R-20378) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961 | https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961/apply |
-| 0.934 | 1 | Demonware | 2027 Summer Co-Ops - Software Development - Demonware (Dublin) | Dublin, IE | Onsite | Graduate or entry level (description) | Internship | 2026-12-23 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081 | https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081 |
-| 0.934 | 1 | eBay | Intern SWE, Cloud Platform | Dublin, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-23 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478 | https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478 |
-| 0.899 | 1 | Analog Devices | FY27 Intern Opportunities | Dublin, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-23 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209 | https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209 |
-| 0.721 | 4 | Canonical | Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) | Dublin, IE | Remote | Not stated | Full-time (assumed) | 2026-12-23 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278 | https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278 |
+| 0.909 | 1 | Demonware | 2027 Summer Co-Ops - Software Development - Demonware (Dublin) | Dublin, Ireland | Onsite | Graduate or entry level (description) | Internship | 2026-12-23 | Sponsorship possible or unclear | Workday | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 |
+| 0.88 | 5 | MongoDB | 2027 - Summer Software Engineer Intern, Dublin | Dublin | Hybrid | Graduate / intern / junior | Internship | 2026-10-23 | Sponsorship possible or unclear | Greenhouse | https://www.mongodb.com/careers/job/?gh_jid=8267099 | https://www.mongodb.com/careers/job/?gh_jid=8267099 |
+| 0.832 | 5 | Stripe | Security Engineer, New Grad | Dublin | Onsite | Graduate / intern / junior | Full-time (assumed) | 2026-10-07 | Sponsorship possible or unclear | Greenhouse | https://stripe.com/jobs/search?gh_jid=8257892 | https://stripe.com/jobs/search?gh_jid=8257892 |
+| 0.88 | 5 | Pinterest | Software Engineering Intern 2027 (Dublin) | Dublin, IE | Hybrid | Graduate / intern / junior | Internship | 2026-10-01 | Sponsorship possible or unclear | Greenhouse | https://www.pinterestcareers.com/jobs/?gh_jid=8138034 | https://www.pinterestcareers.com/jobs/?gh_jid=8138034 |
+| 0.885 | 5 | Qualcomm | FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork | Cork, Ireland | Onsite | Graduate / intern / junior | Internship | 2026-06-11 | Sponsorship possible or unclear | Qualcomm Careers | https://careers.qualcomm.com/careers/job/446718947455 | https://careers.qualcomm.com/careers/apply?pid=446718947455 |
 
 ## Repo layout
 

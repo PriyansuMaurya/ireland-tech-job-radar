@@ -1,0 +1,36 @@
+{
+ "_meta": {
+  "source_attachment": "db.json",
+  "source_attachment_id": "8c2b53d7f40d7c0548699e0da7de8f12beacb3527d919cefc5208e79ff625f43",
+  "note": "The chat attachment was truncated at 1,000,000 characters in the middle of a JSON string. Only the first complete vacancy object could be read. The full file has about 349 roles and must be re-supplied to import all of them. The record below keeps the original field names and values.",
+  "expected_roles": 349,
+  "complete_records_saved": 1,
+  "truncated": true
+ },
+ "vacancies": {
+  "Tines::greenhouse::6272374004": {
+   "id": "Tines::greenhouse::6272374004",
+   "company": "Tines",
+   "title": "Account Executive - French Speaking",
+   "job_id": "6272374004",
+   "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004",
+   "platform": "greenhouse",
+   "location": "Dublin, Ireland (Hybrid)",
+   "remote": false,
+   "published": "2026-11-27T06:17:25-05:00",
+   "first_detected": "2026-12-19 01:56",
+   "last_checked": "2026-12-24 02:32",
+   "fingerprint": "92be142a01e18b5e",
+   "senior_flag": false,
+   "junior_flag": false,
+   "ireland_flag": true,
+   "experience": null,
+   "tech": null,
+   "match_score": null,
+   "priority": null,
+   "application_status": "unknown",
+   "notification_status": "not_alerted_baseline",
+   "description": "<div class=\"content-intro\"><p>Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background.</p> <p>Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business operations to security and beyond, Tines empowers teams to build apps, agents and automations to solve complex problems and bring their ideas to life.</p> <p>Founded by Eoin Hinchy and Thomas Kinsella and co-headquartered in Dublin and Boston, Tines is truly agnostic and helps organizations bring their entire technology stack together.</p></div><p><em><strong>This is a hybrid position based in Dublin/Ireland</strong></em></p> <p>We're looking for a French speaking Account Executive to join our EMEA Sales team. You'll build pipeline and win new customers in the French territory, helping mid-enterprise and enterprise organizations address important IT and security workflows with Tines.</p>"
+  }
+ }
+}

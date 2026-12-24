@@ -1,0 +1,36 @@
+[
+  {
+    "company": "Whippy",
+    "title": "Forward Deployed Engineer - New Graduate",
+    "location": "Dublin, Ireland",
+    "url": "https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f",
+    "source": "ashby",
+    "source_platform": "Ashby",
+    "arm": "A",
+    "query_id": "exp-004-arm-a"
+  },
+  {
+    "company": "Anduril Industries",
+    "title": "2027 Early Career Software Engineer",
+    "location": "Dublin, Ireland",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5272481007",
+    "source": "greenhouse",
+    "source_platform": "Greenhouse",
+    "arm": "A",
+    "query_id": "exp-004-arm-a"
+  },
+  {
+    "company": "mthree",
+    "title": "Junior Full Stack Software Engineer (Java & React)",
+    "location": "Dublin, Ireland",
+    "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006",
+    "source": "greenhouse",
+    "source_platform": "Greenhouse",
+    "arm": "A",
+    "query_id": "exp-004-arm-a",
+    "caveats": [
+      "Contract caveat: 6 to 8 weeks of mthree Academy training, then a 12-month placement with an investment bank client. A permanent role is possible after placement, subject to performance and business needs, but is not guaranteed.",
+      "Requires the right to work in Ireland without visa sponsorship."
+    ]
+  }
+]

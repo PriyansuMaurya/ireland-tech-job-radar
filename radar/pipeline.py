@@ -31,25 +31,31 @@ def _clean_company(name: str | None) -> str:
     return norm_space(html.unescape(name or ""))
 
 
-def _posted_info(raw: dict) -> tuple[str, bool, str]:
+def _posted_info(raw: dict, cand: dict | None = None) -> tuple[str | None, bool, str, bool]:
+    """Return (posted_at, approx, posted_date, posted_unknown).
+
+    A missing posting date stays unknown. Never invent today's date for it.
+    """
     posted_raw = raw.get("posted_at")
     d = parse_iso(posted_raw)
     approx = bool(raw.get("posted_approx"))
+    if d is None and cand and cand.get("posted_hint"):
+        d = parse_iso(cand.get("posted_hint"))
+        approx = True
     if d is None:
-        now = now_utc()
-        return iso(now), True, now.strftime("%Y-%m-%d")
-    s = str(posted_raw)
+        return None, True, "Unknown", True
+    s = str(posted_raw or cand.get("posted_hint") or "")
     if "T" not in s and ":" not in s:
         approx = True
-    return iso(d), approx, d.strftime("%Y-%m-%d")
+    return iso(d), approx, d.strftime("%Y-%m-%d"), False
 
 
 def _record_from_raw(raw: dict, cand: dict, db: dict, profile: dict, companies_registry: dict, settings: dict) -> tuple[dict, list[str]]:
     """Build a full record and return (record, rejection_codes)."""
     reasons: list[str] = []
     company = _clean_company(raw.get("company") or cand.get("company") or "")
-    title = norm_space(raw.get("title") or cand.get("title") or "")
-    location = norm_space(raw.get("location") or cand.get("location") or "")
+    title = norm_space(raw.get("title") or cand.get("title") or "").replace("\u2014", "-").replace("\u2013", "-")
+    location = norm_space(raw.get("location") or cand.get("location") or "").replace("\u2014", "-").replace("\u2013", "-")
     description = raw.get("description") or ""
     discovery_url = raw.get("discovery_url") or cand.get("url") or ""
     discovery_platform = raw.get("discovery_platform") or cand.get("source_platform") or ""
@@ -70,7 +76,7 @@ def _record_from_raw(raw: dict, cand: dict, db: dict, profile: dict, companies_r
     # Job type and salary
     job_type = classify_job_type(title, description, raw.get("employment_type", ""))
     salary = raw.get("salary") or extract_salary(description)
-    posted_at, posted_approx, posted_date = _posted_info(raw)
+    posted_at, posted_approx, posted_date, posted_unknown = _posted_info(raw, cand)
     closing_raw = raw.get("closing_date")
     closing_d = parse_iso(closing_raw)
     closing_date = closing_d.strftime("%Y-%m-%d") if closing_d else None
@@ -113,11 +119,14 @@ def _record_from_raw(raw: dict, cand: dict, db: dict, profile: dict, companies_r
         "experience_reasons": exp.get("reasons", []),
         "year_evidence": exp.get("year_evidence", ""),
         "eligibility_notes": exp.get("eligibility_notes", []),
+        "caveats": [str(x) for x in (cand.get("caveats") or []) if x],
+        "arm": cand.get("arm") or "",
         "job_type": job_type,
         "employment_type": raw.get("employment_type", ""),
         "posted_at": posted_at,
         "posted_date": posted_date,
         "posted_approx": posted_approx,
+        "posted_unknown": posted_unknown,
         "closing_date": closing_date,
         "salary": salary,
         "technologies": technologies,
@@ -153,7 +162,7 @@ def _record_from_raw(raw: dict, cand: dict, db: dict, profile: dict, companies_r
         "first_seen": iso(now),
         "last_seen": iso(now),
         "last_verified_at": iso(now),
-        "description_excerpt": truncate(description, 1200),
+        "description_excerpt": truncate(description.replace("\u2014", "-").replace("\u2013", "-"), 1200),
         "aliases": {"titles": [cand.get("title")] if cand.get("title") and cand.get("title") != title else [], "urls": [], "sources": []},
         "change_log": [],
     }
@@ -205,8 +214,13 @@ def _alert(record: dict, root: str, settings: dict, outcome_label: str = "NEW") 
             pass
 
 
-def process_candidate(db: dict, cand: dict, root: str, profile: dict, companies_registry: dict, settings: dict) -> dict:
-    """Run one candidate through fetch, verify, classify, score, dedupe and store."""
+def process_candidate(db: dict, cand: dict, root: str, profile: dict, companies_registry: dict, settings: dict, raw_override: dict | None = None) -> dict:
+    """Run one candidate through fetch, verify, classify, score, dedupe and store.
+
+    raw_override lets a caller pass a page snapshot that was verified by another
+    reader (for example read_url on a board that blocks this VM). It still goes
+    through every filter, score, dedupe and alert rule.
+    """
     url = norm_space(cand.get("url") or cand.get("original_url") or cand.get("link") or "")
     if not url:
         return {"outcome": "fetch_failed", "reasons": ["missing_url"], "record": None}
@@ -214,12 +228,21 @@ def process_candidate(db: dict, cand: dict, root: str, profile: dict, companies_
     stats_key = cand.get("query_id") or cand.get("source_id") or "manual-submit"
     source_id = cand.get("source_id") or stats_key
 
+    arm = cand.get("arm") or ""
+
     def count(outcome: dict) -> None:
         store.record_stat(db, stats_section, stats_key, outcome)
         if cand.get("query_id") and source_id:
             store.record_stat(db, "source_stats", source_id, outcome)
+        if arm:
+            store.record_stat(db, "arm_stats", arm, outcome)
+        else:
+            rec_arm = (outcome.get("record") or {}).get("arm")
+            if rec_arm:
+                store.record_stat(db, "arm_stats", rec_arm, outcome)
     base_record = {"company": cand.get("company", ""), "title": cand.get("title", ""),
-                   "location": cand.get("location", ""), "source_platform": cand.get("source_platform", "")}
+                   "location": cand.get("location", ""), "source_platform": cand.get("source_platform", ""),
+                   "arm": cand.get("arm") or ""}
     # Seed pre-check by URL avoids refetching jobs already known before this repo.
     seed_url_keys = [store.norm_url(url)]
     seed = db.get("seed", {})
@@ -229,7 +252,7 @@ def process_candidate(db: dict, cand: dict, root: str, profile: dict, companies_
         db.setdefault("submissions", []).append({"at": iso(), "input": cand, "outcome": "seed_known", "reasons": ["seed_url"]})
         return outcome
 
-    raw = extract_job(url, hints={
+    raw = raw_override if raw_override is not None else extract_job(url, hints={
         "company": cand.get("company", ""), "title": cand.get("title", ""),
         "location": cand.get("location", ""), "discovery_url": url,
         "source_platform": cand.get("source_platform") or "",
@@ -247,6 +270,7 @@ def process_candidate(db: dict, cand: dict, root: str, profile: dict, companies_
     record, reasons = _record_from_raw(raw, cand, db, profile, companies_registry, settings)
     record["source_id"] = source_id
     record["query_id"] = cand.get("query_id")
+    record["arm"] = cand.get("arm") or record.get("arm") or ""
 
     # Verification failures and rejections
     if not record.get("verified"):
