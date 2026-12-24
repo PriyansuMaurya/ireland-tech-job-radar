@@ -353,6 +353,7 @@ def import_seed(db: dict, seed_path: str) -> dict:
                 items = vals
                 container = "flat-mapping"
     seed = db.setdefault("seed", {"keys": {}, "urls": {}, "count": 0, "imported_at": None, "source_file": None})
+    previous_count = int(seed.get("count") or 0)
     added = 0
     skipped_duplicates = 0
     missing_counts: dict[str, int] = {}
@@ -382,7 +383,7 @@ def import_seed(db: dict, seed_path: str) -> dict:
             source_values[str(info["source"])] = source_values.get(str(info["source"]), 0) + 1
         if info.get("status"):
             status_values[str(info["status"])] = status_values.get(str(info["status"]), 0) + 1
-    seed["count"] = added
+    seed["count"] = previous_count + added
     seed["imported_at"] = iso()
     seed["source_file"] = os.path.basename(seed_path)
     seed["container"] = container

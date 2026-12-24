@@ -81,7 +81,7 @@ def render_daily_report(db: dict, day: str, companies_reg: dict, sources_reg: di
         badge("strong", len(strong), "brightgreen" if strong else "blue"),
         badge("rejected", len(rejected), "red" if rejected else "blue"),
         badge("duplicates", len(dup_events), "blue"),
-        badge("seed roles", seed.get("count", 0), "brightgreen" if seed.get("count") else "orange"),
+        badge("seed roles", seed.get("count", 0), "brightgreen" if seed.get("count", 0) >= 300 else "orange"),
         badge("active arm", active_arm, "blue"),
     ]))
     lines.append("")

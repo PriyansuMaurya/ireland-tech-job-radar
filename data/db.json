@@ -2,7 +2,7 @@
   "schema_version": 1,
   "meta": {
     "created_at": "2026-12-24T02:37:04Z",
-    "updated_at": "2026-12-24T03:02:42Z",
+    "updated_at": "2026-12-24T03:03:41Z",
     "last_cycle_at": "2026-12-24T02:54:37Z",
     "cycles": 6,
     "active_arm": "A",
@@ -3134,99 +3134,6 @@
       }
     }
   },
-  "seed": {
-    "keys": {
-      "ctc:tines|account executive french speaking|dublin  ireland  hybrid": {
-        "company": "Tines",
-        "title": "Account Executive - French Speaking",
-        "location": "Dublin, Ireland (Hybrid)",
-        "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
-      },
-      "ct:tines|account executive french speaking": {
-        "company": "Tines",
-        "title": "Account Executive - French Speaking",
-        "location": "Dublin, Ireland (Hybrid)",
-        "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
-      }
-    },
-    "urls": {
-      "https://job-boards.greenhouse.io/tines/jobs/6272374004": {
-        "company": "Tines",
-        "title": "Account Executive - French Speaking",
-        "location": "Dublin, Ireland (Hybrid)"
-      }
-    },
-    "count": 0,
-    "imported_at": "2026-12-24T02:58:27Z",
-    "source_file": "seed-db.json",
-    "container": "vacancies",
-    "schema": {
-      "container": "vacancies",
-      "records_seen": 1,
-      "records_imported": 0,
-      "duplicates_skipped": 1,
-      "field_mapping": {
-        "company": [
-          "company",
-          "employer",
-          "company_name"
-        ],
-        "title": [
-          "title",
-          "job_title",
-          "role",
-          "name"
-        ],
-        "location": [
-          "location",
-          "job_location"
-        ],
-        "url": [
-          "url",
-          "apply_url",
-          "original_url",
-          "link",
-          "job_url"
-        ],
-        "source": [
-          "source",
-          "platform",
-          "ats",
-          "source_platform"
-        ],
-        "ats": [
-          "ats",
-          "platform",
-          "source"
-        ],
-        "first_detected": [
-          "first_detected",
-          "first_seen",
-          "discovered_at"
-        ],
-        "updated": [
-          "updated",
-          "last_checked",
-          "last_seen"
-        ],
-        "status": [
-          "status",
-          "application_status",
-          "state"
-        ]
-      },
-      "field_presence": {},
-      "missing_counts": {},
-      "source_values": {},
-      "status_values": {},
-      "mapping_note": "Imported by mapping platform to source and ats, last_checked to updated, and application_status to status. Original fields are preserved in data/seed-db.json.",
-      "truncated": true,
-      "expected_roles": 349
-    },
-    "meta_note": "The chat attachment was truncated at 1,000,000 characters in the middle of a JSON string. Only the first complete vacancy object could be read. The full file has about 349 roles and must be re-supplied to import all of them. The record below keeps the original field names and values.",
-    "truncated": true,
-    "expected_roles": 349
-  },
   "submissions": [
     {
       "at": "2026-12-24T02:37:07Z",
@@ -4669,7 +4576,7 @@
       ]
     },
     {
-      "at": "2026-12-24T03:02:42Z",
+      "at": "2026-12-24T03:03:41Z",
       "experiment": "exp-004",
       "utc_hour": 3,
       "arm": "A",
@@ -4677,5 +4584,98 @@
         "exp-004-arm-a"
       ]
     }
-  ]
+  ],
+  "seed": {
+    "keys": {
+      "ctc:tines|account executive french speaking|dublin  ireland  hybrid": {
+        "company": "Tines",
+        "title": "Account Executive - French Speaking",
+        "location": "Dublin, Ireland (Hybrid)",
+        "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
+      },
+      "ct:tines|account executive french speaking": {
+        "company": "Tines",
+        "title": "Account Executive - French Speaking",
+        "location": "Dublin, Ireland (Hybrid)",
+        "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
+      }
+    },
+    "urls": {
+      "https://job-boards.greenhouse.io/tines/jobs/6272374004": {
+        "company": "Tines",
+        "title": "Account Executive - French Speaking",
+        "location": "Dublin, Ireland (Hybrid)"
+      }
+    },
+    "count": 1,
+    "imported_at": "2026-12-24T03:03:41Z",
+    "source_file": "seed-db.json",
+    "container": "vacancies",
+    "meta_note": "The chat attachment was truncated at 1,000,000 characters in the middle of a JSON string. Only the first complete vacancy object could be read. The full file has about 349 roles and must be re-supplied to import all of them. The record below keeps the original field names and values.",
+    "truncated": true,
+    "expected_roles": 349,
+    "schema": {
+      "container": "vacancies",
+      "records_seen": 1,
+      "records_imported": 0,
+      "duplicates_skipped": 1,
+      "field_mapping": {
+        "company": [
+          "company",
+          "employer",
+          "company_name"
+        ],
+        "title": [
+          "title",
+          "job_title",
+          "role",
+          "name"
+        ],
+        "location": [
+          "location",
+          "job_location"
+        ],
+        "url": [
+          "url",
+          "apply_url",
+          "original_url",
+          "link",
+          "job_url"
+        ],
+        "source": [
+          "source",
+          "platform",
+          "ats",
+          "source_platform"
+        ],
+        "ats": [
+          "ats",
+          "platform",
+          "source"
+        ],
+        "first_detected": [
+          "first_detected",
+          "first_seen",
+          "discovered_at"
+        ],
+        "updated": [
+          "updated",
+          "last_checked",
+          "last_seen"
+        ],
+        "status": [
+          "status",
+          "application_status",
+          "state"
+        ]
+      },
+      "field_presence": {},
+      "missing_counts": {},
+      "source_values": {},
+      "status_values": {},
+      "mapping_note": "Imported by mapping platform to source and ats, last_checked to updated, and application_status to status. Original fields are preserved in data/seed-db.json.",
+      "truncated": true,
+      "expected_roles": 349
+    }
+  }
 }

@@ -189,6 +189,10 @@ class UnknownDateAndArmTests(unittest.TestCase):
             self.assertEqual(stats["status_values"], {"unknown": 1})
             self.assertEqual(len(db["seed"]["urls"]), 1)
             self.assertIn("https://example.com/jobs/1", db["seed"]["urls"])
+            again = import_seed(db, path)
+            self.assertEqual(again["imported"], 0)
+            self.assertEqual(again["duplicates_skipped"], 1)
+            self.assertEqual(db["seed"]["count"], 1)
         finally:
             os.unlink(path)
 

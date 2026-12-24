@@ -22,7 +22,7 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 | Strong open jobs | 4 |
 | Rejected false positives | 5 |
 | Candidate attempts | 31 |
-| Seed roles loaded | 0 |
+| Seed roles loaded | 1 |
 | Runs logged | 6 |
 
 ## Commands
