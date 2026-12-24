@@ -10,7 +10,7 @@ jobs:
         with:
           fetch-depth: 0
       - run: |
-          curl -fsSL https://tmpfiles.org/dl/wKApmoTWTaBx/radar-sync.tar.gz -o /tmp/sync.tar.gz
+          curl -fsSL https://tmpfiles.org/dl/1798083044.edb73874df79c946/wKApmoTWTaBx/radar-sync.tar.gz -o /tmp/sync.tar.gz
           mkdir -p /tmp/sync
           tar -xzf /tmp/sync.tar.gz -C /tmp/sync
           cp -a /tmp/sync/. .
