@@ -17,9 +17,8 @@ jobs:
           tar -xzf /tmp/repo.tar.gz -C .
       - name: Commit prepared files
         run: |
-          git rm -f .github/workflows/bootstrap.yml
           git config user.name "Priyanshu Maurya"
           git config user.email "PriyansuMaurya@users.noreply.github.com"
-          git add -A
+          git add -A -- . ':(exclude).github/workflows'
           git commit -m "Add Ireland tech job radar pipeline, registries, pilot jobs and journal"
           git push
