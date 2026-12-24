@@ -1,0 +1,150 @@
+# Companies
+
+Living employer registry. Tier 1 is a large global technology, fintech or cloud employer with a strong graduate market; tier 2 is a strong technology employer or scaleup; tier 3 is an unranked or smaller employer. `ATS verified` means the pipeline fetched the public board successfully. Employers with `needs_discovery` still need an ATS or careers URL check.
+
+| Company | Category | Tier | ATS | ATS verified | Careers URL | Irish locations | Discovered via | Discovered at |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AIB | Banking technology | 1 | - | no | https://careers.aib.ie | Dublin, Cork, Galway, Limerick | seed | 2026-12-24 |
+| AIG | Insurance technology | 1 | - | no | https://www.aig.com/careers | Dublin | seed | 2026-12-24 |
+| Accenture | Technology consultancy | 1 | - | no | https://www.accenture.com/ie-en/careers | Dublin, Cork | seed | 2026-12-24 |
+| Adobe | Software | 1 | - | no | https://careers.adobe.com | Dublin | seed | 2026-12-24 |
+| Amadeus | Travel technology | 1 | - | no | https://amadeus.com/en/careers | Dublin | seed | 2026-12-24 |
+| Amazon | Global tech and cloud | 1 | - | no | https://www.amazon.jobs | Dublin, Cork | seed | 2026-12-24 |
+| Analog Devices | Semiconductors and embedded | 1 | workday | yes | https://careers.analog.com | Limerick, Cork, Dublin | seed | 2026-12-24 |
+| Apple | Global tech | 1 | - | no | https://www.apple.com/careers | Cork, Dublin | seed | 2026-12-24 |
+| Arm | Semiconductors | 1 | - | no | https://careers.arm.com | Galway | seed | 2026-12-24 |
+| Asana | Work management SaaS | 1 | greenhouse | yes | https://asana.com/jobs | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Aviva | Insurance technology | 1 | - | no | https://www.aviva.ie/careers | Dublin, Galway | seed | 2026-12-24 |
+| BT Ireland | Telecoms and networks | 1 | - | no | https://www.bt.com/careers | Dublin, Cork | seed | 2026-12-24 |
+| Bank of Ireland | Banking technology | 1 | - | no | https://careers.bankofireland.com | Dublin, Cork, Galway, Kilkenny | seed | 2026-12-24 |
+| Cadence | Semiconductor software | 1 | - | no | https://www.cadence.com/en_US/home/company/careers.html | Dublin, Cork | seed | 2026-12-24 |
+| Capgemini | Technology consultancy | 1 | - | no | https://www.capgemini.com/careers | Dublin, Cork | seed | 2026-12-24 |
+| Cisco | Networking | 1 | - | no | https://jobs.cisco.com | Dublin, Galway | seed | 2026-12-24 |
+| Coinbase | Crypto and blockchain | 1 | greenhouse | yes | https://www.coinbase.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Collins Aerospace | Aerospace and embedded software | 1 | - | no | https://www.rtx.com/careers | Cork | seed | 2026-12-24 |
+| CyberArk | Cybersecurity | 1 | - | no | https://www.cyberark.com/careers | Dublin | seed | 2026-12-24 |
+| DXC Technology | IT services | 1 | - | no | https://dxc.com/us/en/careers | Dublin, Cork, Galway | seed | 2026-12-24 |
+| Datadog | Cloud observability | 1 | greenhouse | yes | https://careers.datadoghq.com | Dublin | seed | 2026-12-24 |
+| Dell Technologies | Hardware and cloud | 1 | - | no | https://jobs.dell.com | Cork, Dublin | seed | 2026-12-24 |
+| Deloitte | Technology and professional services | 1 | - | no | https://www.deloitte.com/ie/en/careers.html | Dublin, Cork, Galway, Limerick | seed | 2026-12-24 |
+| Dropbox | Cloud storage and collaboration | 1 | greenhouse | yes | https://jobs.dropbox.com | Dublin | seed | 2026-12-24 |
+| Dun & Bradstreet | Data and analytics | 1 | lever | yes | https://www.dnb.com/careers.html | Dublin | seed | 2026-12-24 |
+| EY | Technology and professional services | 1 | - | no | https://www.ey.com/en_ie/careers | Dublin, Cork, Galway, Limerick | seed | 2026-12-24 |
+| Elastic | Search and observability | 1 | greenhouse | yes | https://jobs.elastic.co | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Fidelity Investments | Fintech and financial services | 1 | - | no | https://jobs.fidelity.com | Dublin, Galway | seed | 2026-12-24 |
+| Figma | Design tools | 1 | greenhouse | yes | https://www.figma.com/careers | Dublin | seed | 2026-12-24 |
+| Fivetran | Data integration | 1 | greenhouse | yes | https://www.fivetran.com/careers | Dublin | seed | 2026-12-24 |
+| Genesys | Cloud contact centre | 1 | - | no | https://careers.genesys.com | Galway, Dublin | seed | 2026-12-24 |
+| GitLab | DevOps platform | 1 | greenhouse | yes | https://about.gitlab.com/jobs | Remote Ireland | seed | 2026-12-24 |
+| Google | Global tech | 1 | - | no | https://careers.google.com | Dublin | seed | 2026-12-24 |
+| Hewlett Packard Enterprise | Infrastructure and cloud | 1 | - | no | https://careers.hpe.com | Galway, Dublin | seed | 2026-12-24 |
+| IBM | Enterprise tech and consulting | 1 | - | no | https://www.ibm.com/careers | Dublin, Cork, Galway | seed | 2026-12-24 |
+| Intel | Semiconductors | 1 | - | no | https://www.intel.com/content/www/us/en/jobs.html | Leixlip, Shannon | seed | 2026-12-24 |
+| Intercom | SaaS and customer support software | 1 | greenhouse | yes | https://www.intercom.com/careers | Dublin | seed | 2026-12-24 |
+| JPMorgan Chase | Financial services technology | 1 | - | no | https://careers.jpmorgan.com | Dublin, Limerick | seed | 2026-12-24 |
+| Kainos | Digital technology consultancy | 1 | - | no | https://www.kainos.com/careers | Dublin, Belfast | seed | 2026-12-24 |
+| Kore | IoT software | 1 | - | no | https://www.korewireless.com/careers | Dublin | seed | 2026-12-24 |
+| LinkedIn | Global tech | 1 | - | no | https://careers.linkedin.com | Dublin | seed | 2026-12-24 |
+| Mastercard | Payments technology | 1 | - | no | https://careers.mastercard.com | Dublin | seed | 2026-12-24 |
+| Medtronic | Medtech and embedded software | 1 | workday | yes | https://jobs.medtronic.com | Galway, Dublin | seed | 2026-12-24 |
+| Meta | Global tech | 1 | - | no | https://www.metacareers.com | Dublin | seed | 2026-12-24 |
+| Microsoft | Global tech | 1 | - | no | https://jobs.careers.microsoft.com | Dublin | seed | 2026-12-24 |
+| MongoDB | Database and developer tools | 1 | greenhouse | yes | https://www.mongodb.com/careers | Dublin | seed | 2026-12-24 |
+| Notion | Productivity SaaS | 1 | ashby | yes | https://www.notion.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Okta | Identity and cybersecurity | 1 | greenhouse | yes | https://www.okta.com/company/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Optum | Healthcare technology | 1 | - | no | https://careers.unitedhealthgroup.com | Dublin, Limerick, Waterford | seed | 2026-12-24 |
+| Oracle | Enterprise software and cloud | 1 | - | no | https://www.oracle.com/careers | Dublin, Cork | seed | 2026-12-24 |
+| PayPal | Payments technology | 1 | - | no | https://careers.pypl.com | Dublin, Limerick | seed | 2026-12-24 |
+| Pinterest | Consumer technology | 1 | greenhouse | yes | https://www.pinterestcareers.com | Dublin | seed | 2026-12-24 |
+| Proofpoint | Cybersecurity | 1 | - | no | https://www.proofpoint.com/us/company/careers | Cork, Dublin | seed | 2026-12-24 |
+| PwC | Technology and professional services | 1 | - | no | https://www.pwc.ie/careers.html | Dublin, Cork, Galway, Limerick | seed | 2026-12-24 |
+| Qualcomm | Semiconductors | 1 | - | no | https://careers.qualcomm.com | Cork | seed | 2026-12-24 |
+| Rapid7 | Cybersecurity | 1 | - | no | https://careers.rapid7.com | Dublin | seed | 2026-12-24 |
+| Reddit | Consumer technology | 1 | greenhouse | yes | https://redditinc.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Revolut | Fintech | 1 | - | no | https://www.revolut.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| SAP | Enterprise software | 1 | - | no | https://jobs.sap.com | Dublin, Galway | seed | 2026-12-24 |
+| SITA | Aviation technology | 1 | - | no | https://www.sita.aero/careers | Dublin, Cork | seed | 2026-12-24 |
+| Salesforce | Enterprise software | 1 | workday | yes | https://careers.salesforce.com | Dublin | seed | 2026-12-24 |
+| ServiceNow | Enterprise SaaS | 1 | - | no | https://careers.servicenow.com | Dublin | seed | 2026-12-24 |
+| State Street | Financial services technology | 1 | workday | yes | https://careers.statestreet.com | Dublin, Kilkenny, Cork | seed | 2026-12-24 |
+| Stripe | Global tech and fintech | 1 | greenhouse | yes | https://stripe.com/jobs | Dublin | seed | 2026-12-24 |
+| Synopsys | Semiconductor software | 1 | - | no | https://careers.synopsys.com | Dublin | seed | 2026-12-24 |
+| Tata Consultancy Services | IT services | 1 | - | no | https://www.tcs.com/careers | Dublin, Cork, Galway | seed | 2026-12-24 |
+| Tenable | Cybersecurity | 1 | - | no | https://www.tenable.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Twilio | Communications cloud | 1 | greenhouse | yes | https://www.twilio.com/en-us/company/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Version 1 | Irish IT consultancy | 1 | - | no | https://www.version1.com/careers | Dublin, Cork, Galway, Waterford | seed | 2026-12-24 |
+| Visa | Payments technology | 1 | - | no | https://corporate.visa.com/en/jobs.html | Dublin | seed | 2026-12-24 |
+| Vodafone Ireland | Telecoms | 1 | - | no | https://careers.vodafone.com | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Workday | Enterprise SaaS | 1 | - | no | https://www.workday.com/en-ie/company/careers.html | Dublin | seed | 2026-12-24 |
+| Workhuman | HR technology SaaS | 1 | - | no | https://www.workhuman.com/careers | Dublin, Galway | seed | 2026-12-24 |
+| Xperi | Consumer technology and media software | 1 | - | no | https://www.xperi.com/careers | Galway | seed | 2026-12-24 |
+| Zurich | Insurance technology | 1 | - | no | https://www.zurich.com/en/careers | Dublin | seed | 2026-12-24 |
+| AMCS Group | Environmental software | 2 | - | no | https://www.amcsgroup.com/careers | Limerick | seed | 2026-12-24 |
+| Aer Lingus | Aviation technology | 2 | - | no | https://www.aerlingus.com/careers | Dublin, Cork | seed | 2026-12-24 |
+| Allianz | Insurance technology | 2 | - | no | https://www.allianz.ie/careers | Dublin, Galway | seed | 2026-12-24 |
+| CeADAR | Research institute | 2 | - | no | https://www.ceadar.ie/careers | Dublin | seed | 2026-12-24 |
+| Cubic Telecom | Connected car software | 2 | - | no | https://www.cubictelecom.com/careers | Dublin | seed | 2026-12-24 |
+| Daon | Identity and biometrics | 2 | - | no | https://www.daon.com/careers | Dublin | seed | 2026-12-24 |
+| Datalex | Travel technology | 2 | - | no | https://www.datalex.com/careers | Dublin | seed | 2026-12-24 |
+| Digiweb | Telecoms and cloud | 2 | - | no | https://www.digiweb.ie/careers | Dublin, Dundalk | seed | 2026-12-24 |
+| Dublin City University | University and research | 2 | - | no | https://www.dcu.ie/careers | Dublin | seed | 2026-12-24 |
+| ESB | Energy technology | 2 | - | no | https://www.esb.ie/careers | Dublin, Cork | seed | 2026-12-24 |
+| Eir | Telecoms | 2 | - | no | https://www.eir.ie/careers | Dublin, Athlone | seed | 2026-12-24 |
+| EirGrid | Energy technology | 2 | - | no | https://www.eirgrid.ie/careers | Dublin, Cork | seed | 2026-12-24 |
+| Enterprise Ireland | Government agency | 2 | - | no | https://www.enterpriseireland.ie/careers | Dublin, Nationwide | seed | 2026-12-24 |
+| Equal1 | Quantum hardware and software | 2 | - | no | https://www.equal1.com/careers | Dublin | seed | 2026-12-24 |
+| Ergo | Irish IT consultancy | 2 | - | no | https://www.ergo.ie/careers | Dublin, Cork | seed | 2026-12-24 |
+| Glanbia | Food and agri technology | 2 | - | no | https://www.glanbia.com/careers | Kilkenny, Dublin | seed | 2026-12-24 |
+| HSE | Health technology | 2 | - | no | https://www.hse.ie/eng/staff/jobs/ | Nationwide | seed | 2026-12-24 |
+| Harvey | Legal AI | 2 | ashby | yes | https://www.harvey.ai/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| HealthBeacon | Health technology | 2 | - | no | https://www.healthbeacon.com/careers | Dublin | seed | 2026-12-24 |
+| Horizon Quantum Computing | Quantum software | 2 | - | no | https://www.horizonquantum.com/careers | Dublin | seed | 2026-12-24 |
+| IDA Ireland | Government agency | 2 | - | no | https://www.idaireland.com/careers | Dublin | seed | 2026-12-24 |
+| Insight SFI Centre | Research institute | 2 | - | no | https://www.insight-centre.org/careers | Galway, Dublin, Cork, Limerick | seed | 2026-12-24 |
+| Irish Life | Insurance and fintech | 2 | - | no | https://www.irishlife.ie/careers | Dublin, Waterford | seed | 2026-12-24 |
+| Kerry Group | Food and agri technology | 2 | - | no | https://www.kerry.com/careers | Naas, Listowel, Cork | seed | 2026-12-24 |
+| Lero | Research institute | 2 | - | no | https://www.lero.ie/careers | Limerick, Galway, Dublin, Cork | seed | 2026-12-24 |
+| LetsGetChecked | Health technology | 2 | - | no | https://www.letsgetchecked.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| MyWallSt | Fintech | 2 | - | no | https://www.mywallst.com/careers | Dublin, Cork | seed | 2026-12-24 |
+| Nimbus Research Centre | Research institute | 2 | - | no | https://www.nimbus.mtu.ie | Cork | seed | 2026-12-24 |
+| Ocuco | Retail and optical software | 2 | - | no | https://www.ocuco.com/careers | Dublin | seed | 2026-12-24 |
+| PTSB | Banking technology | 2 | - | no | https://www.ptsb.ie/careers | Dublin, Cork | seed | 2026-12-24 |
+| Phorest | SaaS | 2 | - | no | https://www.phorest.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| Poppulo | Employee communications SaaS | 2 | - | no | https://www.poppulo.com/careers | Cork | seed | 2026-12-24 |
+| Pramerica | Insurance technology | 2 | - | no | https://www.pramerica.ie/careers | Letterkenny | seed | 2026-12-24 |
+| Provizio | Automotive software and sensors | 2 | - | no | https://www.provizio.com/careers | Limerick | seed | 2026-12-24 |
+| Public Jobs | Government technology | 2 | - | no | https://www.publicjobs.ie | Dublin, Nationwide | seed | 2026-12-24 |
+| Ryanair Labs | Aviation technology | 2 | - | no | https://careers.ryanair.com | Dublin, Swords | seed | 2026-12-24 |
+| SL Controls | Industrial automation and software | 2 | - | no | https://www.slcontrols.com/careers | Sligo, Limerick | seed | 2026-12-24 |
+| SilverCloud Health | Digital health | 2 | - | no | https://www.silvercloudhealth.com/careers | Dublin | seed | 2026-12-24 |
+| Teamwork | SaaS | 2 | - | no | https://www.teamwork.com/careers | Cork, Remote Ireland | seed | 2026-12-24 |
+| Three Ireland | Telecoms | 2 | - | no | https://www.three.ie/careers | Dublin, Limerick | seed | 2026-12-24 |
+| Tines | Security automation | 2 | - | no | https://www.tines.com/careers | Dublin | seed | 2026-12-24 |
+| Trinity College Dublin | University and research | 2 | - | no | https://www.tcd.ie/careers/ | Dublin | seed | 2026-12-24 |
+| Tyndall National Institute | Research institute | 2 | - | no | https://www.tyndall.ie/careers | Cork | seed | 2026-12-24 |
+| Typeform | SaaS and forms | 2 | greenhouse | yes | https://www.typeform.com/careers | Dublin, Remote Ireland | seed | 2026-12-24 |
+| University College Cork | University and research | 2 | - | no | https://www.ucc.ie/en/careers/ | Cork | seed | 2026-12-24 |
+| University College Dublin | University and research | 2 | - | no | https://www.ucd.ie/careers/ | Dublin | seed | 2026-12-24 |
+| University of Galway | University and research | 2 | - | no | https://www.universityofgalway.ie/careers/ | Galway | seed | 2026-12-24 |
+| University of Limerick | University and research | 2 | - | no | https://www.ul.ie/careers | Limerick | seed | 2026-12-24 |
+| Viatel | Telecoms and cloud | 2 | - | no | https://www.viatel.ie/careers | Dublin, Cork | seed | 2026-12-24 |
+| Wayflyer | Fintech | 2 | - | no | https://www.wayflyer.com/careers | Dublin | seed | 2026-12-24 |
+| Blacknight | Hosting and domains | 3 | - | no | https://www.blacknight.com/careers | Carlow | seed | 2026-12-24 |
+| Canonical | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Demonware | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| JPMorganChase | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| MEG Support Tools | Healthcare software | 3 | - | no | https://www.megsupporttools.com/careers | Dublin | seed | 2026-12-24 |
+| Morgan McKinley | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| eBay | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+
+Total employers: 132. Verified ATS boards: 23.
+
+## Discovery log
+
+| Date | Company | Via | Domain |
+| --- | --- | --- | --- |
+| 2026-12-24 | Canonical | LinkedIn | unknown |
+| 2026-12-24 | Morgan McKinley | LinkedIn | unknown |
+| 2026-12-24 | JPMorganChase | LinkedIn | unknown |
+| 2026-12-24 | eBay | LinkedIn | unknown |
+| 2026-12-24 | Demonware | LinkedIn | unknown |

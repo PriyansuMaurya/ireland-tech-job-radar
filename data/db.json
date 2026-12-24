@@ -1,0 +1,3617 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "created_at": "2026-12-24T02:37:04Z",
+    "updated_at": "2026-12-24T02:40:22Z",
+    "last_cycle_at": "2026-12-24T02:38:01Z",
+    "cycles": 4
+  },
+  "jobs": {
+    "1734374fe0b0": {
+      "id": "1734374fe0b0",
+      "dedupe_key": "ctc:dun and bradstreet|associate software engineer|dublin",
+      "company": "Dun & Bradstreet",
+      "company_raw": "Dun & Bradstreet",
+      "title": "Associate Software Engineer (R-20349)",
+      "location": "Dublin - Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Entry level / associate",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Associate Software'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Contract",
+      "employment_type": "Fixed Term: Full Time",
+      "posted_at": "2026-12-18T19:03:39Z",
+      "posted_date": "2026-12-18",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "SQL",
+        "CI/CD",
+        "Git",
+        "SRE",
+        "Observability",
+        "AI",
+        "QA"
+      ],
+      "skills": [
+        "SQL",
+        "CI/CD",
+        "Git",
+        "SRE",
+        "Observability",
+        "AI",
+        "QA"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Lever",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+      "apply_url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0/apply",
+      "ats_url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147",
+      "canonical_id": "lever:dnb:606adf5d-670a-418c-a376-7733c62c8fa0",
+      "needs_original": false,
+      "req_ids": [
+        "R-20349"
+      ],
+      "verification_timestamp": "2026-12-24T02:40:22Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://api.lever.co/v0/postings/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+        "extraction": "lever",
+        "resolved_from": "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147",
+        "checked_at": "2026-12-24T02:40:22Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:07Z",
+      "last_seen": "2026-12-24T02:38:01Z",
+      "last_verified_at": "2026-12-24T02:40:22Z",
+      "description_excerpt": "Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We’re a diverse, global team that values creativity, collaboration, and bold ideas. Are you ready to make an impact and help shape what’s next? Join us! Explore opportunities at dnb.com/careers. The Associate Software Engineer is an early-career engineering role contributing to the design, development and operation of software platforms, APIs, data services and monitoring capabilities. Working alongside experienced engineers, the Associate Software Engineer designs, builds, tests, deploys, troubleshoots and improves software; writes clean, well-tested code; helps operate reliable services in production; and investigates issues through hands-on root cause analysis. The ideal candidate is curious, eager to learn, able to collaborate with technical and non-technical colleagues, and able to demonstrate practical use of AI tools to support coding, problem-solving, learnin...",
+      "aliases": {
+        "titles": [
+          "Graduate Software Engineer"
+        ],
+        "urls": [
+          "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0/apply"
+        ],
+        "sources": [
+          "Lever"
+        ]
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-graduate-software",
+      "match_score": 0.899,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 0.907,
+        "ireland_location": 0.9,
+        "freshness": 0.58,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.7
+      },
+      "age_hours": 127.57,
+      "employer_quality_note": "tier 1 (Data and analytics)",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:dun and bradstreet|associate software engineer|dublin": true,
+        "ct:dun and bradstreet|associate software engineer": true,
+        "req:dun and bradstreet|R-20349": true,
+        "canon:lever:dnb:606adf5d-670a-418c-a376-7733c62c8fa0": true,
+        "url:https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0": true,
+        "url:https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0/apply": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true,
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
+    },
+    "55c7d42ed216": {
+      "id": "55c7d42ed216",
+      "dedupe_key": "ctc:canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels|dublin",
+      "company": "Canonical",
+      "company_raw": "Canonical",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Remote",
+        "evidence": [
+          "Remote work arrangement"
+        ]
+      },
+      "work_arrangement": "Remote",
+      "experience_requirement": "Not stated",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": "unclear",
+      "exact_entry": false,
+      "graduate_friendly": false,
+      "is_intern": false,
+      "is_graduate": false,
+      "experience_reasons": [
+        "No years of experience stated and no entry-level marker"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Full-time (assumed)",
+      "employment_type": "FULL_TIME",
+      "posted_at": "2026-12-23T15:27:40Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-02-09",
+      "salary": null,
+      "technologies": [
+        "Python",
+        "C++",
+        "C",
+        "Kubernetes",
+        "Docker",
+        "Linux",
+        "Networking",
+        "AI",
+        "Embedded",
+        "Firmware",
+        "IoT"
+      ],
+      "skills": [
+        "Python",
+        "C++",
+        "C",
+        "Kubernetes",
+        "Docker",
+        "Linux",
+        "Networking",
+        "AI",
+        "Embedded",
+        "Firmware",
+        "IoT"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+      "apply_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+      "ats_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [
+        "8375466"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:28Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:14Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:14Z",
+      "last_seen": "2026-12-24T02:37:28Z",
+      "last_verified_at": "2026-12-24T02:37:28Z",
+      "description_excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical's Partner Engineering Team is looking for open-source enthusiasts to work across the full Linux stack to ensure new silicon technologies, such as new hardware accelerators, AI stacks, confidential computing, networking, virtualization, and containerization stacks, are optimized for new silicons. Partner Engineering works closely with worldwide silicon companies to optimize Ubuntu for their new silicon, from x86, ARM, RISC-V, PowerPC and s390x architectures. Location: This is...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": [
+          "LinkedIn"
+        ]
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-graduate-software",
+      "match_score": 0.721,
+      "score_breakdown": {
+        "experience_fit": 0.45,
+        "graduate_status": 0.4,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.92,
+        "employer_quality": 0.6,
+        "sponsorship_potential": 0.55,
+        "progression": 0.6
+      },
+      "age_hours": 11.16,
+      "employer_quality_note": "tier 3 (discovered employer)",
+      "rank_tier": 4,
+      "_dedupe_keys": {
+        "ctc:canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels|dublin": true,
+        "ct:canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels": true,
+        "req:canonical|8375466": true,
+        "url:https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false,
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
+    },
+    "d49300480338": {
+      "id": "d49300480338",
+      "dedupe_key": "ctc:stripe|security engineer new grad|dublin",
+      "company": "Stripe",
+      "company_raw": "Stripe",
+      "title": "Security Engineer, New Grad",
+      "location": "Dublin",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'New Grad'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [
+        "Graduation window may exclude Pre (graduated Dec 2026): 'graduating by Summer 2026'"
+      ],
+      "job_type": "Full-time (assumed)",
+      "employment_type": "",
+      "posted_at": "2026-10-07T08:45:47Z",
+      "posted_date": "2026-10-07",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "SQL",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AI",
+        "Cybersecurity"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "SQL",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AI",
+        "Cybersecurity"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://stripe.com/jobs/search?gh_jid=8257892",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8257892",
+      "ats_url": "https://job-boards.greenhouse.io/stripe/jobs/8257892",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+      "canonical_id": "greenhouse:stripe:8257892",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:48Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8257892",
+        "extraction": "greenhouse",
+        "resolved_from": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+        "checked_at": "2026-12-24T02:37:18Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:18Z",
+      "last_seen": "2026-12-24T02:37:48Z",
+      "last_verified_at": "2026-12-24T02:37:48Z",
+      "description_excerpt": "Who we are: About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world's largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Stripe offers an interesting middle ground between joining a small startup and going to work for a multinational company. We have systems and processes optimized for early-career professionals. You will be in an environment that prizes rigor, discipline, and reliability-from our products, from our ways of working, and from our colleagues. You will learn how the best teams put together extremely reliable systems, and you will be responsible for operating these systems, with adequate backup when things get tough. The Security organization is dedicated to building and maintaining a secure financial infrastructure platform. By joining this team, you will...",
+      "aliases": {
+        "titles": [],
+        "urls": [
+          "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+          "https://job-boards.greenhouse.io/stripe/jobs/8257892"
+        ],
+        "sources": [
+          "LinkedIn",
+          "Greenhouse"
+        ]
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-graduate-software",
+      "match_score": 0.832,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 0.935,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 1865.87,
+      "employer_quality_note": "tier 1 (Global tech and fintech)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:stripe|security engineer new grad|dublin": true,
+        "ct:stripe|security engineer new grad": true,
+        "canon:greenhouse:stripe:8257892": true,
+        "url:https://stripe.com/jobs/search?gh_jid=8257892": true,
+        "url:https://job-boards.greenhouse.io/stripe/jobs/8257892": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false,
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
+    },
+    "597833d2484e": {
+      "id": "597833d2484e",
+      "dedupe_key": "ctc:stripe|software engineer intern summer or winter|dublin",
+      "company": "Stripe",
+      "company_raw": "Stripe",
+      "title": "Software Engineer, Intern (Summer or Winter)",
+      "location": "Dublin",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "",
+      "posted_at": "2026-08-17T13:46:14Z",
+      "posted_date": "2026-08-17",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "AI"
+      ],
+      "skills": [
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "AI"
+      ],
+      "technical_relevance": 0.95,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://stripe.com/jobs/search?gh_jid=8097801",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8097801",
+      "ats_url": "https://job-boards.greenhouse.io/stripe/jobs/8097801",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/software-engineer-intern-summer-or-winter-at-stripe-4505995441",
+      "canonical_id": "greenhouse:stripe:8097801",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:48Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8097801",
+        "extraction": "greenhouse",
+        "resolved_from": "https://ie.linkedin.com/jobs/view/software-engineer-intern-summer-or-winter-at-stripe-4505995441",
+        "checked_at": "2026-12-24T02:37:35Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:35Z",
+      "last_seen": "2026-12-24T02:37:48Z",
+      "last_verified_at": "2026-12-24T02:37:48Z",
+      "description_excerpt": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million businesses build on Stripe, spanning the economic frontier-from solo founders to established enterprises-united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make upgrades to our products every single day to deliver compounding gains to our customers. We maintain...",
+      "aliases": {
+        "titles": [],
+        "urls": [
+          "https://job-boards.greenhouse.io/stripe/jobs/8097801"
+        ],
+        "sources": [
+          "Greenhouse"
+        ]
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-software-intern",
+      "match_score": 0.84,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 0.95,
+        "skills_match": 0.74,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 3084.86,
+      "employer_quality_note": "tier 1 (Global tech and fintech)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:stripe|software engineer intern summer or winter|dublin": true,
+        "ct:stripe|software engineer intern summer or winter": true,
+        "canon:greenhouse:stripe:8097801": true,
+        "url:https://stripe.com/jobs/search?gh_jid=8097801": true,
+        "url:https://job-boards.greenhouse.io/stripe/jobs/8097801": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false,
+      "weights": {
+        "experience_fit": 0.22,
+        "graduate_status": 0.13,
+        "technical_relevance": 0.18,
+        "skills_match": 0.12,
+        "ireland_location": 0.1,
+        "freshness": 0.1,
+        "employer_quality": 0.05,
+        "sponsorship_potential": 0.05,
+        "progression": 0.05
+      }
+    },
+    "7003176409ab": {
+      "id": "7003176409ab",
+      "dedupe_key": "ctc:ebay|intern swe cloud platform|dublin",
+      "company": "eBay",
+      "company_raw": "eBay",
+      "title": "Intern SWE, Cloud Platform",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "FULL_TIME",
+      "posted_at": "2026-12-23T16:56:21Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-01-22",
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "REST APIs",
+        "Kubernetes",
+        "Docker",
+        "CI/CD",
+        "Linux",
+        "Observability",
+        "Machine Learning",
+        "AI",
+        "Generative AI"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "REST APIs",
+        "Kubernetes",
+        "Docker",
+        "CI/CD",
+        "Linux",
+        "Observability",
+        "Machine Learning",
+        "AI",
+        "Generative AI"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+      "apply_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+      "ats_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [
+        "R0078074"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:36Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:36Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:36Z",
+      "last_seen": "2026-12-24T02:37:36Z",
+      "last_verified_at": "2026-12-24T02:37:36Z",
+      "description_excerpt": "At eBay, we're more than a global ecommerce leader - we're changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We're committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts. Our customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work - every day. We're in this together, sustaining the future of our customers, our company, and our planet. Join a team of passionate thinkers, innovators, and dreamers - and help us connect people and build communities to create economic opportunity for all. Intern SWE - Cloud Platform 6 months - full time - student status required - starting from January/February/March 2027 About The Team And The Role The eBay Cloud Engineering team powers the foundational infrastructure that supports thousands of eBay applications. We operate and manage one of the industry's largest private cloud platforms based on open-source technology, including hundreds of Kubernetes clusters and millions of compute instances. Our mission is to provide end-to-end governance a...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-software-intern",
+      "match_score": 0.934,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.92,
+        "employer_quality": 0.55,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 9.69,
+      "employer_quality_note": "unranked employer",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:ebay|intern swe cloud platform|dublin": true,
+        "ct:ebay|intern swe cloud platform": true,
+        "req:ebay|R0078074": true,
+        "url:https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true
+    },
+    "0938e687ecdd": {
+      "id": "0938e687ecdd",
+      "dedupe_key": "ctc:qualcomm|fy27 intern software intern data center cloud ai engineering|cork",
+      "company": "Qualcomm",
+      "company_raw": "Qualcomm",
+      "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
+      "location": "Cork, IE",
+      "city": "Cork",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Cork",
+        "places": [
+          "cork"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "FULL_TIME",
+      "posted_at": "2026-12-23T11:29:00Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-04-08",
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "C",
+        "Rust",
+        "Docker",
+        "Git",
+        "Linux",
+        "Machine Learning",
+        "AI",
+        "LLMs"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "C",
+        "Rust",
+        "Docker",
+        "Git",
+        "Linux",
+        "Machine Learning",
+        "AI",
+        "LLMs"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+      "apply_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+      "ats_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:39Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:39Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:39Z",
+      "last_seen": "2026-12-24T02:37:39Z",
+      "last_verified_at": "2026-12-24T02:37:39Z",
+      "description_excerpt": "Company QT Technologies Ireland Limited Job Area Interns Group, Interns Group > Interim Intern General Summary Role Overview We are seeking a motivated and versatile Software Engineering Intern to join our Data Center (Cloud-AI) Business Unit in Cork. This role provides hands-on experience across system software, cloud infrastructure, and AI-based platforms. The ideal candidate is a strong problem solver, eager to learn, and capable of contributing to real-world engineering challenges across both Linux and Windows environments. Key Responsibilities Develop and maintain software primarily in modern C++, with opportunities in C, C#, Rust and Python depending on project needs Work with latest AI models, as well as small test models, that can be run on Qualcomm hardware using Cloud AI SDKs. Work across Linux and Windows environments including bare metal machines, VMs and docker containers for builds, debugging and deployment. Contribute to feature development, triaging of issues, and supporting test teams for validation of features being developed. Collaborate with engineers on design, implementation, design reviews, knowledge sharing sessions. Participate in code reviews, testing, an...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-software-intern",
+      "match_score": 0.96,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 1.0,
+        "freshness": 0.85,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 15.14,
+      "employer_quality_note": "tier 1 (Semiconductors)",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:qualcomm|fy27 intern software intern data center cloud ai engineering|cork": true,
+        "ct:qualcomm|fy27 intern software intern data center cloud ai engineering": true,
+        "url:https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true
+    },
+    "22eeb25d04e3": {
+      "id": "22eeb25d04e3",
+      "dedupe_key": "ctc:demonware|2027 summer co ops software development demonware|dublin",
+      "company": "Demonware",
+      "company_raw": "Demonware",
+      "title": "2027 Summer Co-Ops - Software Development - Demonware (Dublin)",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate or entry level (description)",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Description targets early career: 'graduate program'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "INTERN",
+      "posted_at": "2026-12-23T17:27:57Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-01-22",
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "C++",
+        ".NET",
+        "MySQL",
+        "SQL",
+        "Kubernetes",
+        "CI/CD",
+        "Git",
+        "Linux",
+        "Data Engineering"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        ".NET",
+        "MySQL",
+        "SQL",
+        "Kubernetes",
+        "CI/CD",
+        "Git",
+        "Linux",
+        "Data Engineering"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+      "apply_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+      "ats_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [
+        "DNOEUSR028401EXTERNAL"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:41Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:41Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:41Z",
+      "last_seen": "2026-12-24T02:37:41Z",
+      "last_verified_at": "2026-12-24T02:37:41Z",
+      "description_excerpt": "Job Title: 2027 Summer Co-Ops - Software Development - Demonware (Dublin) Requisition ID: R028401 Job Description: This role is based onsite at the Demonware Dublin office, onsite. About Demonware Demonware is a member of the Activision family of studios, partnering with engineers and creatives across AAA game studios to deliver the online and data services that power some of the world's biggest franchises - including Call of Duty and Crash Bandicoot. We're a technology company that values openness and collaboration. We believe the best ideas win, everyone should feel empowered to contribute, and while we take our work seriously, we don't take ourselves too seriously. At Demonware, you'll find big-company challenges with a small-company culture. We support millions of concurrent users and work with technologies such as Python, C++, Java, Linux, MySQL, Erlang, and Kubernetes. Our co-op students make real contributions - many see their code running in production within days of joining. Co-op Program Requirements Currently enrolled in a post-secondary or graduate program Expected graduation between May 2027 and December 2028 Available for an 8-month, in-person co-op starting May 2027...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-software-intern",
+      "match_score": 0.934,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.92,
+        "employer_quality": 0.55,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 9.16,
+      "employer_quality_note": "unranked employer",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:demonware|2027 summer co ops software development demonware|dublin": true,
+        "ct:demonware|2027 summer co ops software development demonware": true,
+        "req:demonware|DNOEUSR028401EXTERNAL": true,
+        "url:https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true
+    },
+    "50c2dfe3fcce": {
+      "id": "50c2dfe3fcce",
+      "dedupe_key": "ctc:analog devices|fy27 intern opportunities|dublin",
+      "company": "Analog Devices",
+      "company_raw": "Analog Devices",
+      "title": "FY27 Intern Opportunities",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "VOLUNTEER",
+      "posted_at": "2026-12-23T16:24:42Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-03-05",
+      "salary": null,
+      "technologies": [
+        "Observability",
+        "Machine Learning",
+        "AI",
+        "Embedded",
+        "IoT",
+        "Robotics"
+      ],
+      "skills": [
+        "Observability",
+        "Machine Learning",
+        "AI",
+        "Embedded",
+        "IoT",
+        "Robotics"
+      ],
+      "technical_relevance": 0.68,
+      "is_tech": true,
+      "tech_reason": "Generic title, technical description",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+      "apply_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+      "ats_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [
+        "R265819"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:42Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:42Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:42Z",
+      "last_seen": "2026-12-24T02:37:42Z",
+      "last_verified_at": "2026-12-24T02:37:42Z",
+      "description_excerpt": "Are you a problem solver looking for a hands-on internship position with a market-leading company that will help develop your career and reward you intellectually and professionally? About Analog Devices Analog Devices, Inc. (NASDAQ: ADI) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, AI, and software technologies into solutions that combat climate change, reliably connect humans and the world, and help drive advancements in automation and robotics, mobility, healthcare, energy and data centers. With revenue of more than $11 billion in FY25, ADI ensures today's innovators stay Ahead of What's Possible. Learn more at www.analog.com and on LinkedIn and X. At ADI, you will learn from the brightest minds who are here to help you grow and succeed. During your internship, you will make an impact through work on meaningful projects alongside a team of experts. Collaborating with colleagues in an environment of respect and responsibility, you will create connections that will become a part of your professional network. ADI's culture values aligned goals, work-life balance, continu...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-software-intern",
+      "match_score": 0.899,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 0.68,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.92,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 10.22,
+      "employer_quality_note": "tier 1 (Semiconductors and embedded)",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:analog devices|fy27 intern opportunities|dublin": true,
+        "ct:analog devices|fy27 intern opportunities": true,
+        "req:analog devices|R265819": true,
+        "url:https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true
+    },
+    "59c05c41ce1a": {
+      "id": "59c05c41ce1a",
+      "dedupe_key": "ctc:stripe|software engineer new grad|dublin",
+      "company": "Stripe",
+      "company_raw": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "location": "Dublin",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'New Grad'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Full-time (assumed)",
+      "employment_type": "",
+      "posted_at": "2026-08-31T23:07:03Z",
+      "posted_date": "2026-08-31",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "AI"
+      ],
+      "skills": [
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "AI"
+      ],
+      "technical_relevance": 0.95,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "ats_url": "https://job-boards.greenhouse.io/stripe/jobs/8130881",
+      "discovery_url": "https://job-boards.greenhouse.io/stripe/jobs/8130881",
+      "canonical_id": "greenhouse:stripe:8130881",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:49Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8130881",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:49Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:49Z",
+      "last_seen": "2026-12-24T02:37:49Z",
+      "last_verified_at": "2026-12-24T02:37:49Z",
+      "description_excerpt": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million businesses build on Stripe, spanning the economic frontier-from solo founders to established enterprises-united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make upgrades to our products every single day to deliver compounding gains to our customers. We maintain...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": null,
+      "match_score": 0.84,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 0.95,
+        "skills_match": 0.74,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 2739.51,
+      "employer_quality_note": "tier 1 (Global tech and fintech)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:stripe|software engineer new grad|dublin": true,
+        "ct:stripe|software engineer new grad": true,
+        "canon:greenhouse:stripe:8130881": true,
+        "url:https://stripe.com/jobs/search?gh_jid=8130881": true,
+        "url:https://job-boards.greenhouse.io/stripe/jobs/8130881": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
+    },
+    "6c893808e3b4": {
+      "id": "6c893808e3b4",
+      "dedupe_key": "ctc:pinterest|machine learning intern 2027|dublin",
+      "company": "Pinterest",
+      "company_raw": "Pinterest",
+      "title": "Machine Learning Intern 2027 (Dublin)",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "",
+      "posted_at": "2026-10-05T17:31:33Z",
+      "posted_date": "2026-10-05",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "C++",
+        "Spark",
+        "Machine Learning",
+        "AI",
+        "PyTorch",
+        "TensorFlow",
+        "NLP",
+        "Computer Vision"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Spark",
+        "Machine Learning",
+        "AI",
+        "PyTorch",
+        "TensorFlow",
+        "NLP",
+        "Computer Vision"
+      ],
+      "technical_relevance": 0.98,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
+      "ats_url": "https://job-boards.greenhouse.io/pinterest/jobs/8244922",
+      "discovery_url": "https://job-boards.greenhouse.io/pinterest/jobs/8244922",
+      "canonical_id": "greenhouse:pinterest:8244922",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:49Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs/8244922",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:49Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:49Z",
+      "last_seen": "2026-12-24T02:37:49Z",
+      "last_verified_at": "2026-12-24T02:37:49Z",
+      "description_excerpt": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we're on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other's unique experiences and embrace the flexibility to do your best work. Creating a career you love? It's Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we're looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we'll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here. As a Machine Learning Intern at Pinterest, you'll apply machine...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": null,
+      "match_score": 0.876,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 0.98,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 1905.1,
+      "employer_quality_note": "tier 1 (Consumer technology)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:pinterest|machine learning intern 2027|dublin": true,
+        "ct:pinterest|machine learning intern 2027": true,
+        "canon:greenhouse:pinterest:8244922": true,
+        "url:https://pinterestcareers.com/jobs?gh_jid=8244922": true,
+        "url:https://job-boards.greenhouse.io/pinterest/jobs/8244922": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
+    },
+    "dd19f1b0f5ac": {
+      "id": "dd19f1b0f5ac",
+      "dedupe_key": "ctc:pinterest|software engineering intern 2027|dublin",
+      "company": "Pinterest",
+      "company_raw": "Pinterest",
+      "title": "Software Engineering Intern 2027 (Dublin)",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "",
+      "posted_at": "2026-10-01T17:03:29Z",
+      "posted_date": "2026-10-01",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": "€3500 - €3700",
+      "technologies": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React",
+        "AI"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React",
+        "AI"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
+      "ats_url": "https://job-boards.greenhouse.io/pinterest/jobs/8138034",
+      "discovery_url": "https://job-boards.greenhouse.io/pinterest/jobs/8138034",
+      "canonical_id": "greenhouse:pinterest:8138034",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:50Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs/8138034",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:50Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:50Z",
+      "last_seen": "2026-12-24T02:37:50Z",
+      "last_verified_at": "2026-12-24T02:37:50Z",
+      "description_excerpt": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we're on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other's unique experiences and embrace the flexibility to do your best work. Creating a career you love? It's Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we're looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we'll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here. We're looking for inquisitive, collaborative interns to join ou...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": null,
+      "match_score": 0.88,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 2001.57,
+      "employer_quality_note": "tier 1 (Consumer technology)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:pinterest|software engineering intern 2027|dublin": true,
+        "ct:pinterest|software engineering intern 2027": true,
+        "canon:greenhouse:pinterest:8138034": true,
+        "url:https://pinterestcareers.com/jobs?gh_jid=8138034": true,
+        "url:https://job-boards.greenhouse.io/pinterest/jobs/8138034": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
+    },
+    "52539437b26d": {
+      "id": "52539437b26d",
+      "dedupe_key": "ctc:mongodb|2027 summer software engineer intern|dublin",
+      "company": "MongoDB",
+      "company_raw": "MongoDB",
+      "title": "2027 - Summer Software Engineer Intern, Dublin",
+      "location": "Dublin",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "",
+      "posted_at": "2026-10-23T12:36:49Z",
+      "posted_date": "2026-10-23",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "Node.js",
+        "Spring",
+        "MongoDB",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AI"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "Node.js",
+        "Spring",
+        "MongoDB",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AI"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
+      "ats_url": "https://job-boards.greenhouse.io/mongodb/jobs/8267099",
+      "discovery_url": "https://job-boards.greenhouse.io/mongodb/jobs/8267099",
+      "canonical_id": "greenhouse:mongodb:8267099",
+      "needs_original": false,
+      "req_ids": [
+        "3273577066"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:51Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs/8267099",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:51Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:37:51Z",
+      "last_seen": "2026-12-24T02:37:51Z",
+      "last_verified_at": "2026-12-24T02:37:51Z",
+      "description_excerpt": "We're seeking curious minds like yours to collaborate with full-time engineers and cross functional teammates, learn development standard methodologies, and gain practical software engineering experience. Software engineering interns are fully integrated into software engineering teams across our Product and Technology organization. Interns spend their summer pushing production-level code to make lasting contributions across MongoDB's products and services for our internal teams, external customers, and developer end users. This is a 10 week internship starting in June 2027. What we are looking for in you (qualifications) In the process of receiving a Bachelor's or Master's degree in Computer Science, Computer Engineering, or a related field. Have a foundation in computer science theory, with proficiencies in data structures, algorithms, and software design. Fluent in any one of the following programming languages: Java, Python, Go, C++, Javascript, Node.js - or a comparable object-oriented programming language. Have a minimum of one quarter/semester remaining in university studies after the internship concludes. Graduation date in, Spring 2028, Summer 2028, Fall 2028, Spring 2029...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": null,
+      "match_score": 0.88,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 1.0,
+        "ireland_location": 0.9,
+        "freshness": 0.15,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 1478.02,
+      "employer_quality_note": "tier 1 (Database and developer tools)",
+      "rank_tier": 5,
+      "_dedupe_keys": {
+        "ctc:mongodb|2027 summer software engineer intern|dublin": true,
+        "ct:mongodb|2027 summer software engineer intern": true,
+        "req:mongodb|3273577066": true,
+        "canon:greenhouse:mongodb:8267099": true,
+        "url:https://mongodb.com/careers/job?gh_jid=8267099": true,
+        "url:https://job-boards.greenhouse.io/mongodb/jobs/8267099": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": false
+    },
+    "8262f3dd58ac": {
+      "id": "8262f3dd58ac",
+      "dedupe_key": "ctc:dun and bradstreet|associate ai software engineer|dublin",
+      "company": "Dun & Bradstreet",
+      "company_raw": "Dun & Bradstreet",
+      "title": "Associate AI Software Engineer (R-20368)",
+      "location": "Dublin - Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Entry level / associate",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'Associate AI'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Contract",
+      "employment_type": "Fixed Term: Full Time",
+      "posted_at": "2026-12-18T18:50:03Z",
+      "posted_date": "2026-12-18",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Python",
+        "GCP",
+        "CI/CD",
+        "Git",
+        "SRE",
+        "Observability",
+        "AI",
+        "Generative AI",
+        "LLMs",
+        "Test Automation"
+      ],
+      "skills": [
+        "Python",
+        "GCP",
+        "CI/CD",
+        "Git",
+        "SRE",
+        "Observability",
+        "AI",
+        "Generative AI",
+        "LLMs",
+        "Test Automation"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Lever",
+      "discovery_platform": "Lever",
+      "original_url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+      "apply_url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349/apply",
+      "ats_url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+      "discovery_url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+      "canonical_id": "lever:dnb:e242fe96-130f-46d8-b8dd-1b44cb787349",
+      "needs_original": false,
+      "req_ids": [
+        "R-20368"
+      ],
+      "verification_timestamp": "2026-12-24T02:38:00Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://api.lever.co/v0/postings/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+        "extraction": "lever",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:38:00Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:38:00Z",
+      "last_seen": "2026-12-24T02:38:00Z",
+      "last_verified_at": "2026-12-24T02:38:00Z",
+      "description_excerpt": "Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We’re a diverse, global team that values creativity, collaboration, and bold ideas. Are you ready to make an impact and help shape what’s next? Join us! Explore opportunities at dnb.com/careers. The Graduate Software Engineer is an early-career engineering role contributing to the development and operation of enterprise AI capabilities within AI Research, Development & Innovation, with a focus on AI agents, intelligent automation and AI Operations. Working alongside experienced engineers, the Graduate Software Engineer helps design, build, test, deploy and support agentic applications, platform services and operational automation. The ideal candidate has strong software engineering fundamentals, an interest in AI technologies, a practical approach to problem-solving and a willingness to learn and develop new skills. All employees and contractors working in D&B should...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "lever",
+      "query_id": null,
+      "match_score": 0.915,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 0.935,
+        "ireland_location": 0.9,
+        "freshness": 0.58,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.95
+      },
+      "age_hours": 127.8,
+      "employer_quality_note": "tier 1 (Data and analytics)",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:dun and bradstreet|associate ai software engineer|dublin": true,
+        "ct:dun and bradstreet|associate ai software engineer": true,
+        "req:dun and bradstreet|R-20368": true,
+        "canon:lever:dnb:e242fe96-130f-46d8-b8dd-1b44cb787349": true,
+        "url:https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349": true,
+        "url:https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349/apply": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true
+    },
+    "09d9faef23ce": {
+      "id": "09d9faef23ce",
+      "dedupe_key": "ctc:dun and bradstreet|associate data engineer|dublin",
+      "company": "Dun & Bradstreet",
+      "company_raw": "Dun & Bradstreet",
+      "title": "Associate Data Engineer (R-20378)",
+      "location": "Dublin - Ireland",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Entry level / associate",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Associate Data'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Contract",
+      "employment_type": "Fixed Term: Full Time",
+      "posted_at": "2026-12-18T18:42:06Z",
+      "posted_date": "2026-12-18",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Python",
+        "SQL",
+        "Data Engineering",
+        "Data Analytics",
+        "Power BI",
+        "Tableau",
+        "Business Intelligence"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Engineering",
+        "Data Analytics",
+        "Power BI",
+        "Tableau",
+        "Business Intelligence"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Lever",
+      "discovery_platform": "Lever",
+      "original_url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961",
+      "apply_url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961/apply",
+      "ats_url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961",
+      "discovery_url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961",
+      "canonical_id": "lever:dnb:61d05164-9c59-40e4-8193-f8de70d72961",
+      "needs_original": false,
+      "req_ids": [
+        "R-20378"
+      ],
+      "verification_timestamp": "2026-12-24T02:38:01Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://api.lever.co/v0/postings/dnb/61d05164-9c59-40e4-8193-f8de70d72961",
+        "extraction": "lever",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:38:01Z",
+        "has_description": true
+      },
+      "status": "verified",
+      "rejection_reasons": [],
+      "rejection_codes": [],
+      "first_seen": "2026-12-24T02:38:01Z",
+      "last_seen": "2026-12-24T02:38:01Z",
+      "last_verified_at": "2026-12-24T02:38:01Z",
+      "description_excerpt": "Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We’re a diverse, global team that values creativity, collaboration, and bold ideas. Are you ready to make an impact and help shape what’s next? Join us! Explore opportunities at dnb.com/careers. The Associate Data Engineer is an early-career role that will support the design and implementation of data systems and pipelines under the guidance of senior data engineers. This role will work with other team members to analyze and fix performance, throughput and quality issues. They will assist in the creation of reusable business intelligence reports and accessible data for analysis. All employees and contractors working in D&B should be aware that they have responsibilities in relation to the Company’s Business Management System. This relates to information and its security, quality, environment and health and safety both during and post-employment with D&B. Dun & Bradst...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "lever",
+      "query_id": null,
+      "match_score": 0.899,
+      "score_breakdown": {
+        "experience_fit": 1.0,
+        "graduate_status": 1.0,
+        "technical_relevance": 1.0,
+        "skills_match": 0.907,
+        "ireland_location": 0.9,
+        "freshness": 0.58,
+        "employer_quality": 1.0,
+        "sponsorship_potential": 0.55,
+        "progression": 0.7
+      },
+      "age_hours": 127.93,
+      "employer_quality_note": "tier 1 (Data and analytics)",
+      "rank_tier": 1,
+      "_dedupe_keys": {
+        "ctc:dun and bradstreet|associate data engineer|dublin": true,
+        "ct:dun and bradstreet|associate data engineer": true,
+        "req:dun and bradstreet|R-20378": true,
+        "canon:lever:dnb:61d05164-9c59-40e4-8193-f8de70d72961": true,
+        "url:https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961": true,
+        "url:https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961/apply": true
+      },
+      "is_seed": false,
+      "seed_match": "",
+      "alerted": true
+    }
+  },
+  "rejected": {
+    "06a6bf92ec48": {
+      "id": "06a6bf92ec48",
+      "dedupe_key": "ctc:stripe|software engineer new grad|ireland",
+      "company": "Stripe",
+      "company_raw": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "location": "San Francisco, Seattle, New York",
+      "city": "",
+      "location_class": {
+        "valid": false,
+        "reason": "location_not_ireland",
+        "detail": "Not a Republic of Ireland location: San Francisco, Seattle, New York",
+        "city": "",
+        "places": [],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'New Grad'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Full-time (assumed)",
+      "employment_type": "",
+      "posted_at": "2026-08-31T22:22:27Z",
+      "posted_date": "2026-08-31",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "AI"
+      ],
+      "skills": [
+        "Java",
+        "JavaScript",
+        "Scala",
+        "Ruby",
+        "AI"
+      ],
+      "technical_relevance": 0.95,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://stripe.com/jobs/search?gh_jid=8128744",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8128744",
+      "ats_url": "https://job-boards.greenhouse.io/stripe/jobs/8128744",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/software-engineer-new-grad-at-stripe-4506101324",
+      "canonical_id": "greenhouse:stripe:8128744",
+      "needs_original": false,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:13Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs/8128744",
+        "extraction": "greenhouse",
+        "resolved_from": "https://ie.linkedin.com/jobs/view/software-engineer-new-grad-at-stripe-4506101324",
+        "checked_at": "2026-12-24T02:37:13Z",
+        "has_description": true
+      },
+      "status": "rejected",
+      "rejection_reasons": [
+        "location_not_ireland"
+      ],
+      "rejection_codes": [
+        "location_not_ireland"
+      ],
+      "first_seen": "2026-12-24T02:37:13Z",
+      "last_seen": "2026-12-24T02:37:13Z",
+      "last_verified_at": "2026-12-24T02:37:13Z",
+      "description_excerpt": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million businesses build on Stripe, spanning the economic frontier-from solo founders to established enterprises-united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make upgrades to our products every single day to deliver compounding gains to our customers. We maintain...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-graduate-software",
+      "_dedupe_keys": {
+        "ctc:stripe|software engineer new grad|ireland": true,
+        "ct:stripe|software engineer new grad": true,
+        "canon:greenhouse:stripe:8128744": true,
+        "url:https://stripe.com/jobs/search?gh_jid=8128744": true,
+        "url:https://job-boards.greenhouse.io/stripe/jobs/8128744": true
+      }
+    },
+    "a95930c61e01": {
+      "id": "a95930c61e01",
+      "dedupe_key": "ctc:morgan mckinley|java analyst developer|dublin",
+      "company": "Morgan McKinley",
+      "company_raw": "Morgan McKinley",
+      "title": "Java Analyst Developer",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "2+ years",
+      "min_years": 2,
+      "max_years": null,
+      "entry_level": false,
+      "exact_entry": false,
+      "graduate_friendly": false,
+      "is_intern": false,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Description requires 2+ years: 'or a related discipline. Required Skills Ideally 2+ years' experience in a Java development or similar tech'"
+      ],
+      "year_evidence": "or a related discipline. Required Skills Ideally 2+ years' experience in a Java development or similar tech",
+      "eligibility_notes": [],
+      "job_type": "Contract",
+      "employment_type": "CONTRACTOR",
+      "posted_at": "2026-12-23T13:04:48Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-01-22",
+      "salary": null,
+      "technologies": [
+        "Java",
+        "Spring",
+        "REST APIs",
+        "Microservices",
+        "Azure",
+        "Git",
+        "Agile"
+      ],
+      "skills": [
+        "Java",
+        "Spring",
+        "REST APIs",
+        "Microservices",
+        "Azure",
+        "Git",
+        "Agile"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+      "apply_url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+      "ats_url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [],
+      "verification_timestamp": "2026-12-24T02:37:19Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:19Z",
+        "has_description": true
+      },
+      "status": "rejected",
+      "rejection_reasons": [
+        "experience_too_senior"
+      ],
+      "rejection_codes": [
+        "experience_too_senior"
+      ],
+      "first_seen": "2026-12-24T02:37:19Z",
+      "last_seen": "2026-12-24T02:37:19Z",
+      "last_verified_at": "2026-12-24T02:37:19Z",
+      "description_excerpt": "About the Role Java Analyst Developer 12 Month Contract OverviewWe are looking for a motivated Junior Java Analyst Developer to join an Application Development team within the Financial Services sector.The successful candidate will contribute to the design, development and maintenance of business-critical applications, helping to deliver high-quality technology solutions that support business operations and improve customer experiences.Working as part of an established development team, you will collaborate with analysts, developers and business stakeholders to deliver application enhancements, support existing systems and contribute to ongoing technology projects. Responsibilities Develop, maintain and enhance Java-based applications and microservices. Work closely with development teams, business analysts and operational teams to deliver technology solutions. Contribute to the design and implementation of new features and application improvements. Develop and maintain high-quality, efficient and reusable code. Support the delivery of projects and enhancements in line with agreed specifications and deadlines. Participate in code reviews and follow established development standard...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-graduate-software",
+      "_dedupe_keys": {
+        "ctc:morgan mckinley|java analyst developer|dublin": true,
+        "ct:morgan mckinley|java analyst developer": true,
+        "url:https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404": true
+      }
+    },
+    "19aa23286e79": {
+      "id": "19aa23286e79",
+      "dedupe_key": "ctc:jpmorganchase|software engineer ii cloud and application security|dublin",
+      "company": "JPMorganChase",
+      "company_raw": "JPMorganChase",
+      "title": "Software Engineer II - Cloud and Application Security",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Senior or 2+ years (title)",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": false,
+      "exact_entry": false,
+      "graduate_friendly": false,
+      "is_intern": false,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Senior/experienced title: 'Engineer II'"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Full-time (assumed)",
+      "employment_type": "FULL_TIME",
+      "posted_at": "2026-12-23T11:18:44Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-01-22",
+      "salary": null,
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "SQL",
+        "AWS",
+        "Terraform",
+        "CI/CD",
+        "Machine Learning",
+        "AI",
+        "Agile"
+      ],
+      "skills": [
+        "Python",
+        "PostgreSQL",
+        "SQL",
+        "AWS",
+        "Terraform",
+        "CI/CD",
+        "Machine Learning",
+        "AI",
+        "Agile"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+      "apply_url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+      "ats_url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [
+        "210808309"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:21Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:21Z",
+        "has_description": true
+      },
+      "status": "rejected",
+      "rejection_reasons": [
+        "experience_too_senior"
+      ],
+      "rejection_codes": [
+        "experience_too_senior"
+      ],
+      "first_seen": "2026-12-24T02:37:21Z",
+      "last_seen": "2026-12-24T02:37:21Z",
+      "last_verified_at": "2026-12-24T02:37:21Z",
+      "description_excerpt": "Job Description You're at the forefront of delivering secure software solutions. Join us a valued member of a top-performing team. As a Security Engineer II at JPMorganChase within the CTC, you are part of an agile team that works to deliver software solutions that satisfy pre-defined functional and user requirements with the added dimension of preventing misuse, circumvention, and malicious behavior. As an emerging member of the security engineering team, you execute basic software solutions through the design, development, and troubleshooting of multiple components within a technical area, while gaining skills and experience to grow within your role. Job Responsibilities Executes standard security solutions in accordance with existing playbooks to satisfy security requirements for internal clients (e.g., product, platform and application owners) Uses enterprise-authorized AI capabilities within the work environment to accelerate vulnerability analysis synthesis and security documentation, validating outputs and ensuring sensitive data is handled appropriately. Writes secure and high-quality code using the syntax of at least one programming language with limited guidance Applies...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-graduate-software",
+      "_dedupe_keys": {
+        "ctc:jpmorganchase|software engineer ii cloud and application security|dublin": true,
+        "ct:jpmorganchase|software engineer ii cloud and application security": true,
+        "req:jpmorganchase|210808309": true,
+        "url:https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666": true
+      }
+    },
+    "c0e637f49e5d": {
+      "id": "c0e637f49e5d",
+      "dedupe_key": "ctc:engradar|software engineer graduate 2026 2027|dublin",
+      "company": "EngRadar",
+      "company_raw": "EngRadar",
+      "title": "Software Engineer Graduate 2026/2027",
+      "location": "Dublin, IE",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Onsite",
+        "evidence": []
+      },
+      "work_arrangement": "Onsite",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": false,
+      "is_graduate": true,
+      "experience_reasons": [
+        "Entry-level title: 'Graduate'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Graduate role",
+      "employment_type": "FULL_TIME",
+      "posted_at": "2026-12-23T04:47:52Z",
+      "posted_date": "2026-12-23",
+      "posted_approx": false,
+      "closing_date": "2027-01-22",
+      "salary": null,
+      "technologies": [
+        "Python",
+        "Java",
+        "C++",
+        "C",
+        "React",
+        "Node.js",
+        "gRPC",
+        "Jenkins",
+        "Git",
+        "Linux",
+        "Networking",
+        "AI",
+        "Embedded",
+        "ASIC"
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "C",
+        "React",
+        "Node.js",
+        "gRPC",
+        "Jenkins",
+        "Git",
+        "Linux",
+        "Networking",
+        "AI",
+        "Embedded",
+        "ASIC"
+      ],
+      "technical_relevance": 1.0,
+      "is_tech": true,
+      "tech_reason": "Technical title",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "LinkedIn",
+      "discovery_platform": "LinkedIn",
+      "original_url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+      "apply_url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+      "ats_url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+      "discovery_url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+      "canonical_id": null,
+      "needs_original": true,
+      "req_ids": [
+        "D89A30DD6EF53FA135AA382DBBDD7832"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:25Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+        "extraction": "jsonld",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:25Z",
+        "has_description": true
+      },
+      "status": "rejected",
+      "rejection_reasons": [
+        "scraped_aggregator_posting"
+      ],
+      "rejection_codes": [
+        "scraped_aggregator_posting"
+      ],
+      "first_seen": "2026-12-24T02:37:25Z",
+      "last_seen": "2026-12-24T02:37:25Z",
+      "last_verified_at": "2026-12-24T02:37:25Z",
+      "description_excerpt": "EngRadar / Aristanetworks Software Engineer Graduate 2026/2027 Aristanetworks Aristanetworks is the employer - EngRadar is a job radar, not a recruiter. We track this posting from their own careers page and send you straight there; we never handle applications or CVs. Dublin, County Dublin, Ireland Full-time Posted today Apply directly → Who You'll Work With Arista Networks is looking for Graduate Engineers interested in learning world leading product development in C/C++, Go, Java, and other languages. Join us at Arista Networks advancing the Software Defined Networking (SDN) revolution. What You'll Do Writing Linux user space and kernel code to allow 32-bit drivers to DMA 64-bit virtual memory spaces using both Intel and AMD IOMMU controller. Working on the hardware/software boundary for chips and the kernel. Where an x86 chip might have tens of registers, you will routinely work on ASICs with thousands of registers, tables, and special TCAM memories. You will program networking chips to provide latency analysis and keep accurate counts of events happening billions of times per second. You will write Python to bootstrap new hardware. You will build software agents that mediate a...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "linkedin-guest",
+      "query_id": "linkedin-new-grad-software",
+      "_dedupe_keys": {
+        "ctc:engradar|software engineer graduate 2026 2027|dublin": true,
+        "ct:engradar|software engineer graduate 2026 2027": true,
+        "req:engradar|D89A30DD6EF53FA135AA382DBBDD7832": true,
+        "url:https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928": true
+      }
+    },
+    "9a8ee943e7ca": {
+      "id": "9a8ee943e7ca",
+      "dedupe_key": "ctc:mongodb|2027 legal intern|dublin",
+      "company": "MongoDB",
+      "company_raw": "MongoDB",
+      "title": "2027 - Legal Intern, Dublin",
+      "location": "Dublin",
+      "city": "Dublin",
+      "location_class": {
+        "valid": true,
+        "reason": "",
+        "detail": "",
+        "city": "Dublin",
+        "places": [
+          "dublin"
+        ],
+        "arrangement": "Hybrid",
+        "evidence": [
+          "Hybrid work arrangement"
+        ]
+      },
+      "work_arrangement": "Hybrid",
+      "experience_requirement": "Graduate / intern / junior",
+      "min_years": null,
+      "max_years": null,
+      "entry_level": true,
+      "exact_entry": true,
+      "graduate_friendly": true,
+      "is_intern": true,
+      "is_graduate": false,
+      "experience_reasons": [
+        "Entry-level title: 'Intern'",
+        "No 2+ year requirement stated"
+      ],
+      "year_evidence": "",
+      "eligibility_notes": [],
+      "job_type": "Internship",
+      "employment_type": "",
+      "posted_at": "2026-12-17T16:23:21Z",
+      "posted_date": "2026-12-17",
+      "posted_approx": false,
+      "closing_date": null,
+      "salary": null,
+      "technologies": [
+        "Spring",
+        "MongoDB",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AI",
+        "Cybersecurity"
+      ],
+      "skills": [
+        "Spring",
+        "MongoDB",
+        "AWS",
+        "Azure",
+        "GCP",
+        "AI",
+        "Cybersecurity"
+      ],
+      "technical_relevance": 0.0,
+      "is_tech": false,
+      "tech_reason": "Non-technical title: matched 'Legal'",
+      "sponsorship": "Sponsorship possible or unclear",
+      "sponsorship_evidence": [],
+      "work_authorisation": "Not stated in the posting. Ireland's Critical Skills Employment Permit list covers many software, cloud, data, AI and security roles, but sponsorship is not confirmed for this employer.",
+      "source_platform": "Greenhouse",
+      "discovery_platform": "Greenhouse",
+      "original_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+      "ats_url": "https://job-boards.greenhouse.io/mongodb/jobs/8313416",
+      "discovery_url": "https://job-boards.greenhouse.io/mongodb/jobs/8313416",
+      "canonical_id": "greenhouse:mongodb:8313416",
+      "needs_original": false,
+      "req_ids": [
+        "3273594457"
+      ],
+      "verification_timestamp": "2026-12-24T02:37:50Z",
+      "verified": true,
+      "verification": {
+        "http_status": 200,
+        "fetch_url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs/8313416",
+        "extraction": "greenhouse",
+        "resolved_from": null,
+        "checked_at": "2026-12-24T02:37:50Z",
+        "has_description": true
+      },
+      "status": "rejected",
+      "rejection_reasons": [
+        "not_technology_role"
+      ],
+      "rejection_codes": [
+        "not_technology_role"
+      ],
+      "first_seen": "2026-12-24T02:37:50Z",
+      "last_seen": "2026-12-24T02:37:50Z",
+      "last_verified_at": "2026-12-24T02:37:50Z",
+      "description_excerpt": "We're seeking a curious law student to join us in Dublin for a 10-week summer internship. You'll work with lawyers and business teams across MongoDB on meaningful projects spanning areas such as commercial, employment, corporate, privacy, intellectual property and technology law, and see how in-house counsel help a global technology company innovate responsibly. This is a 10 week internship starting in June 2027. What we are looking for in you Currently pursuing a law degree. Students in combined programmes such as Business & Law or Law & Economics are also welcome. Be in year 2 or 3 of your law degree during the internship. Graduation date in, Spring 2028 or Summer 2028, Spring 2029 or Summer 2029. Have a foundation in legal research, analysis and clear writing, with strong attention to detail and a willingness to verify assumptions. Be curious about how law supports a technology business. Interest in areas such as commercial, corporate, employment, privacy/data protection, cybersecurity, intellectual property or technology law is welcome; prior specialization is not expected. Be intellectually curious, proactive, collaborative and dependable. You ask clarifying questions, commun...",
+      "aliases": {
+        "titles": [],
+        "urls": [],
+        "sources": []
+      },
+      "change_log": [],
+      "source_id": "greenhouse",
+      "query_id": null,
+      "_dedupe_keys": {
+        "ctc:mongodb|2027 legal intern|dublin": true,
+        "ct:mongodb|2027 legal intern": true,
+        "req:mongodb|3273594457": true,
+        "canon:greenhouse:mongodb:8313416": true,
+        "url:https://mongodb.com/careers/job?gh_jid=8313416": true,
+        "url:https://job-boards.greenhouse.io/mongodb/jobs/8313416": true
+      }
+    }
+  },
+  "seed": {
+    "keys": {},
+    "urls": {},
+    "count": 0,
+    "imported_at": null,
+    "source_file": null
+  },
+  "submissions": [
+    {
+      "at": "2026-12-24T02:37:07Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147",
+        "company": "Dun & Bradstreet",
+        "title": "Graduate Software Engineer",
+        "location": "Dublin, Ireland",
+        "source": "linkedin-guest",
+        "source_id": "linkedin-guest",
+        "source_platform": "LinkedIn",
+        "query_id": "linkedin-graduate-software"
+      },
+      "outcome": "new_verified",
+      "job_id": "1734374fe0b0",
+      "company": "Dun & Bradstreet",
+      "title": "Associate Software Engineer (R-20349)",
+      "url": "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147"
+    },
+    {
+      "at": "2026-12-24T02:37:07Z",
+      "input": {
+        "url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+        "company": "Dun & Bradstreet",
+        "title": "Associate Software Engineer",
+        "location": "Dublin, Ireland",
+        "source": "lever",
+        "source_id": "lever",
+        "source_platform": "Lever"
+      },
+      "outcome": "duplicate",
+      "reasons": [
+        "duplicate:ctc"
+      ],
+      "job_id": "1734374fe0b0",
+      "company": "Dun & Bradstreet",
+      "title": "Associate Software Engineer (R-20349)",
+      "changes": []
+    },
+    {
+      "at": "2026-12-24T02:37:13Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/software-engineer-new-grad-at-stripe-4506101324",
+        "company": "Stripe",
+        "title": "Software Engineer, New Grad",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-graduate-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:graduate software engineer"
+      },
+      "outcome": "rejected",
+      "reasons": [
+        "location_not_ireland"
+      ],
+      "job_id": "06a6bf92ec48",
+      "company": "Stripe",
+      "title": "Software Engineer, New Grad"
+    },
+    {
+      "at": "2026-12-24T02:37:14Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+        "company": "Canonical",
+        "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-graduate-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:graduate software engineer"
+      },
+      "outcome": "new_verified",
+      "job_id": "55c7d42ed216",
+      "company": "Canonical",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278"
+    },
+    {
+      "at": "2026-12-24T02:37:18Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+        "company": "Stripe",
+        "title": "Security Engineer, New Grad",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-graduate-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:graduate software engineer"
+      },
+      "outcome": "new_verified",
+      "job_id": "d49300480338",
+      "company": "Stripe",
+      "title": "Security Engineer, New Grad",
+      "url": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381"
+    },
+    {
+      "at": "2026-12-24T02:37:19Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+        "company": "Morgan McKinley",
+        "title": "Java Analyst Developer",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-graduate-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:graduate software engineer"
+      },
+      "outcome": "rejected",
+      "reasons": [
+        "experience_too_senior"
+      ],
+      "job_id": "a95930c61e01",
+      "company": "Morgan McKinley",
+      "title": "Java Analyst Developer"
+    },
+    {
+      "at": "2026-12-24T02:37:21Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+        "company": "JPMorganChase",
+        "title": "Software Engineer II - Cloud and Application Security",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-graduate-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:graduate software engineer"
+      },
+      "outcome": "rejected",
+      "reasons": [
+        "experience_too_senior"
+      ],
+      "job_id": "19aa23286e79",
+      "company": "JPMorganChase",
+      "title": "Software Engineer II - Cloud and Application Security"
+    },
+    {
+      "at": "2026-12-24T02:37:22Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/software-engineer-new-grad-at-stripe-4506101324",
+        "company": "Stripe",
+        "title": "Software Engineer, New Grad",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-new-grad-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:new grad software engineer"
+      },
+      "outcome": "duplicate_rejected",
+      "reasons": [
+        "duplicate_rejected"
+      ],
+      "job_id": "06a6bf92ec48"
+    },
+    {
+      "at": "2026-12-24T02:37:25Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+        "company": "EngRadar",
+        "title": "Software Engineer Graduate 2026/2027",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-new-grad-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:new grad software engineer"
+      },
+      "outcome": "rejected",
+      "reasons": [
+        "scraped_aggregator_posting"
+      ],
+      "job_id": "c0e637f49e5d",
+      "company": "EngRadar",
+      "title": "Software Engineer Graduate 2026/2027"
+    },
+    {
+      "at": "2026-12-24T02:37:28Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+        "company": "Canonical",
+        "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-new-grad-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:new grad software engineer"
+      },
+      "outcome": "duplicate",
+      "reasons": [
+        "duplicate:ctc"
+      ],
+      "job_id": "55c7d42ed216",
+      "company": "Canonical",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "changes": []
+    },
+    {
+      "at": "2026-12-24T02:37:32Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+        "company": "Stripe",
+        "title": "Security Engineer, New Grad",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-new-grad-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:new grad software engineer"
+      },
+      "outcome": "duplicate",
+      "reasons": [
+        "duplicate:ctc"
+      ],
+      "job_id": "d49300480338",
+      "company": "Stripe",
+      "title": "Security Engineer, New Grad",
+      "changes": []
+    },
+    {
+      "at": "2026-12-24T02:37:33Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+        "company": "Morgan McKinley",
+        "title": "Java Analyst Developer",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-new-grad-software",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:new grad software engineer"
+      },
+      "outcome": "duplicate_rejected",
+      "reasons": [
+        "duplicate_rejected"
+      ],
+      "job_id": "a95930c61e01"
+    },
+    {
+      "at": "2026-12-24T02:37:35Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/software-engineer-intern-summer-or-winter-at-stripe-4505995441",
+        "company": "Stripe",
+        "title": "Software Engineer, Intern (Summer or Winter)",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-software-intern",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:software engineer intern"
+      },
+      "outcome": "new_verified",
+      "job_id": "597833d2484e",
+      "company": "Stripe",
+      "title": "Software Engineer, Intern (Summer or Winter)",
+      "url": "https://ie.linkedin.com/jobs/view/software-engineer-intern-summer-or-winter-at-stripe-4505995441"
+    },
+    {
+      "at": "2026-12-24T02:37:36Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+        "company": "eBay",
+        "title": "Intern SWE, Cloud Platform",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-software-intern",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:software engineer intern"
+      },
+      "outcome": "new_verified",
+      "job_id": "7003176409ab",
+      "company": "eBay",
+      "title": "Intern SWE, Cloud Platform",
+      "url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478"
+    },
+    {
+      "at": "2026-12-24T02:37:39Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+        "company": "Qualcomm",
+        "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
+        "location": "Cork, County Cork, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-software-intern",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:software engineer intern"
+      },
+      "outcome": "new_verified",
+      "job_id": "0938e687ecdd",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
+      "url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152"
+    },
+    {
+      "at": "2026-12-24T02:37:41Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+        "company": "Demonware",
+        "title": "2027 Summer Co-Ops - Software Development - Demonware (Dublin)",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-software-intern",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:software engineer intern"
+      },
+      "outcome": "new_verified",
+      "job_id": "22eeb25d04e3",
+      "company": "Demonware",
+      "title": "2027 Summer Co-Ops - Software Development - Demonware (Dublin)",
+      "url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081"
+    },
+    {
+      "at": "2026-12-24T02:37:42Z",
+      "input": {
+        "url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+        "company": "Analog Devices",
+        "title": "FY27 Intern Opportunities",
+        "location": "Dublin, County Dublin, Ireland",
+        "source_id": "linkedin-guest",
+        "query_id": "linkedin-software-intern",
+        "source_platform": "LinkedIn",
+        "posted_hint": "2026-12-23",
+        "discovered_via": "linkedin-guest:software engineer intern"
+      },
+      "outcome": "new_verified",
+      "job_id": "50c2dfe3fcce",
+      "company": "Analog Devices",
+      "title": "FY27 Intern Opportunities",
+      "url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209"
+    },
+    {
+      "at": "2026-12-24T02:37:48Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/stripe/jobs/8257892",
+        "company": "Stripe",
+        "title": "Security Engineer, New Grad",
+        "location": "Dublin",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:Stripe"
+      },
+      "outcome": "duplicate",
+      "reasons": [
+        "duplicate:ctc"
+      ],
+      "job_id": "d49300480338",
+      "company": "Stripe",
+      "title": "Security Engineer, New Grad",
+      "changes": []
+    },
+    {
+      "at": "2026-12-24T02:37:48Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/stripe/jobs/8097801",
+        "company": "Stripe",
+        "title": "Software Engineer, Intern (Summer or Winter)",
+        "location": "Dublin",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:Stripe"
+      },
+      "outcome": "duplicate",
+      "reasons": [
+        "duplicate:ctc"
+      ],
+      "job_id": "597833d2484e",
+      "company": "Stripe",
+      "title": "Software Engineer, Intern (Summer or Winter)",
+      "changes": []
+    },
+    {
+      "at": "2026-12-24T02:37:49Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/stripe/jobs/8130881",
+        "company": "Stripe",
+        "title": "Software Engineer, New Grad",
+        "location": "Dublin",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:Stripe"
+      },
+      "outcome": "new_verified",
+      "job_id": "59c05c41ce1a",
+      "company": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "url": "https://job-boards.greenhouse.io/stripe/jobs/8130881"
+    },
+    {
+      "at": "2026-12-24T02:37:49Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/pinterest/jobs/8244922",
+        "company": "Pinterest",
+        "title": "Machine Learning Intern 2027 (Dublin)",
+        "location": "Dublin, IE",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:Pinterest"
+      },
+      "outcome": "new_verified",
+      "job_id": "6c893808e3b4",
+      "company": "Pinterest",
+      "title": "Machine Learning Intern 2027 (Dublin)",
+      "url": "https://job-boards.greenhouse.io/pinterest/jobs/8244922"
+    },
+    {
+      "at": "2026-12-24T02:37:50Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/pinterest/jobs/8138034",
+        "company": "Pinterest",
+        "title": "Software Engineering Intern 2027 (Dublin)",
+        "location": "Dublin, IE",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:Pinterest"
+      },
+      "outcome": "new_verified",
+      "job_id": "dd19f1b0f5ac",
+      "company": "Pinterest",
+      "title": "Software Engineering Intern 2027 (Dublin)",
+      "url": "https://job-boards.greenhouse.io/pinterest/jobs/8138034"
+    },
+    {
+      "at": "2026-12-24T02:37:50Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/mongodb/jobs/8313416",
+        "company": "MongoDB",
+        "title": "2027 - Legal Intern, Dublin",
+        "location": "Dublin",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:MongoDB"
+      },
+      "outcome": "rejected",
+      "reasons": [
+        "not_technology_role"
+      ],
+      "job_id": "9a8ee943e7ca",
+      "company": "MongoDB",
+      "title": "2027 - Legal Intern, Dublin"
+    },
+    {
+      "at": "2026-12-24T02:37:51Z",
+      "input": {
+        "url": "https://job-boards.greenhouse.io/mongodb/jobs/8267099",
+        "company": "MongoDB",
+        "title": "2027 - Summer Software Engineer Intern, Dublin",
+        "location": "Dublin",
+        "source_id": "greenhouse",
+        "source_platform": "Greenhouse",
+        "discovered_via": "watch:greenhouse:MongoDB"
+      },
+      "outcome": "new_verified",
+      "job_id": "52539437b26d",
+      "company": "MongoDB",
+      "title": "2027 - Summer Software Engineer Intern, Dublin",
+      "url": "https://job-boards.greenhouse.io/mongodb/jobs/8267099"
+    },
+    {
+      "at": "2026-12-24T02:38:00Z",
+      "input": {
+        "url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+        "company": "Dun & Bradstreet",
+        "title": "Associate AI Software Engineer (R-20368)",
+        "location": "Dublin - Ireland",
+        "source_id": "lever",
+        "source_platform": "Lever",
+        "discovered_via": "watch:lever:Dun & Bradstreet"
+      },
+      "outcome": "new_verified",
+      "job_id": "8262f3dd58ac",
+      "company": "Dun & Bradstreet",
+      "title": "Associate AI Software Engineer (R-20368)",
+      "url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349"
+    },
+    {
+      "at": "2026-12-24T02:38:01Z",
+      "input": {
+        "url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961",
+        "company": "Dun & Bradstreet",
+        "title": "Associate Data Engineer (R-20378)",
+        "location": "Dublin - Ireland",
+        "source_id": "lever",
+        "source_platform": "Lever",
+        "discovered_via": "watch:lever:Dun & Bradstreet"
+      },
+      "outcome": "new_verified",
+      "job_id": "09d9faef23ce",
+      "company": "Dun & Bradstreet",
+      "title": "Associate Data Engineer (R-20378)",
+      "url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961"
+    },
+    {
+      "at": "2026-12-24T02:38:01Z",
+      "input": {
+        "url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+        "company": "Dun & Bradstreet",
+        "title": "Associate Software Engineer (R-20349)",
+        "location": "Dublin - Ireland",
+        "source_id": "lever",
+        "source_platform": "Lever",
+        "discovered_via": "watch:lever:Dun & Bradstreet"
+      },
+      "outcome": "duplicate",
+      "reasons": [
+        "duplicate:ctc"
+      ],
+      "job_id": "1734374fe0b0",
+      "company": "Dun & Bradstreet",
+      "title": "Associate Software Engineer (R-20349)",
+      "changes": []
+    }
+  ],
+  "runs": [
+    {
+      "id": "run-20261224023704-submit",
+      "type": "submit-batch",
+      "started_at": "2026-12-24T02:37:04Z",
+      "finished_at": "2026-12-24T02:37:07Z",
+      "queries": [],
+      "found": 1,
+      "valid": 1,
+      "new": 1,
+      "duplicates": 0,
+      "rejected": 0,
+      "unverified": 0,
+      "errors": [],
+      "outcomes": [
+        {
+          "input": {
+            "url": "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147",
+            "company": "Dun & Bradstreet",
+            "title": "Graduate Software Engineer",
+            "location": "Dublin, Ireland",
+            "source": "linkedin-guest",
+            "source_id": "linkedin-guest",
+            "source_platform": "LinkedIn",
+            "query_id": "linkedin-graduate-software"
+          },
+          "outcome": "new_verified",
+          "job_id": "1734374fe0b0",
+          "reasons": []
+        }
+      ],
+      "source_ids": [
+        "linkedin-guest"
+      ]
+    },
+    {
+      "id": "run-20261224023707-submit",
+      "type": "submit-batch",
+      "started_at": "2026-12-24T02:37:07Z",
+      "finished_at": "2026-12-24T02:37:07Z",
+      "queries": [],
+      "found": 1,
+      "valid": 1,
+      "new": 0,
+      "duplicates": 1,
+      "rejected": 0,
+      "unverified": 0,
+      "errors": [],
+      "outcomes": [
+        {
+          "input": {
+            "url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+            "company": "Dun & Bradstreet",
+            "title": "Associate Software Engineer",
+            "location": "Dublin, Ireland",
+            "source": "lever",
+            "source_id": "lever",
+            "source_platform": "Lever"
+          },
+          "outcome": "duplicate",
+          "job_id": "1734374fe0b0",
+          "reasons": [
+            "duplicate:ctc"
+          ]
+        }
+      ],
+      "source_ids": [
+        "lever"
+      ]
+    },
+    {
+      "id": "run-20261224023712-li",
+      "type": "linkedin-sweep",
+      "started_at": "2026-12-24T02:37:12Z",
+      "finished_at": "2026-12-24T02:37:43Z",
+      "queries": [
+        "linkedin-graduate-software",
+        "linkedin-new-grad-software",
+        "linkedin-software-intern"
+      ],
+      "windows": [
+        24.0
+      ],
+      "found": 15,
+      "valid": 9,
+      "new": 7,
+      "duplicates": 4,
+      "rejected": 4,
+      "unverified": 0,
+      "errors": [],
+      "outcomes": [
+        {
+          "query": "linkedin-graduate-software",
+          "url": "https://ie.linkedin.com/jobs/view/software-engineer-new-grad-at-stripe-4506101324",
+          "outcome": "rejected",
+          "job_id": "06a6bf92ec48",
+          "company": "Stripe",
+          "title": "Software Engineer, New Grad",
+          "reasons": [
+            "location_not_ireland"
+          ]
+        },
+        {
+          "query": "linkedin-graduate-software",
+          "url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+          "outcome": "new_verified",
+          "job_id": "55c7d42ed216",
+          "company": "Canonical",
+          "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+          "reasons": []
+        },
+        {
+          "query": "linkedin-graduate-software",
+          "url": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+          "outcome": "new_verified",
+          "job_id": "d49300480338",
+          "company": "Stripe",
+          "title": "Security Engineer, New Grad",
+          "reasons": []
+        },
+        {
+          "query": "linkedin-graduate-software",
+          "url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+          "outcome": "rejected",
+          "job_id": "a95930c61e01",
+          "company": "Morgan McKinley",
+          "title": "Java Analyst Developer",
+          "reasons": [
+            "experience_too_senior"
+          ]
+        },
+        {
+          "query": "linkedin-graduate-software",
+          "url": "https://ie.linkedin.com/jobs/view/software-engineer-ii-cloud-and-application-security-at-jpmorganchase-4505919666",
+          "outcome": "rejected",
+          "job_id": "19aa23286e79",
+          "company": "JPMorganChase",
+          "title": "Software Engineer II - Cloud and Application Security",
+          "reasons": [
+            "experience_too_senior"
+          ]
+        },
+        {
+          "query": "linkedin-new-grad-software",
+          "url": "https://ie.linkedin.com/jobs/view/software-engineer-new-grad-at-stripe-4506101324",
+          "outcome": "duplicate_rejected",
+          "job_id": "06a6bf92ec48",
+          "company": "Stripe",
+          "title": "Software Engineer, New Grad",
+          "reasons": [
+            "duplicate_rejected"
+          ]
+        },
+        {
+          "query": "linkedin-new-grad-software",
+          "url": "https://ie.linkedin.com/jobs/view/software-engineer-graduate-2026-2027-at-engradar-4505612928",
+          "outcome": "rejected",
+          "job_id": "c0e637f49e5d",
+          "company": "EngRadar",
+          "title": "Software Engineer Graduate 2026/2027",
+          "reasons": [
+            "scraped_aggregator_posting"
+          ]
+        },
+        {
+          "query": "linkedin-new-grad-software",
+          "url": "https://ie.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487870278",
+          "outcome": "duplicate",
+          "job_id": "55c7d42ed216",
+          "company": "Canonical",
+          "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+          "reasons": [
+            "duplicate:ctc"
+          ]
+        },
+        {
+          "query": "linkedin-new-grad-software",
+          "url": "https://ie.linkedin.com/jobs/view/security-engineer-new-grad-at-stripe-4506100381",
+          "outcome": "duplicate",
+          "job_id": "d49300480338",
+          "company": "Stripe",
+          "title": "Security Engineer, New Grad",
+          "reasons": [
+            "duplicate:ctc"
+          ]
+        },
+        {
+          "query": "linkedin-new-grad-software",
+          "url": "https://ie.linkedin.com/jobs/view/java-analyst-developer-at-morgan-mckinley-4504685404",
+          "outcome": "duplicate_rejected",
+          "job_id": "a95930c61e01",
+          "company": "Morgan McKinley",
+          "title": "Java Analyst Developer",
+          "reasons": [
+            "duplicate_rejected"
+          ]
+        },
+        {
+          "query": "linkedin-software-intern",
+          "url": "https://ie.linkedin.com/jobs/view/software-engineer-intern-summer-or-winter-at-stripe-4505995441",
+          "outcome": "new_verified",
+          "job_id": "597833d2484e",
+          "company": "Stripe",
+          "title": "Software Engineer, Intern (Summer or Winter)",
+          "reasons": []
+        },
+        {
+          "query": "linkedin-software-intern",
+          "url": "https://ie.linkedin.com/jobs/view/intern-swe-cloud-platform-at-ebay-4503830478",
+          "outcome": "new_verified",
+          "job_id": "7003176409ab",
+          "company": "eBay",
+          "title": "Intern SWE, Cloud Platform",
+          "reasons": []
+        },
+        {
+          "query": "linkedin-software-intern",
+          "url": "https://ie.linkedin.com/jobs/view/fy27-intern-software-intern-data-center-cloud-ai-engineering-cork-at-qualcomm-4426970152",
+          "outcome": "new_verified",
+          "job_id": "0938e687ecdd",
+          "company": "Qualcomm",
+          "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
+          "reasons": []
+        },
+        {
+          "query": "linkedin-software-intern",
+          "url": "https://ie.linkedin.com/jobs/view/2027-summer-co-ops-software-development-demonware-dublin-at-demonware-4504918081",
+          "outcome": "new_verified",
+          "job_id": "22eeb25d04e3",
+          "company": "Demonware",
+          "title": "2027 Summer Co-Ops - Software Development - Demonware (Dublin)",
+          "reasons": []
+        },
+        {
+          "query": "linkedin-software-intern",
+          "url": "https://ie.linkedin.com/jobs/view/fy27-intern-opportunities-at-analog-devices-4461855209",
+          "outcome": "new_verified",
+          "job_id": "50c2dfe3fcce",
+          "company": "Analog Devices",
+          "title": "FY27 Intern Opportunities",
+          "reasons": []
+        }
+      ],
+      "source_ids": [
+        "linkedin-guest"
+      ]
+    },
+    {
+      "id": "run-20261224023748-watch",
+      "type": "watch",
+      "started_at": "2026-12-24T02:37:48Z",
+      "finished_at": "2026-12-24T02:38:01Z",
+      "companies": [
+        {
+          "company": "Stripe",
+          "ats": "greenhouse",
+          "candidates": 3
+        },
+        {
+          "company": "Pinterest",
+          "ats": "greenhouse",
+          "candidates": 2
+        },
+        {
+          "company": "MongoDB",
+          "ats": "greenhouse",
+          "candidates": 2
+        },
+        {
+          "company": "Dun & Bradstreet",
+          "ats": "lever",
+          "candidates": 3
+        }
+      ],
+      "found": 10,
+      "valid": 9,
+      "new": 6,
+      "duplicates": 3,
+      "rejected": 1,
+      "unverified": 0,
+      "errors": [],
+      "outcomes": [
+        {
+          "company": "Stripe",
+          "title": "Security Engineer, New Grad",
+          "url": "https://job-boards.greenhouse.io/stripe/jobs/8257892",
+          "outcome": "duplicate",
+          "job_id": "d49300480338",
+          "reasons": [
+            "duplicate:ctc"
+          ]
+        },
+        {
+          "company": "Stripe",
+          "title": "Software Engineer, Intern (Summer or Winter)",
+          "url": "https://job-boards.greenhouse.io/stripe/jobs/8097801",
+          "outcome": "duplicate",
+          "job_id": "597833d2484e",
+          "reasons": [
+            "duplicate:ctc"
+          ]
+        },
+        {
+          "company": "Stripe",
+          "title": "Software Engineer, New Grad",
+          "url": "https://job-boards.greenhouse.io/stripe/jobs/8130881",
+          "outcome": "new_verified",
+          "job_id": "59c05c41ce1a",
+          "reasons": []
+        },
+        {
+          "company": "Pinterest",
+          "title": "Machine Learning Intern 2027 (Dublin)",
+          "url": "https://job-boards.greenhouse.io/pinterest/jobs/8244922",
+          "outcome": "new_verified",
+          "job_id": "6c893808e3b4",
+          "reasons": []
+        },
+        {
+          "company": "Pinterest",
+          "title": "Software Engineering Intern 2027 (Dublin)",
+          "url": "https://job-boards.greenhouse.io/pinterest/jobs/8138034",
+          "outcome": "new_verified",
+          "job_id": "dd19f1b0f5ac",
+          "reasons": []
+        },
+        {
+          "company": "MongoDB",
+          "title": "2027 - Legal Intern, Dublin",
+          "url": "https://job-boards.greenhouse.io/mongodb/jobs/8313416",
+          "outcome": "rejected",
+          "job_id": "9a8ee943e7ca",
+          "reasons": [
+            "not_technology_role"
+          ]
+        },
+        {
+          "company": "MongoDB",
+          "title": "2027 - Summer Software Engineer Intern, Dublin",
+          "url": "https://job-boards.greenhouse.io/mongodb/jobs/8267099",
+          "outcome": "new_verified",
+          "job_id": "52539437b26d",
+          "reasons": []
+        },
+        {
+          "company": "Dun & Bradstreet",
+          "title": "Associate AI Software Engineer (R-20368)",
+          "url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+          "outcome": "new_verified",
+          "job_id": "8262f3dd58ac",
+          "reasons": []
+        },
+        {
+          "company": "Dun & Bradstreet",
+          "title": "Associate Data Engineer (R-20378)",
+          "url": "https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961",
+          "outcome": "new_verified",
+          "job_id": "09d9faef23ce",
+          "reasons": []
+        },
+        {
+          "company": "Dun & Bradstreet",
+          "title": "Associate Software Engineer (R-20349)",
+          "url": "https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0",
+          "outcome": "duplicate",
+          "job_id": "1734374fe0b0",
+          "reasons": [
+            "duplicate:ctc"
+          ]
+        }
+      ],
+      "source_ids": [
+        "greenhouse",
+        "greenhouse",
+        "greenhouse",
+        "lever"
+      ]
+    }
+  ],
+  "query_stats": {
+    "linkedin-graduate-software": {
+      "attempts": 6,
+      "valid": 3,
+      "duplicates": 0,
+      "false_positives": 3,
+      "new": 3,
+      "verified_now": 3,
+      "entry_yes": 3,
+      "tech_yes": 6,
+      "sponsor_positive": 6,
+      "last_run": "2026-12-24T02:37:21Z",
+      "runs": 1,
+      "last_window_hours": 24.0
+    },
+    "linkedin-new-grad-software": {
+      "runs": 1,
+      "last_run": "2026-12-24T02:37:33Z",
+      "last_window_hours": 24.0,
+      "attempts": 5,
+      "valid": 2,
+      "duplicates": 4,
+      "false_positives": 1,
+      "new": 0,
+      "verified_now": 0,
+      "entry_yes": 3,
+      "tech_yes": 5,
+      "sponsor_positive": 5
+    },
+    "linkedin-software-intern": {
+      "runs": 1,
+      "last_run": "2026-12-24T02:37:42Z",
+      "last_window_hours": 24.0,
+      "attempts": 5,
+      "valid": 5,
+      "duplicates": 0,
+      "false_positives": 0,
+      "new": 5,
+      "verified_now": 5,
+      "entry_yes": 5,
+      "tech_yes": 5,
+      "sponsor_positive": 5
+    }
+  },
+  "source_stats": {
+    "linkedin-guest": {
+      "attempts": 16,
+      "valid": 10,
+      "duplicates": 4,
+      "false_positives": 4,
+      "new": 8,
+      "verified_now": 8,
+      "entry_yes": 11,
+      "tech_yes": 16,
+      "sponsor_positive": 16,
+      "last_run": "2026-12-24T02:37:42Z"
+    },
+    "lever": {
+      "attempts": 4,
+      "valid": 4,
+      "duplicates": 2,
+      "false_positives": 0,
+      "new": 2,
+      "verified_now": 2,
+      "entry_yes": 4,
+      "tech_yes": 4,
+      "sponsor_positive": 4,
+      "last_run": "2026-12-24T02:38:01Z"
+    },
+    "greenhouse": {
+      "attempts": 7,
+      "valid": 6,
+      "duplicates": 2,
+      "false_positives": 1,
+      "new": 4,
+      "verified_now": 4,
+      "entry_yes": 7,
+      "tech_yes": 6,
+      "sponsor_positive": 7,
+      "last_run": "2026-12-24T02:37:51Z"
+    }
+  },
+  "alerts": [
+    {
+      "at": "2026-12-24T02:37:07Z",
+      "job_id": "1734374fe0b0",
+      "company": "Dun & Bradstreet",
+      "title": "Associate Software Engineer (R-20349)",
+      "score": 0.899,
+      "tier": 1
+    },
+    {
+      "at": "2026-12-24T02:37:36Z",
+      "job_id": "7003176409ab",
+      "company": "eBay",
+      "title": "Intern SWE, Cloud Platform",
+      "score": 0.934,
+      "tier": 1
+    },
+    {
+      "at": "2026-12-24T02:37:39Z",
+      "job_id": "0938e687ecdd",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
+      "score": 0.96,
+      "tier": 1
+    },
+    {
+      "at": "2026-12-24T02:37:41Z",
+      "job_id": "22eeb25d04e3",
+      "company": "Demonware",
+      "title": "2027 Summer Co-Ops - Software Development - Demonware (Dublin)",
+      "score": 0.934,
+      "tier": 1
+    },
+    {
+      "at": "2026-12-24T02:37:42Z",
+      "job_id": "50c2dfe3fcce",
+      "company": "Analog Devices",
+      "title": "FY27 Intern Opportunities",
+      "score": 0.899,
+      "tier": 1
+    },
+    {
+      "at": "2026-12-24T02:38:00Z",
+      "job_id": "8262f3dd58ac",
+      "company": "Dun & Bradstreet",
+      "title": "Associate AI Software Engineer (R-20368)",
+      "score": 0.915,
+      "tier": 1
+    },
+    {
+      "at": "2026-12-24T02:38:01Z",
+      "job_id": "09d9faef23ce",
+      "company": "Dun & Bradstreet",
+      "title": "Associate Data Engineer (R-20378)",
+      "score": 0.899,
+      "tier": 1
+    }
+  ],
+  "tuning_log": [],
+  "experiments": [
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "name": "Pilot: LinkedIn guest sweep plus ATS watch",
+      "hypothesis": "LinkedIn guest search with the query registry and direct ATS watchlists can verify live Irish entry-level technology roles end to end.",
+      "result": "15 LinkedIn cards across 3 queries produced 7 new verified jobs, 4 duplicates and 4 rejections. ATS watch of Stripe, Dun & Bradstreet, Pinterest and MongoDB produced 10 candidates: 6 new verified, 3 duplicates and 1 rejection. Across 27 candidates: 14 verified unique jobs, 7 strong alerts, 5 unique false positives and 8 duplicates. 5 of 14 jobs still need an original employer URL because the employer board is not in the verified ATS registry yet.",
+      "status": "done"
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "name": "Pilot: aggregator to original resolution",
+      "hypothesis": "Requisition IDs and known ATS boards can turn aggregator cards into the original employer posting.",
+      "result": "Dun & Bradstreet LinkedIn card (Graduate Software Engineer) resolved to the Lever original (Associate Software Engineer, R-20349) by requisition ID. A direct Lever submission then deduplicated to the same job. Stripe and Pinterest LinkedIn cards resolved to Greenhouse originals by company board title and job ID. Qualcomm, eBay, Demonware, Analog Devices and Canonical cards stayed on LinkedIn because their boards are not registered yet.",
+      "status": "done"
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "name": "Pilot: freshness and filters",
+      "hypothesis": "Reading the description catches false positives that board labels miss.",
+      "result": "Rejected 5 unique candidates: a Stripe Software Engineer New Grad in San Francisco (location), Morgan McKinley Java Analyst Developer and JPMorgan Chase Software Engineer II (experience too senior), MongoDB Legal Intern (non-tech), and an EngRadar repost of an Arista Networks graduate role (scraped job radar, not the employer). Fresh 23 December 2026 postings included Qualcomm Cork, eBay Dublin, Demonware Dublin, Analog Devices, Canonical, plus three Dun & Bradstreet roles posted 18 December.",
+      "status": "done"
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "name": "Pilot: blocked platforms",
+      "hypothesis": "IrishJobs.ie and Jobs.ie can be automated from the server.",
+      "result": "Blocked. IrishJobs.ie returned HTTP 403 and Jobs.ie returned a JavaScript shell. Both stay in the source registry for manual discovery and original-URL submission only.",
+      "status": "done"
+    }
+  ],
+  "insights": [
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "kind": "source",
+      "text": "LinkedIn guest search returned Republic of Ireland cards with location=Ireland and no geoId. Adding geoId=104738154 returned Northern Ireland and UK jobs, so the adapter omits geoId."
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "kind": "dedupe",
+      "text": "LinkedIn card titles can differ from the employer ATS title (Graduate Software Engineer on LinkedIn vs Associate Software Engineer R-20349 on Lever). Requisition IDs and known ATS boards resolved the original and kept one record."
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "kind": "dedupe",
+      "text": "Fuzzy title dedupe first merged Associate AI Software Engineer into Associate Software Engineer. It now uses token overlap only, so distinct AI, data and software roles stay separate while requisition IDs still merge true duplicates."
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "kind": "filters",
+      "text": "Job-radar reposts can appear on LinkedIn as if they were employers. Descriptions that say they only track postings are rejected as scraped aggregator posts; the real employer must be found separately."
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "kind": "pilot",
+      "text": "Dun & Bradstreet, Qualcomm, eBay, Demonware, Analog Devices and Canonical all posted fresh 23 December 2026 roles that match a 0 to 1 year graduate profile."
+    },
+    {
+      "at": "2026-12-24T02:40:15Z",
+      "kind": "strategy",
+      "text": "ATS watchlists give cleaner canonical URLs, exact posting dates and full descriptions than aggregator pages. Prioritise watchlists for employers with verified boards and use LinkedIn for discovery."
+    }
+  ],
+  "discovered_companies": [
+    {
+      "name": "Canonical",
+      "at": "2026-12-24T02:37:15Z",
+      "via": "LinkedIn",
+      "domain": ""
+    },
+    {
+      "name": "Morgan McKinley",
+      "at": "2026-12-24T02:37:19Z",
+      "via": "LinkedIn",
+      "domain": ""
+    },
+    {
+      "name": "JPMorganChase",
+      "at": "2026-12-24T02:37:21Z",
+      "via": "LinkedIn",
+      "domain": ""
+    },
+    {
+      "name": "eBay",
+      "at": "2026-12-24T02:37:36Z",
+      "via": "LinkedIn",
+      "domain": ""
+    },
+    {
+      "name": "Demonware",
+      "at": "2026-12-24T02:37:41Z",
+      "via": "LinkedIn",
+      "domain": ""
+    }
+  ]
+}

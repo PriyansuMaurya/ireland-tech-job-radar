@@ -1,0 +1,31 @@
+{
+  "name": "Priyanshu (Pre) Maurya",
+  "degree": "MSc Financial Technology, University of Galway (December 2026)",
+  "prior_degree": "BEng Computer Engineering, Mumbai",
+  "work_experience_years": 0,
+  "target_location": "Republic of Ireland (all counties), plus Ireland-wide remote and Ireland-based hybrid roles",
+  "target_roles": [
+    "Graduate software engineer",
+    "Junior software developer",
+    "Internship or placement in software, data, cloud, security or QA",
+    "Associate software engineer",
+    "Software Engineer I",
+    "Graduate data engineer or data analyst",
+    "Graduate DevOps, cloud, platform or SRE",
+    "Graduate cybersecurity or SOC analyst",
+    "Graduate QA or test engineer",
+    "Technical support or application support engineer"
+  ],
+  "skills": [
+    "Python", "Java", "JavaScript", "TypeScript", "C", "C++", "C#", "Go", "Rust", "PHP",
+    ".NET", "React", "Angular", "Node.js", "Django", "FastAPI", "Flask", "Spring",
+    "REST APIs", "GraphQL", "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform",
+    "CI/CD", "Linux", "Git", "SQL", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Kafka",
+    "Spark", "Airflow", "dbt", "Snowflake", "Databricks", "Power BI", "Tableau",
+    "Machine Learning", "AI", "Generative AI", "LLMs", "MLOps", "PyTorch", "TensorFlow",
+    "NLP", "Computer Vision", "Data Engineering", "Data Analytics", "Cybersecurity", "SOC",
+    "SIEM", "Penetration Testing", "QA", "Selenium", "Cypress", "Playwright", "Test Automation",
+    "Embedded", "Firmware", "RTOS", "IoT", "FPGA", "Robotics", "Technical Support",
+    "Solutions Engineering", "Agile", "Jira", "Microservices", "Observability"
+  ]
+}

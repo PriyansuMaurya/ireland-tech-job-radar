@@ -1,0 +1,2562 @@
+{
+  "companies": [
+    {
+      "name": "Stripe",
+      "aliases": [],
+      "domain": "stripe.com",
+      "tier": 1,
+      "category": "Global tech and fintech",
+      "ats": {
+        "type": "greenhouse",
+        "token": "stripe"
+      },
+      "ats_verified": true,
+      "careers_url": "https://stripe.com/jobs",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": "",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-24"
+    },
+    {
+      "name": "Intercom",
+      "aliases": [],
+      "domain": "intercom.com",
+      "tier": 1,
+      "category": "SaaS and customer support software",
+      "ats": {
+        "type": "greenhouse",
+        "token": "intercom"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.intercom.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Datadog",
+      "aliases": [],
+      "domain": "datadoghq.com",
+      "tier": 1,
+      "category": "Cloud observability",
+      "ats": {
+        "type": "greenhouse",
+        "token": "datadog"
+      },
+      "ats_verified": true,
+      "careers_url": "https://careers.datadoghq.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Dropbox",
+      "aliases": [],
+      "domain": "dropbox.com",
+      "tier": 1,
+      "category": "Cloud storage and collaboration",
+      "ats": {
+        "type": "greenhouse",
+        "token": "dropbox"
+      },
+      "ats_verified": true,
+      "careers_url": "https://jobs.dropbox.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Pinterest",
+      "aliases": [
+        "Pinterest Careers"
+      ],
+      "domain": "pinterest.com",
+      "tier": 1,
+      "category": "Consumer technology",
+      "ats": {
+        "type": "greenhouse",
+        "token": "pinterest"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.pinterestcareers.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": "",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-24"
+    },
+    {
+      "name": "MongoDB",
+      "aliases": [],
+      "domain": "mongodb.com",
+      "tier": 1,
+      "category": "Database and developer tools",
+      "ats": {
+        "type": "greenhouse",
+        "token": "mongodb"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.mongodb.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": "",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-24"
+    },
+    {
+      "name": "Typeform",
+      "aliases": [],
+      "domain": "typeform.com",
+      "tier": 2,
+      "category": "SaaS and forms",
+      "ats": {
+        "type": "greenhouse",
+        "token": "typeform"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.typeform.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Okta",
+      "aliases": [],
+      "domain": "okta.com",
+      "tier": 1,
+      "category": "Identity and cybersecurity",
+      "ats": {
+        "type": "greenhouse",
+        "token": "okta"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.okta.com/company/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Twilio",
+      "aliases": [],
+      "domain": "twilio.com",
+      "tier": 1,
+      "category": "Communications cloud",
+      "ats": {
+        "type": "greenhouse",
+        "token": "twilio"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.twilio.com/en-us/company/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "GitLab",
+      "aliases": [],
+      "domain": "gitlab.com",
+      "tier": 1,
+      "category": "DevOps platform",
+      "ats": {
+        "type": "greenhouse",
+        "token": "gitlab"
+      },
+      "ats_verified": true,
+      "careers_url": "https://about.gitlab.com/jobs",
+      "locations": [
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Elastic",
+      "aliases": [],
+      "domain": "elastic.co",
+      "tier": 1,
+      "category": "Search and observability",
+      "ats": {
+        "type": "greenhouse",
+        "token": "elastic"
+      },
+      "ats_verified": true,
+      "careers_url": "https://jobs.elastic.co",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Reddit",
+      "aliases": [],
+      "domain": "reddit.com",
+      "tier": 1,
+      "category": "Consumer technology",
+      "ats": {
+        "type": "greenhouse",
+        "token": "reddit"
+      },
+      "ats_verified": true,
+      "careers_url": "https://redditinc.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Coinbase",
+      "aliases": [],
+      "domain": "coinbase.com",
+      "tier": 1,
+      "category": "Crypto and blockchain",
+      "ats": {
+        "type": "greenhouse",
+        "token": "coinbase"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.coinbase.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Figma",
+      "aliases": [],
+      "domain": "figma.com",
+      "tier": 1,
+      "category": "Design tools",
+      "ats": {
+        "type": "greenhouse",
+        "token": "figma"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.figma.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Asana",
+      "aliases": [],
+      "domain": "asana.com",
+      "tier": 1,
+      "category": "Work management SaaS",
+      "ats": {
+        "type": "greenhouse",
+        "token": "asana"
+      },
+      "ats_verified": true,
+      "careers_url": "https://asana.com/jobs",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Fivetran",
+      "aliases": [],
+      "domain": "fivetran.com",
+      "tier": 1,
+      "category": "Data integration",
+      "ats": {
+        "type": "greenhouse",
+        "token": "fivetran"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.fivetran.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Dun & Bradstreet",
+      "aliases": [
+        "Dun and Bradstreet",
+        "dnb"
+      ],
+      "domain": "dnb.com",
+      "tier": 1,
+      "category": "Data and analytics",
+      "ats": {
+        "type": "lever",
+        "token": "dnb"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.dnb.com/careers.html",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": "",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-24"
+    },
+    {
+      "name": "Notion",
+      "aliases": [],
+      "domain": "notion.so",
+      "tier": 1,
+      "category": "Productivity SaaS",
+      "ats": {
+        "type": "ashby",
+        "token": "notion"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.notion.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Harvey",
+      "aliases": [],
+      "domain": "harvey.ai",
+      "tier": 2,
+      "category": "Legal AI",
+      "ats": {
+        "type": "ashby",
+        "token": "harvey"
+      },
+      "ats_verified": true,
+      "careers_url": "https://www.harvey.ai/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Salesforce",
+      "aliases": [],
+      "domain": "salesforce.com",
+      "tier": 1,
+      "category": "Enterprise software",
+      "ats": {
+        "type": "workday",
+        "host": "salesforce.wd12.myworkdayjobs.com",
+        "tenant": "salesforce",
+        "site": "External_Career_Site"
+      },
+      "ats_verified": true,
+      "careers_url": "https://careers.salesforce.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "State Street",
+      "aliases": [],
+      "domain": "statestreet.com",
+      "tier": 1,
+      "category": "Financial services technology",
+      "ats": {
+        "type": "workday",
+        "host": "statestreet.wd1.myworkdayjobs.com",
+        "tenant": "statestreet",
+        "site": "Global"
+      },
+      "ats_verified": true,
+      "careers_url": "https://careers.statestreet.com",
+      "locations": [
+        "Dublin",
+        "Kilkenny",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Analog Devices",
+      "aliases": [],
+      "domain": "analog.com",
+      "tier": 1,
+      "category": "Semiconductors and embedded",
+      "ats": {
+        "type": "workday",
+        "host": "analogdevices.wd1.myworkdayjobs.com",
+        "tenant": "analogdevices",
+        "site": "External"
+      },
+      "ats_verified": true,
+      "careers_url": "https://careers.analog.com",
+      "locations": [
+        "Limerick",
+        "Cork",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": "",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-24"
+    },
+    {
+      "name": "Medtronic",
+      "aliases": [],
+      "domain": "medtronic.com",
+      "tier": 1,
+      "category": "Medtech and embedded software",
+      "ats": {
+        "type": "workday",
+        "host": "medtronic.wd1.myworkdayjobs.com",
+        "tenant": "medtronic",
+        "site": "MedtronicCareers"
+      },
+      "ats_verified": true,
+      "careers_url": "https://jobs.medtronic.com",
+      "locations": [
+        "Galway",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": false,
+      "active": true,
+      "notes": ""
+    },
+    {
+      "name": "Google",
+      "aliases": [],
+      "domain": "google.com",
+      "tier": 1,
+      "category": "Global tech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.google.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Microsoft",
+      "aliases": [],
+      "domain": "microsoft.com",
+      "tier": 1,
+      "category": "Global tech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://jobs.careers.microsoft.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Meta",
+      "aliases": [],
+      "domain": "meta.com",
+      "tier": 1,
+      "category": "Global tech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.metacareers.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Apple",
+      "aliases": [],
+      "domain": "apple.com",
+      "tier": 1,
+      "category": "Global tech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.apple.com/careers",
+      "locations": [
+        "Cork",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Amazon",
+      "aliases": [],
+      "domain": "amazon.com",
+      "tier": 1,
+      "category": "Global tech and cloud",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.amazon.jobs",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "LinkedIn",
+      "aliases": [],
+      "domain": "linkedin.com",
+      "tier": 1,
+      "category": "Global tech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.linkedin.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Intel",
+      "aliases": [],
+      "domain": "intel.com",
+      "tier": 1,
+      "category": "Semiconductors",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.intel.com/content/www/us/en/jobs.html",
+      "locations": [
+        "Leixlip",
+        "Shannon"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "IBM",
+      "aliases": [],
+      "domain": "ibm.com",
+      "tier": 1,
+      "category": "Enterprise tech and consulting",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ibm.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Oracle",
+      "aliases": [],
+      "domain": "oracle.com",
+      "tier": 1,
+      "category": "Enterprise software and cloud",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.oracle.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "SAP",
+      "aliases": [],
+      "domain": "sap.com",
+      "tier": 1,
+      "category": "Enterprise software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://jobs.sap.com",
+      "locations": [
+        "Dublin",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Workday",
+      "aliases": [],
+      "domain": "workday.com",
+      "tier": 1,
+      "category": "Enterprise SaaS",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.workday.com/en-ie/company/careers.html",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "ServiceNow",
+      "aliases": [],
+      "domain": "servicenow.com",
+      "tier": 1,
+      "category": "Enterprise SaaS",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.servicenow.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Adobe",
+      "aliases": [],
+      "domain": "adobe.com",
+      "tier": 1,
+      "category": "Software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.adobe.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Cisco",
+      "aliases": [],
+      "domain": "cisco.com",
+      "tier": 1,
+      "category": "Networking",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://jobs.cisco.com",
+      "locations": [
+        "Dublin",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Dell Technologies",
+      "aliases": [],
+      "domain": "dell.com",
+      "tier": 1,
+      "category": "Hardware and cloud",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://jobs.dell.com",
+      "locations": [
+        "Cork",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Hewlett Packard Enterprise",
+      "aliases": [],
+      "domain": "hpe.com",
+      "tier": 1,
+      "category": "Infrastructure and cloud",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.hpe.com",
+      "locations": [
+        "Galway",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Qualcomm",
+      "aliases": [],
+      "domain": "qualcomm.com",
+      "tier": 1,
+      "category": "Semiconductors",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.qualcomm.com",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery.",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-24"
+    },
+    {
+      "name": "Arm",
+      "aliases": [],
+      "domain": "arm.com",
+      "tier": 1,
+      "category": "Semiconductors",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.arm.com",
+      "locations": [
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Synopsys",
+      "aliases": [],
+      "domain": "synopsys.com",
+      "tier": 1,
+      "category": "Semiconductor software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.synopsys.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Cadence",
+      "aliases": [],
+      "domain": "cadence.com",
+      "tier": 1,
+      "category": "Semiconductor software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.cadence.com/en_US/home/company/careers.html",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Fidelity Investments",
+      "aliases": [],
+      "domain": "fidelity.com",
+      "tier": 1,
+      "category": "Fintech and financial services",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://jobs.fidelity.com",
+      "locations": [
+        "Dublin",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "JPMorgan Chase",
+      "aliases": [],
+      "domain": "jpmorganchase.com",
+      "tier": 1,
+      "category": "Financial services technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.jpmorgan.com",
+      "locations": [
+        "Dublin",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Mastercard",
+      "aliases": [],
+      "domain": "mastercard.com",
+      "tier": 1,
+      "category": "Payments technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.mastercard.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Visa",
+      "aliases": [],
+      "domain": "visa.com",
+      "tier": 1,
+      "category": "Payments technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://corporate.visa.com/en/jobs.html",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "PayPal",
+      "aliases": [],
+      "domain": "paypal.com",
+      "tier": 1,
+      "category": "Payments technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.pypl.com",
+      "locations": [
+        "Dublin",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Revolut",
+      "aliases": [],
+      "domain": "revolut.com",
+      "tier": 1,
+      "category": "Fintech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.revolut.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Workhuman",
+      "aliases": [],
+      "domain": "workhuman.com",
+      "tier": 1,
+      "category": "HR technology SaaS",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.workhuman.com/careers",
+      "locations": [
+        "Dublin",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Genesys",
+      "aliases": [],
+      "domain": "genesys.com",
+      "tier": 1,
+      "category": "Cloud contact centre",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.genesys.com",
+      "locations": [
+        "Galway",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Proofpoint",
+      "aliases": [],
+      "domain": "proofpoint.com",
+      "tier": 1,
+      "category": "Cybersecurity",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.proofpoint.com/us/company/careers",
+      "locations": [
+        "Cork",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Tenable",
+      "aliases": [],
+      "domain": "tenable.com",
+      "tier": 1,
+      "category": "Cybersecurity",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.tenable.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "CyberArk",
+      "aliases": [],
+      "domain": "cyberark.com",
+      "tier": 1,
+      "category": "Cybersecurity",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.cyberark.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Rapid7",
+      "aliases": [],
+      "domain": "rapid7.com",
+      "tier": 1,
+      "category": "Cybersecurity",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.rapid7.com",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Bank of Ireland",
+      "aliases": [],
+      "domain": "bankofireland.com",
+      "tier": 1,
+      "category": "Banking technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.bankofireland.com",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Kilkenny"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "AIB",
+      "aliases": [],
+      "domain": "aib.ie",
+      "tier": 1,
+      "category": "Banking technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.aib.ie",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Limerick",
+        "Athlone"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "PTSB",
+      "aliases": [],
+      "domain": "ptsb.ie",
+      "tier": 2,
+      "category": "Banking technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ptsb.ie/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Irish Life",
+      "aliases": [],
+      "domain": "irishlife.ie",
+      "tier": 2,
+      "category": "Insurance and fintech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.irishlife.ie/careers",
+      "locations": [
+        "Dublin",
+        "Waterford"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Aviva",
+      "aliases": [],
+      "domain": "aviva.ie",
+      "tier": 1,
+      "category": "Insurance technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.aviva.ie/careers",
+      "locations": [
+        "Dublin",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Zurich",
+      "aliases": [],
+      "domain": "zurich.ie",
+      "tier": 1,
+      "category": "Insurance technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.zurich.com/en/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Allianz",
+      "aliases": [],
+      "domain": "allianz.ie",
+      "tier": 2,
+      "category": "Insurance technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.allianz.ie/careers",
+      "locations": [
+        "Dublin",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "AIG",
+      "aliases": [],
+      "domain": "aig.com",
+      "tier": 1,
+      "category": "Insurance technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.aig.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Kerry Group",
+      "aliases": [],
+      "domain": "kerry.com",
+      "tier": 2,
+      "category": "Food and agri technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.kerry.com/careers",
+      "locations": [
+        "Naas",
+        "Listowel",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Glanbia",
+      "aliases": [],
+      "domain": "glanbia.com",
+      "tier": 2,
+      "category": "Food and agri technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.glanbia.com/careers",
+      "locations": [
+        "Kilkenny",
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Ergo",
+      "aliases": [],
+      "domain": "ergo.ie",
+      "tier": 2,
+      "category": "Irish IT consultancy",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ergo.ie/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Version 1",
+      "aliases": [],
+      "domain": "version1.com",
+      "tier": 1,
+      "category": "Irish IT consultancy",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.version1.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Waterford",
+        "Athlone"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Kainos",
+      "aliases": [],
+      "domain": "kainos.com",
+      "tier": 1,
+      "category": "Digital technology consultancy",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.kainos.com/careers",
+      "locations": [
+        "Dublin",
+        "Belfast"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Accenture",
+      "aliases": [],
+      "domain": "accenture.com",
+      "tier": 1,
+      "category": "Technology consultancy",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.accenture.com/ie-en/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Deloitte",
+      "aliases": [],
+      "domain": "deloitte.ie",
+      "tier": 1,
+      "category": "Technology and professional services",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.deloitte.com/ie/en/careers.html",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "PwC",
+      "aliases": [],
+      "domain": "pwc.ie",
+      "tier": 1,
+      "category": "Technology and professional services",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.pwc.ie/careers.html",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Limerick",
+        "Waterford"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "EY",
+      "aliases": [],
+      "domain": "ey.com",
+      "tier": 1,
+      "category": "Technology and professional services",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ey.com/en_ie/careers",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Capgemini",
+      "aliases": [],
+      "domain": "capgemini.com",
+      "tier": 1,
+      "category": "Technology consultancy",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.capgemini.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "DXC Technology",
+      "aliases": [],
+      "domain": "dxc.com",
+      "tier": 1,
+      "category": "IT services",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://dxc.com/us/en/careers",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Tata Consultancy Services",
+      "aliases": [],
+      "domain": "tcs.com",
+      "tier": 1,
+      "category": "IT services",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.tcs.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork",
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "BT Ireland",
+      "aliases": [],
+      "domain": "bt.com",
+      "tier": 1,
+      "category": "Telecoms and networks",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.bt.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Vodafone Ireland",
+      "aliases": [],
+      "domain": "vodafone.ie",
+      "tier": 1,
+      "category": "Telecoms",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.vodafone.com",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Three Ireland",
+      "aliases": [],
+      "domain": "three.ie",
+      "tier": 2,
+      "category": "Telecoms",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.three.ie/careers",
+      "locations": [
+        "Dublin",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Eir",
+      "aliases": [],
+      "domain": "eir.ie",
+      "tier": 2,
+      "category": "Telecoms",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.eir.ie/careers",
+      "locations": [
+        "Dublin",
+        "Athlone"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "ESB",
+      "aliases": [],
+      "domain": "esb.ie",
+      "tier": 2,
+      "category": "Energy technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.esb.ie/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "EirGrid",
+      "aliases": [],
+      "domain": "eirgrid.ie",
+      "tier": 2,
+      "category": "Energy technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.eirgrid.ie/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Ryanair Labs",
+      "aliases": [],
+      "domain": "ryanair.com",
+      "tier": 2,
+      "category": "Aviation technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.ryanair.com",
+      "locations": [
+        "Dublin",
+        "Swords"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Aer Lingus",
+      "aliases": [],
+      "domain": "aerlingus.com",
+      "tier": 2,
+      "category": "Aviation technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.aerlingus.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Datalex",
+      "aliases": [],
+      "domain": "datalex.com",
+      "tier": 2,
+      "category": "Travel technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.datalex.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Amadeus",
+      "aliases": [],
+      "domain": "amadeus.com",
+      "tier": 1,
+      "category": "Travel technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://amadeus.com/en/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "SITA",
+      "aliases": [],
+      "domain": "sita.aero",
+      "tier": 1,
+      "category": "Aviation technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.sita.aero/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Daon",
+      "aliases": [],
+      "domain": "daon.com",
+      "tier": 2,
+      "category": "Identity and biometrics",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.daon.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Ocuco",
+      "aliases": [],
+      "domain": "ocuco.com",
+      "tier": 2,
+      "category": "Retail and optical software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ocuco.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Poppulo",
+      "aliases": [],
+      "domain": "poppulo.com",
+      "tier": 2,
+      "category": "Employee communications SaaS",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.poppulo.com/careers",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Teamwork",
+      "aliases": [],
+      "domain": "teamwork.com",
+      "tier": 2,
+      "category": "SaaS",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.teamwork.com/careers",
+      "locations": [
+        "Cork",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Phorest",
+      "aliases": [],
+      "domain": "phorest.com",
+      "tier": 2,
+      "category": "SaaS",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.phorest.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Wayflyer",
+      "aliases": [],
+      "domain": "wayflyer.com",
+      "tier": 2,
+      "category": "Fintech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.wayflyer.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "LetsGetChecked",
+      "aliases": [],
+      "domain": "letsgetchecked.com",
+      "tier": 2,
+      "category": "Health technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.letsgetchecked.com/careers",
+      "locations": [
+        "Dublin",
+        "Remote Ireland"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "HealthBeacon",
+      "aliases": [],
+      "domain": "healthbeacon.com",
+      "tier": 2,
+      "category": "Health technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.healthbeacon.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "SilverCloud Health",
+      "aliases": [],
+      "domain": "silvercloudhealth.com",
+      "tier": 2,
+      "category": "Digital health",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.silvercloudhealth.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Collins Aerospace",
+      "aliases": [
+        "Collins Aerospace Ireland"
+      ],
+      "domain": "collinsaerospace.com",
+      "tier": 1,
+      "category": "Aerospace and embedded software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.rtx.com/careers",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Xperi",
+      "aliases": [],
+      "domain": "xperi.com",
+      "tier": 1,
+      "category": "Consumer technology and media software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.xperi.com/careers",
+      "locations": [
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Viatel",
+      "aliases": [],
+      "domain": "viatel.ie",
+      "tier": 2,
+      "category": "Telecoms and cloud",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.viatel.ie/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Digiweb",
+      "aliases": [],
+      "domain": "digiweb.ie",
+      "tier": 2,
+      "category": "Telecoms and cloud",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.digiweb.ie/careers",
+      "locations": [
+        "Dublin",
+        "Dundalk"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Blacknight",
+      "aliases": [],
+      "domain": "blacknight.com",
+      "tier": 3,
+      "category": "Hosting and domains",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.blacknight.com/careers",
+      "locations": [
+        "Carlow"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "AMCS Group",
+      "aliases": [],
+      "domain": "amcsgroup.com",
+      "tier": 2,
+      "category": "Environmental software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.amcsgroup.com/careers",
+      "locations": [
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "SL Controls",
+      "aliases": [],
+      "domain": "slcontrols.com",
+      "tier": 2,
+      "category": "Industrial automation and software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.slcontrols.com/careers",
+      "locations": [
+        "Sligo",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Horizon Quantum Computing",
+      "aliases": [],
+      "domain": "horizonquantum.com",
+      "tier": 2,
+      "category": "Quantum software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.horizonquantum.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Equal1",
+      "aliases": [],
+      "domain": "equal1.com",
+      "tier": 2,
+      "category": "Quantum hardware and software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.equal1.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Provizio",
+      "aliases": [],
+      "domain": "provizio.com",
+      "tier": 2,
+      "category": "Automotive software and sensors",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.provizio.com/careers",
+      "locations": [
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Kore",
+      "aliases": [],
+      "domain": "korewireless.com",
+      "tier": 1,
+      "category": "IoT software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.korewireless.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Tines",
+      "aliases": [],
+      "domain": "tines.com",
+      "tier": 2,
+      "category": "Security automation",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.tines.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "MyWallSt",
+      "aliases": [],
+      "domain": "mywallst.com",
+      "tier": 2,
+      "category": "Fintech",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.mywallst.com/careers",
+      "locations": [
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "MEG Support Tools",
+      "aliases": [],
+      "domain": "megsupporttools.com",
+      "tier": 3,
+      "category": "Healthcare software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.megsupporttools.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Cubic Telecom",
+      "aliases": [],
+      "domain": "cubictelecom.com",
+      "tier": 2,
+      "category": "Connected car software",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.cubictelecom.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Pramerica",
+      "aliases": [],
+      "domain": "pramerica.ie",
+      "tier": 2,
+      "category": "Insurance technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.pramerica.ie/careers",
+      "locations": [
+        "Letterkenny"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Optum",
+      "aliases": [],
+      "domain": "optum.com",
+      "tier": 1,
+      "category": "Healthcare technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://careers.unitedhealthgroup.com",
+      "locations": [
+        "Dublin",
+        "Limerick",
+        "Waterford"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Trinity College Dublin",
+      "aliases": [],
+      "domain": "tcd.ie",
+      "tier": 2,
+      "category": "University and research",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.tcd.ie/careers/",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "University College Dublin",
+      "aliases": [],
+      "domain": "ucd.ie",
+      "tier": 2,
+      "category": "University and research",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ucd.ie/careers/",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "University of Galway",
+      "aliases": [],
+      "domain": "universityofgalway.ie",
+      "tier": 2,
+      "category": "University and research",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.universityofgalway.ie/careers/",
+      "locations": [
+        "Galway"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "University of Limerick",
+      "aliases": [],
+      "domain": "ul.ie",
+      "tier": 2,
+      "category": "University and research",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ul.ie/careers",
+      "locations": [
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "University College Cork",
+      "aliases": [],
+      "domain": "ucc.ie",
+      "tier": 2,
+      "category": "University and research",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ucc.ie/en/careers/",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Dublin City University",
+      "aliases": [],
+      "domain": "dcu.ie",
+      "tier": 2,
+      "category": "University and research",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.dcu.ie/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Tyndall National Institute",
+      "aliases": [],
+      "domain": "tyndall.ie",
+      "tier": 2,
+      "category": "Research institute",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.tyndall.ie/careers",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Lero",
+      "aliases": [],
+      "domain": "lero.ie",
+      "tier": 2,
+      "category": "Research institute",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.lero.ie/careers",
+      "locations": [
+        "Limerick",
+        "Galway",
+        "Dublin",
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "CeADAR",
+      "aliases": [],
+      "domain": "ceadar.ie",
+      "tier": 2,
+      "category": "Research institute",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.ceadar.ie/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Insight SFI Centre",
+      "aliases": [],
+      "domain": "insight-centre.org",
+      "tier": 2,
+      "category": "Research institute",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.insight-centre.org/careers",
+      "locations": [
+        "Galway",
+        "Dublin",
+        "Cork",
+        "Limerick"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Nimbus Research Centre",
+      "aliases": [],
+      "domain": "nimbus.mtu.ie",
+      "tier": 2,
+      "category": "Research institute",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.nimbus.mtu.ie",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Public Jobs",
+      "aliases": [],
+      "domain": "publicjobs.ie",
+      "tier": 2,
+      "category": "Government technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.publicjobs.ie",
+      "locations": [
+        "Dublin",
+        "Nationwide"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Enterprise Ireland",
+      "aliases": [],
+      "domain": "enterpriseireland.ie",
+      "tier": 2,
+      "category": "Government agency",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.enterpriseireland.ie/careers",
+      "locations": [
+        "Dublin",
+        "Nationwide"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "IDA Ireland",
+      "aliases": [],
+      "domain": "idaireland.com",
+      "tier": 2,
+      "category": "Government agency",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.idaireland.com/careers",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "HSE",
+      "aliases": [],
+      "domain": "hse.ie",
+      "tier": 2,
+      "category": "Health technology",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "https://www.hse.ie/eng/staff/jobs/",
+      "locations": [
+        "Nationwide"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "seed",
+      "needs_discovery": true,
+      "active": true,
+      "notes": "Needs ATS or careers page discovery."
+    },
+    {
+      "name": "Canonical",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Morgan McKinley",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "JPMorganChase",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "eBay",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Demonware",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    }
+  ]
+}

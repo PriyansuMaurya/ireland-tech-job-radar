@@ -1,0 +1,15 @@
+{
+  "cycle_hours": 2,
+  "freshness_windows_hours": [2, 12, 24],
+  "alert_min_score": 0.68,
+  "strong_alert_min_tier": 3,
+  "fresh_days": 7,
+  "request_delay_seconds": 0.6,
+  "max_results_per_query": 5,
+  "max_jobs_per_company_watch": 8,
+  "low_priority_interval_hours": 24,
+  "tuning_min_runs": 3,
+  "tuning_min_attempts": 6,
+  "tuning_low_precision": 0.3,
+  "tuning_high_precision": 0.5
+}
