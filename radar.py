@@ -116,6 +116,8 @@ def _normalize_file_candidate(obj: dict, queries: dict | None = None) -> dict:
     if obj.get("query_id"):
         cand["query_id"] = obj["query_id"]
     arm = str(obj.get("arm") or "").strip().upper()
+    if arm not in ("A", "B"):
+        arm = ""
     if not arm and obj.get("query_id") and queries:
         arm = _query_arm(queries, obj["query_id"]).upper()
     if arm:
@@ -260,7 +262,7 @@ def cmd_scoreboard(args):
     db = store.load_db(_paths(root)["db"])
     queries = load_json(_paths(root)["queries"], {"queries": []}) or {"queries": []}
     if args.json:
-        out = {"source_stats": db.get("source_stats", {}), "query_stats": db.get("query_stats", {}), "tuning_log": db.get("tuning_log", [])}
+        out = {"source_stats": db.get("source_stats", {}), "query_stats": db.get("query_stats", {}), "arm_stats": db.get("arm_stats", {}), "tuning_log": db.get("tuning_log", [])}
         print(json.dumps(out, indent=2))
         return 0
     print("SOURCE SCOREBOARD")
@@ -276,17 +278,23 @@ def cmd_scoreboard(args):
     arms = db.get("arm_stats", {})
     if not arms:
         print("  No arm statistics yet. Run `python3 radar.py arm --activate` or submit candidates with arm A or B.")
-    else:
-        print(f"  {'arm':<6} {'found':>5} {'valid':>5} {'dup':>4} {'fp':>4} {'new':>4} {'entry':>6} {'tech':>5} {'sponsor':>7} {'precision':>9}")
-        for arm, s in sorted(arms.items()):
-            a = max(1, s.get("attempts", 0))
-            print(f"  {arm:<6} {s.get('attempts',0):>5} {s.get('valid',0):>5} {s.get('duplicates',0):>4} {s.get('false_positives',0):>4} {s.get('new',0):>4} {100*s.get('entry_yes',0)/a:>5.0f}% {100*s.get('tech_yes',0)/a:>4.0f}% {100*s.get('sponsor_positive',0)/a:>6.0f}% {100*s.get('valid',0)/a:>8.0f}%")
-        by_arm = {}
-        for j in db.get("jobs", {}).values():
-            if j.get("status") == "verified" and j.get("arm"):
-                by_arm[j["arm"]] = by_arm.get(j["arm"], 0) + 1
-        if by_arm:
-            print("  Verified jobs by arm: " + ", ".join(f"{k}: {v}" for k, v in sorted(by_arm.items())))
+    amap = {k: s for k, s in arms.items()}
+    for arm in ("A", "B"):
+        amap.setdefault(arm, {})
+    print(f"  {'arm':<6} {'found':>5} {'valid':>5} {'dup':>4} {'fp':>4} {'new':>4} {'entry':>6} {'tech':>5} {'sponsor':>7} {'precision':>9}")
+    for arm, s in sorted(amap.items()):
+        a = max(1, s.get("attempts", 0))
+        print(f"  {arm:<6} {s.get('attempts',0):>5} {s.get('valid',0):>5} {s.get('duplicates',0):>4} {s.get('false_positives',0):>4} {s.get('new',0):>4} {100*s.get('entry_yes',0)/a:>5.0f}% {100*s.get('tech_yes',0)/a:>4.0f}% {100*s.get('sponsor_positive',0)/a:>6.0f}% {100*s.get('valid',0)/a:>8.0f}%")
+    by_arm = {"A": 0, "B": 0}
+    by_query = {}
+    for j in db.get("jobs", {}).values():
+        if j.get("status") == "verified" and j.get("arm"):
+            by_arm[j["arm"]] = by_arm.get(j["arm"], 0) + 1
+            qid = j.get("query_id") or "no query id"
+            by_query[qid] = by_query.get(qid, 0) + 1
+    print("  Verified jobs by arm: " + ", ".join(f"{k}: {v}" for k, v in sorted(by_arm.items())))
+    if by_query:
+        print("  Verified jobs by query: " + ", ".join(f"{k}: {v}" for k, v in sorted(by_query.items())))
     print("\nQUERY SCOREBOARD")
     qs = db.get("query_stats", {})
     if not qs:
@@ -408,20 +416,16 @@ def cmd_import_seed(args):
         print(f"Seed file not found: {args.path}")
         return 1
     n = result["imported"]
-    # Mark existing jobs that are in the seed as already seen.
+    # The seed is a dedupe list for future candidates. It must not hide verified jobs.
     marked = 0
-    for job in db.get("jobs", {}).values():
-        if store.find_seed_match(db, job) and not job.get("is_seed"):
-            job["is_seed"] = True
-            job["alerted"] = True
-            marked += 1
+    verified_count = len([j for j in db.get("jobs", {}).values() if j.get("status") == "verified" and not j.get("is_seed")])
     if not args.no_journal:
         write_journal(root, db, profile, settings, companies, sources_reg, queries)
     _save_all(root, db, companies, queries, sources_reg)
     if not args.no_commit:
         git_commit(root, f"Import seed database: {n} roles")
     print(f"Imported {n} roles from {args.path} (container: {result.get('container')}, records seen: {result.get('records_seen')}, skipped as duplicates: {result.get('duplicates_skipped')}).")
-    print(f"Seed keys: {len(db['seed'].get('keys', {}))}, URLs: {len(db['seed'].get('urls', {}))}. Existing jobs marked seed: {marked}.")
+    print(f"Seed keys: {len(db['seed'].get('keys', {}))}, URLs: {len(db['seed'].get('urls', {}))}. Existing jobs marked seed: {marked}. Verified unique jobs: {verified_count}.")
     print("Field mapping: platform -> source and ats; last_checked -> updated; application_status -> status. Original fields stay unchanged in the seed file.")
     if result.get("missing_counts"):
         print("Missing fields in source records: " + ", ".join(f"{k}={v}" for k, v in sorted(result['missing_counts'].items())))
@@ -460,7 +464,7 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--source", default="", help="Discovery source id, eg linkedin-guest, google-ats-greenhouse, reddit-develeire")
     sp.add_argument("--source-platform", default="")
     sp.add_argument("--query-id", default="")
-    sp.add_argument("--arm", default="", help="exp-004 query arm: A or B")
+    sp.add_argument("--arm", default="", type=lambda x: x.strip().upper(), choices=["A", "B"], help="exp-004 query arm: A or B")
     sp.add_argument("--caveat", action="append", default=[], help="caveat to show on the job record (repeatable)")
     sp.add_argument("--file", default="", help="JSON file with one candidate or a list (use - for stdin)")
     sp.add_argument("--no-journal", action="store_true")

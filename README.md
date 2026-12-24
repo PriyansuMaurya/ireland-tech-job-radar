@@ -22,7 +22,7 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 | Strong open jobs | 4 |
 | Rejected false positives | 5 |
 | Candidate attempts | 31 |
-| Seed roles loaded | 1 |
+| Seed roles loaded | 353 |
 | Runs logged | 6 |
 
 ## Commands
@@ -75,7 +75,7 @@ Send any of these to the pipeline. The URL is the only required field.
 1. One-line CLI call:
 
 ```bash
-python3 radar.py submit --company "Dun & Bradstreet" --title "Graduate Software Engineer" --location "Dublin, Ireland" --url "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147" --source linkedin-guest
+python3 radar.py submit --company "Dun & Bradstreet" --title "Graduate Software Engineer" --location "Dublin, Ireland" --url "https://ie.linkedin.com/jobs/view/graduate-software-engineer-at-dun-bradstreet-4502892147" --source linkedin-guest --query-id exp-004-arm-a --arm A
 ```
 
 2. JSON file (`candidates/example.json`), one object or a list:
@@ -92,7 +92,7 @@ python3 radar.py submit --company "Dun & Bradstreet" --title "Graduate Software 
 }
 ```
 
-Accepted fields: `company`, `title`, `location`, `url` (required), `source`, `source_platform`, `query_id`, `arm`, `caveats`, `posted_hint`. Use `query_id` from `data/queries.json` or pass `arm` as A or B so the scoreboard can compare exp-004 arms. The pipeline then:
+Accepted fields: `company`, `title`, `location`, `url` (required), `source`, `source_platform`, `query_id`, `arm`, `caveats`, `posted_hint`. Use `query_id` from `data/queries.json` or pass `--query-id` and `--arm A` or `--arm B` on the CLI, or `query_id` and `arm` in JSON, so the scoreboard and daily report compare exp-004 arms and show the query id. The pipeline then:
 
 1. Fetches the page. For aggregator links it tries to resolve the original employer or ATS posting through the company registry, requisition IDs or external apply links.
 2. Verifies the job is live, in the Republic of Ireland, a technology role, and entry-level suitable. It reads the description, not the board label.

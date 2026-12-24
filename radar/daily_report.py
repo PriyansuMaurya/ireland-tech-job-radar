@@ -51,6 +51,14 @@ def _shape_for_query(qid: str, q: dict) -> str:
     return q.get("group", "Other query")
 
 
+def _arm_query(j: dict) -> str:
+    arm = str(j.get("arm") or "").strip().upper()
+    qid = str(j.get("query_id") or "").strip()
+    if arm and qid:
+        return f"{arm} / {qid}"
+    return f"{arm or '-'} / {qid or '-'}"
+
+
 def _reason_short(codes: list[str]) -> str:
     text = "; ".join(codes[:2]) or "rejected"
     return text.replace("experience_too_senior", "experience 2+ years").replace("location_not_ireland", "not Republic of Ireland") \
@@ -111,8 +119,8 @@ def render_daily_report(db: dict, day: str, companies_reg: dict, sources_reg: di
             signal = "new" if not j.get("posted_unknown") else "date unknown"
             warning = "amber" if j.get("posted_unknown") else "green"
             rows.append([f"[{j.get('title')}]({j.get('original_url')})", j.get("company"), posted,
-                         f"{j.get('match_score')} / tier {j.get('rank_tier')} ({warning})"])
-        lines.append(_table(["Role", "Company", "Posted", "Score"], rows))
+                         f"{j.get('match_score')} / tier {j.get('rank_tier')} ({warning})", _arm_query(j)])
+        lines.append(_table(["Role", "Company", "Posted", "Score", "Arm / query"], rows))
         lines.append("")
         caveat_jobs = [j for j in jobs_today if j.get("caveats") and j.get("company") in ("Foxit", "eBay", "mthree", "Qualcomm", "Canonical")]
         for j in caveat_jobs:
@@ -165,11 +173,12 @@ def render_daily_report(db: dict, day: str, companies_reg: dict, sources_reg: di
         lines.append(_table(["Query shape", "Found", "Valid", "New", "Duplicates", "False positives", "Precision"], rows))
     else:
         lines.append("No query statistics yet.")
-    if arms:
-        rows = [[arm, s.get("attempts", 0), s.get("valid", 0), s.get("new", 0), _pct(s.get("valid", 0), s.get("attempts", 0))]
-                for arm, s in sorted(arms.items())]
-        lines.append("")
-        lines.append(_table(["exp-004 arm", "Found", "Valid", "New", "Precision"], rows))
+    rows = []
+    for arm in ("A", "B"):
+        s = arms.get(arm, {})
+        rows.append([arm, s.get("attempts", 0), s.get("valid", 0), s.get("new", 0), _pct(s.get("valid", 0), s.get("attempts", 0))])
+    lines.append("")
+    lines.append(_table(["exp-004 arm", "Found", "Valid", "New", "Precision"], rows))
     lines.append("")
 
     # 6 ATS and source health

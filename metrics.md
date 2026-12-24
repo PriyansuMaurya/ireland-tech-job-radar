@@ -12,7 +12,7 @@ All metrics are computed from `data/db.json`.
 | Rejected false positives | 5 |
 | Candidate attempts | 31 |
 | Overall candidate valid rate | 77% |
-| Seed roles loaded | 1 |
+| Seed roles loaded | 353 |
 | Runs logged | 6 |
 | Alerts raised | 7 |
 
