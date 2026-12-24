@@ -2,7 +2,11 @@ name: Job radar cycle
 
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    # Runs every hour so the exp-004 arms alternate by UTC hour parity.
+    # Odd UTC hours activate arm A (top ATS bundle); even UTC hours activate arm B
+    # (one broad Dublin query and one broad Galway, Cork, Limerick or Waterford query).
+    # Each arm therefore gets one run every two hours.
+    - cron: "0 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -21,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Select exp-004 search arm for this UTC hour
+        run: python3 radar.py arm --no-journal
       - name: Run LinkedIn sweep
         if: github.event_name == 'schedule' || inputs.mode == 'sweep'
         env:
@@ -31,7 +37,7 @@ jobs:
         env:
           RADAR_ALERT_WEBHOOK: ${{ secrets.RADAR_ALERT_WEBHOOK }}
         run: python3 radar.py watch --all --no-commit
-      - name: Regenerate journal
+      - name: Regenerate journal and daily report
         run: python3 radar.py journal --no-commit
       - name: Commit journal and data
         run: |
