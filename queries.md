@@ -8,38 +8,38 @@ Status: `active` = every cycle; `priority` = every cycle, high value; `low_prior
 
 | ID | Adapter or engine | Query | Status | Runs | Found | Valid | Duplicates | False positives | New | Entry accuracy | Tech relevance | Precision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| linkedin-graduate-software | linkedin-guest | graduate software engineer | active | 1 | 6 | 3 | 0 | 3 | 3 | 50% | 100% | 50% |
-| linkedin-new-grad-software | linkedin-guest | new grad software engineer | active | 1 | 5 | 2 | 4 | 1 | 0 | 60% | 100% | 40% |
-| linkedin-junior-developer | linkedin-guest | junior developer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-software | linkedin-guest | junior software engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-software-intern | linkedin-guest | software engineer intern | active | 1 | 5 | 5 | 0 | 0 | 5 | 100% | 100% | 100% |
-| linkedin-graduate-data-analyst | linkedin-guest | graduate data analyst | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-data-engineer | linkedin-guest | graduate data engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-data-analyst | linkedin-guest | junior data analyst | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-devops | linkedin-guest | graduate devops engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-cloud | linkedin-guest | junior cloud engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-cyber | linkedin-guest | graduate cybersecurity analyst | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-security | linkedin-guest | junior security engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-qa | linkedin-guest | graduate qa engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-test | linkedin-guest | junior test engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-ai | linkedin-guest | graduate ai engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-ml | linkedin-guest | junior machine learning engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-associate-software | linkedin-guest | associate software engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-associate-data | linkedin-guest | associate data engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-software-engineer-i | linkedin-guest | software engineer I | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-fullstack | linkedin-guest | graduate full stack developer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-backend | linkedin-guest | junior backend developer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-frontend | linkedin-guest | junior frontend developer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-tech-support | linkedin-guest | graduate technical support | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-junior-it-support | linkedin-guest | junior IT support | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-sysadmin | linkedin-guest | graduate systems administrator | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-embedded | linkedin-guest | graduate embedded software engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-fintech | linkedin-guest | graduate fintech software | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-associate-solutions | linkedin-guest | associate solutions engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-trainee-developer | linkedin-guest | trainee software developer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-early-career | linkedin-guest | early career software engineer | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-university-graduate | linkedin-guest | university graduate software | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
-| linkedin-graduate-programme | linkedin-guest | technology graduate programme | active | 0 | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a |
+| linkedin-graduate-software | linkedin-guest | graduate software engineer | active | 2 | 11 | 5 | 0 | 6 | 5 | 27% | 100% | 45% |
+| linkedin-new-grad-software | linkedin-guest | new grad software engineer | active | 2 | 10 | 4 | 9 | 1 | 0 | 30% | 100% | 40% |
+| linkedin-junior-developer | linkedin-guest | junior developer | active | 1 | 5 | 2 | 5 | 0 | 0 | 0% | 100% | 40% |
+| linkedin-junior-software | linkedin-guest | junior software engineer | active | 1 | 5 | 2 | 5 | 0 | 0 | 0% | 100% | 40% |
+| linkedin-software-intern | linkedin-guest | software engineer intern | active | 2 | 6 | 5 | 1 | 0 | 5 | 83% | 100% | 83% |
+| linkedin-graduate-data-analyst | linkedin-guest | graduate data analyst | active | 1 | 5 | 1 | 1 | 4 | 0 | 0% | 20% | 20% |
+| linkedin-graduate-data-engineer | linkedin-guest | graduate data engineer | active | 1 | 5 | 1 | 4 | 1 | 0 | 0% | 80% | 20% |
+| linkedin-junior-data-analyst | linkedin-guest | junior data analyst | active | 1 | 5 | 1 | 4 | 1 | 0 | 0% | 20% | 20% |
+| linkedin-graduate-devops | linkedin-guest | graduate devops engineer | active | 1 | 4 | 2 | 4 | 0 | 0 | 0% | 100% | 50% |
+| linkedin-junior-cloud | linkedin-guest | junior cloud engineer | active | 1 | 4 | 2 | 4 | 0 | 0 | 0% | 100% | 50% |
+| linkedin-graduate-cyber | linkedin-guest | graduate cybersecurity analyst | active | 1 | 1 | 1 | 1 | 0 | 0 | 0% | 100% | 100% |
+| linkedin-junior-security | linkedin-guest | junior security engineer | active | 1 | 3 | 2 | 2 | 1 | 0 | 0% | 67% | 67% |
+| linkedin-graduate-qa | linkedin-guest | graduate qa engineer | active | 1 | 5 | 2 | 4 | 1 | 0 | 0% | 100% | 40% |
+| linkedin-junior-test | linkedin-guest | junior test engineer | active | 1 | 5 | 1 | 3 | 2 | 0 | 0% | 60% | 20% |
+| linkedin-graduate-ai | linkedin-guest | graduate ai engineer | active | 1 | 5 | 1 | 3 | 2 | 0 | 0% | 100% | 20% |
+| linkedin-junior-ml | linkedin-guest | junior machine learning engineer | active | 1 | 5 | 1 | 4 | 1 | 0 | 0% | 100% | 20% |
+| linkedin-associate-software | linkedin-guest | associate software engineer | active | 1 | 5 | 2 | 5 | 0 | 0 | 0% | 100% | 40% |
+| linkedin-associate-data | linkedin-guest | associate data engineer | active | 1 | 3 | 1 | 3 | 0 | 0 | 0% | 67% | 33% |
+| linkedin-software-engineer-i | linkedin-guest | software engineer I | active | 1 | 5 | 2 | 5 | 0 | 0 | 0% | 100% | 40% |
+| linkedin-graduate-fullstack | linkedin-guest | graduate full stack developer | active | 1 | 3 | 1 | 3 | 0 | 0 | 0% | 100% | 33% |
+| linkedin-junior-backend | linkedin-guest | junior backend developer | active | 1 | 3 | 1 | 3 | 0 | 0 | 0% | 100% | 33% |
+| linkedin-junior-frontend | linkedin-guest | junior frontend developer | active | 1 | 2 | 1 | 2 | 0 | 0 | 0% | 100% | 50% |
+| linkedin-graduate-tech-support | linkedin-guest | graduate technical support | active | 1 | 5 | 1 | 3 | 2 | 0 | 0% | 40% | 20% |
+| linkedin-junior-it-support | linkedin-guest | junior IT support | active | 1 | 2 | 0 | 2 | 0 | 0 | 0% | 50% | 0% |
+| linkedin-graduate-sysadmin | linkedin-guest | graduate systems administrator | active | 1 | 5 | 3 | 4 | 0 | 1 | 20% | 60% | 60% |
+| linkedin-graduate-embedded | linkedin-guest | graduate embedded software engineer | active | 1 | 2 | 1 | 2 | 0 | 0 | 0% | 100% | 50% |
+| linkedin-graduate-fintech | linkedin-guest | graduate fintech software | active | 1 | 5 | 0 | 2 | 3 | 0 | 0% | 80% | 0% |
+| linkedin-associate-solutions | linkedin-guest | associate solutions engineer | active | 1 | 4 | 1 | 3 | 1 | 0 | 0% | 75% | 25% |
+| linkedin-trainee-developer | linkedin-guest | trainee software developer | active | 1 | 5 | 3 | 5 | 0 | 0 | 20% | 100% | 60% |
+| linkedin-early-career | linkedin-guest | early career software engineer | active | 1 | 5 | 2 | 5 | 0 | 0 | 0% | 100% | 40% |
+| linkedin-university-graduate | linkedin-guest | university graduate software | active | 1 | 5 | 2 | 5 | 0 | 0 | 0% | 100% | 40% |
+| linkedin-graduate-programme | linkedin-guest | technology graduate programme | active | 1 | 5 | 3 | 4 | 1 | 0 | 20% | 80% | 60% |
 
 ## Reddit discovery
 

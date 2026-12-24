@@ -1,6 +1,6 @@
 {
   "experiment": "exp-004",
-  "utc_hour": 3,
+  "utc_hour": 11,
   "active_arm": "A",
   "rule": "odd UTC hours run arm A (top ATS bundle); even UTC hours run arm B (Dublin broad query and regional broad query)",
   "queries": [
@@ -10,5 +10,5 @@
       "group": "exp-004 arm A: top ATS bundle"
     }
   ],
-  "activated_at": "2026-12-24T03:03:41Z"
+  "activated_at": "2026-12-24T11:13:14Z"
 }

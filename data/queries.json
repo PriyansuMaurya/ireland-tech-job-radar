@@ -12,9 +12,9 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-24T02:37:12Z",
+        "at": "2026-12-24T11:13:14Z",
         "cards": 5,
-        "window_hours": 24.0
+        "window_hours": 2.0
       }
     },
     {
@@ -29,9 +29,9 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-24T02:37:22Z",
+        "at": "2026-12-24T11:13:21Z",
         "cards": 5,
-        "window_hours": 24.0
+        "window_hours": 2.0
       }
     },
     {
@@ -44,7 +44,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:13:28Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-software",
@@ -56,7 +61,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:13:35Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-software-intern",
@@ -70,9 +80,9 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-24T02:37:34Z",
-        "cards": 5,
-        "window_hours": 24.0
+        "at": "2026-12-24T11:13:47Z",
+        "cards": 1,
+        "window_hours": 2.0
       }
     },
     {
@@ -85,7 +95,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:13:48Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-data-engineer",
@@ -97,7 +112,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:13:55Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-data-analyst",
@@ -109,7 +129,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:02Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-devops",
@@ -121,7 +146,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:10Z",
+        "cards": 4,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-cloud",
@@ -133,7 +163,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:15Z",
+        "cards": 4,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-cyber",
@@ -145,7 +180,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:24Z",
+        "cards": 1,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-security",
@@ -157,7 +197,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:25Z",
+        "cards": 3,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-qa",
@@ -169,7 +214,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:29Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-test",
@@ -181,7 +231,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:37Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-ai",
@@ -193,7 +248,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:45Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-ml",
@@ -205,7 +265,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:14:53Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-associate-software",
@@ -217,7 +282,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:01Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-associate-data",
@@ -229,7 +299,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:09Z",
+        "cards": 3,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-software-engineer-i",
@@ -241,7 +316,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:15Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-fullstack",
@@ -253,7 +333,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:25Z",
+        "cards": 3,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-backend",
@@ -265,7 +350,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:28Z",
+        "cards": 3,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-frontend",
@@ -277,7 +367,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:35Z",
+        "cards": 2,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-tech-support",
@@ -289,7 +384,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:38Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-junior-it-support",
@@ -301,7 +401,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:47Z",
+        "cards": 2,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-sysadmin",
@@ -313,7 +418,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:51Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-embedded",
@@ -325,7 +435,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:15:57Z",
+        "cards": 2,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-fintech",
@@ -337,7 +452,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:16:00Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-associate-solutions",
@@ -349,7 +469,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:16:11Z",
+        "cards": 4,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-trainee-developer",
@@ -361,7 +486,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:16:21Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-early-career",
@@ -373,7 +503,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:16:30Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-university-graduate",
@@ -385,7 +520,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:16:38Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "linkedin-graduate-programme",
@@ -397,7 +537,12 @@
       "enabled": true,
       "status": "active",
       "interval_hours": 2,
-      "notes": "Keyword sweep against LinkedIn guest search for Ireland."
+      "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
+      "stats_last": {
+        "at": "2026-12-24T11:16:44Z",
+        "cards": 5,
+        "window_hours": 2.0
+      }
     },
     {
       "id": "google-gh-graduate-dublin",
