@@ -129,37 +129,51 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | University of Limerick | University and research | 2 | - | no | https://www.ul.ie/careers | Limerick | seed | 2026-12-24 |
 | Viatel | Telecoms and cloud | 2 | - | no | https://www.viatel.ie/careers | Dublin, Cork | seed | 2026-12-24 |
 | Wayflyer | Fintech | 2 | - | no | https://www.wayflyer.com/careers | Dublin | seed | 2026-12-24 |
+| ASML | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | AXIS (AXIS Capital) | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Acuity | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
 | Anduril Industries | Defense technology | 3 | greenhouse | yes | https://www.anduril.com/careers | Dublin | Greenhouse | 2026-12-24 |
 | Aptiv | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Archer Recruitment | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Atlas Copco Group | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Bentley Systems | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Blacknight | Hosting and domains | 3 | - | no | https://www.blacknight.com/careers | Carlow | seed | 2026-12-24 |
+| CSC | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Canonical | discovered employer | 3 | greenhouse | yes | https://canonical.com/careers | Remote EMEA | LinkedIn | 2026-12-24 |
 | Cognizant | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Currys plc | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Demonware | discovered employer | 3 | workday | yes | https://careers.activision.com | Dublin | LinkedIn | 2026-12-24 |
+| Dexcom Ireland - Athenry | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | EPRI | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Foxit | discovered employer | 3 | lever | yes | https://jobs.lever.co/foxitsoftware | Dublin | Lever | 2026-12-24 |
+| GRUNDFOS | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Indra Group UK & Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Integrity360 | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | JPMorganChase | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Kirby Group Engineering | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Logitech | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | MEG Support Tools | Healthcare software | 3 | - | no | https://www.megsupporttools.com/careers | Dublin | seed | 2026-12-24 |
 | Marsh | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Morgan McKinley | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| NetApp | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
+| Northern Trust | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | PM Group | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | PartnerRe | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Quora | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Realta | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| SLB | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | South East Energy Agency | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| TELUS Digital | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Takeda | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Tate | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| TikTok | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Two Wombats | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Viatris | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Whippy | AI communications platform | 3 | ashby | yes | https://jobs.ashbyhq.com/whippy | Dublin | Ashby | 2026-12-24 |
 | eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
 | mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 154. Verified ATS boards: 29.
+Total employers: 168. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -192,3 +206,17 @@ Total employers: 154. Verified ATS boards: 29.
 | 2026-12-24 | AXIS (AXIS Capital) | LinkedIn | unknown |
 | 2026-12-24 | Archer Recruitment | LinkedIn | unknown |
 | 2026-12-24 | South East Energy Agency | LinkedIn | unknown |
+| 2026-12-24 | TikTok | LinkedIn | unknown |
+| 2026-12-24 | NetApp | LinkedIn | unknown |
+| 2026-12-24 | Northern Trust | LinkedIn | unknown |
+| 2026-12-24 | CSC | LinkedIn | unknown |
+| 2026-12-24 | Two Wombats | LinkedIn | unknown |
+| 2026-12-24 | Dexcom Ireland - Athenry | LinkedIn | unknown |
+| 2026-12-24 | Tate | LinkedIn | unknown |
+| 2026-12-24 | SLB | LinkedIn | unknown |
+| 2026-12-24 | ASML | LinkedIn | unknown |
+| 2026-12-24 | TELUS Digital | LinkedIn | unknown |
+| 2026-12-24 | Atlas Copco Group | LinkedIn | unknown |
+| 2026-12-24 | GRUNDFOS | LinkedIn | unknown |
+| 2026-12-24 | Kirby Group Engineering | LinkedIn | unknown |
+| 2026-12-24 | Takeda | LinkedIn | unknown |

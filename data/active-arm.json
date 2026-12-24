@@ -1,14 +1,19 @@
 {
   "experiment": "exp-004",
-  "utc_hour": 11,
-  "active_arm": "A",
+  "utc_hour": 18,
+  "active_arm": "B",
   "rule": "odd UTC hours run arm A (top ATS bundle); even UTC hours run arm B (Dublin broad query and regional broad query)",
   "queries": [
     {
-      "id": "exp-004-arm-a",
-      "query": "(site:job-boards.greenhouse.io OR site:boards.greenhouse.io OR site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:jobs.smartrecruiters.com OR site:apply.workable.com) Ireland (graduate OR junior OR intern OR \"entry level\") (software OR developer OR engineer)",
-      "group": "exp-004 arm A: top ATS bundle"
+      "id": "exp-004-arm-b-dublin",
+      "query": "Dublin (graduate OR junior OR \"entry level\" OR intern) (software OR developer OR engineer OR data OR cloud) job",
+      "group": "exp-004 arm B: broad Dublin query"
+    },
+    {
+      "id": "exp-004-arm-b-regions",
+      "query": "(Galway OR Cork OR Limerick OR Waterford) (graduate OR junior OR \"entry level\" OR intern) (software OR developer OR engineer OR data OR cloud) job",
+      "group": "exp-004 arm B: broad regional query"
     }
   ],
-  "activated_at": "2026-12-24T11:13:14Z"
+  "activated_at": "2026-12-24T18:24:00Z"
 }

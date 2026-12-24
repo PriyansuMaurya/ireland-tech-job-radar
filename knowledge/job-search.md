@@ -75,3 +75,4 @@ This file holds the durable rules and learnings for Pre's Ireland technology job
 - 2026-12-24 [strategy] ATS watchlists give cleaner canonical URLs, exact posting dates and full descriptions than aggregator pages. Prioritise watchlists for employers with verified boards and use LinkedIn for discovery.
 - 2026-12-24 [verification] Original pages can show older dates or missing dates than the LinkedIn card. Qualcomm's original posting date is 2026-06-11, Canonical's is 2025-11-28 and the eBay page shows no date. Replacing the link also corrects the freshness rank and stops reposts being treated as new.
 - 2026-12-24 [source] eBay blocks direct requests from this VM with HTTP 403 and Foxit returns HTTP 404 on Lever direct requests, while read_url reads both pages. Keep the verified snapshot route and record it in verification.verified_via.
+- 2026-12-24 [tuning] query:linkedin-software-intern active -> priority (precision 0.75 with 6 new jobs)
