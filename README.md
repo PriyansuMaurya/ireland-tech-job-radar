@@ -16,14 +16,14 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 
 | Metric | Value |
 | --- | --- |
-| Last cycle | 2026-12-25T18:42:54Z |
+| Last cycle | 2026-12-25T23:24:24Z |
 | Journal date | 2026-12-25 |
-| Verified unique jobs (new to this repo) | 42 |
-| Strong open jobs | 9 |
-| Rejected false positives | 119 |
-| Candidate attempts | 888 |
+| Verified unique jobs (new to this repo) | 45 |
+| Strong open jobs | 8 |
+| Rejected false positives | 128 |
+| Candidate attempts | 1001 |
 | Seed roles loaded | 353 |
-| Runs logged | 18 |
+| Runs logged | 20 |
 
 ## Commands
 
@@ -148,13 +148,13 @@ Rank tiers:
 | Score | Tier | Company | Title | Location | Arrangement | Experience | Job type | Posted | Sponsorship | Source | Original URL | Apply URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.967 | 1 | Qualcomm | FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork | Cork, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/fy27-intern-software-engineering-internship-2027-6-months-cork-at-qualcomm-4417144574 | https://ie.linkedin.com/jobs/view/fy27-intern-software-engineering-internship-2027-6-months-cork-at-qualcomm-4417144574 |
-| 0.899 | 1 | Dun & Bradstreet | Associate Software Engineer (R-20349) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0 | https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0/apply |
-| 0.915 | 1 | Dun & Bradstreet | Associate AI Software Engineer (R-20368) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349 | https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349/apply |
 | 0.934 | 1 | McKesson | Associate Software Engineer, Incentives | Cork, IE | Hybrid | 0-2 years (entry or graduate targeted) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/associate-software-engineer-incentives-at-mckesson-4506166336 | https://ie.linkedin.com/jobs/view/associate-software-engineer-incentives-at-mckesson-4506166336 |
 | 0.909 | 1 | Demonware | 2027 Summer Co-Ops - Software Development - Demonware (Dublin) | Dublin, Ireland | Onsite | Graduate or entry level (description) | Internship | 2026-12-23 | Sponsorship possible or unclear | Workday | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 |
 | 0.925 | 1 | Autodesk | Intern, Software Engineer | Dublin, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-25 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/intern-software-engineer-at-autodesk-4497327019 | https://ie.linkedin.com/jobs/view/intern-software-engineer-at-autodesk-4497327019 |
-| 0.941 | 1 | Honeywell Technologies | Intern Masters AI (m/f/d) | Dublin, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-25 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/intern-masters-ai-m-f-d-at-honeywell-technologies-4490507938 | https://ie.linkedin.com/jobs/view/intern-masters-ai-m-f-d-at-honeywell-technologies-4490507938 |
+| 0.933 | 1 | Honeywell Technologies | Intern Masters AI (m/f/d) | Dublin, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-25 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/intern-masters-ai-m-f-d-at-honeywell-technologies-4490507938 | https://ie.linkedin.com/jobs/view/intern-masters-ai-m-f-d-at-honeywell-technologies-4490507938 |
+| 0.913 | 1 | OpenText | Junior Technical Consultant - Cork | Cork, IE | Onsite | Entry level / associate | Full-time (assumed) | 2026-12-25 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/junior-technical-consultant-cork-at-opentext-4495740227 | https://ie.linkedin.com/jobs/view/junior-technical-consultant-cork-at-opentext-4495740227 |
 | 0.847 | 1 | Aptiv | Enterprise Architect Analyst | Dublin 2, IE | Onsite | Graduate or entry level (description) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/enterprise-architect-analyst-at-aptiv-4481591526 | https://ie.linkedin.com/jobs/view/enterprise-architect-analyst-at-aptiv-4481591526 |
+| 0.835 | 2 | NNIT | POMS MES Engineer | Dublin, IE | Onsite | Graduate or entry level (description) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/poms-mes-engineer-at-nnit-4488228877 | https://ie.linkedin.com/jobs/view/poms-mes-engineer-at-nnit-4488228877 |
 
 ## Repo layout
 

@@ -188,6 +188,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | NNIT | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | NetApp | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
 | Northern Trust | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| OpenText | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-25 |
 | PGIM Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | PM Group | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | PTC | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
@@ -209,15 +210,18 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | The Clorox Company | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-25 |
 | TikTok | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Tower Research Capital | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
+| Turner & Townsend | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Two Wombats | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Unum Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Valeo | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Vertiv | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Viatris | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Virtu Financial | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-25 |
 | Whippy | AI communications platform | 3 | ashby | yes | https://jobs.ashbyhq.com/whippy | Dublin | Ashby | 2026-12-24 |
 | eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
 | mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 212. Verified ATS boards: 29.
+Total employers: 216. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -308,3 +312,7 @@ Total employers: 212. Verified ATS boards: 29.
 | 2026-12-25 | Integer Holdings Corporation | LinkedIn | unknown |
 | 2026-12-25 | Valeo | LinkedIn | unknown |
 | 2026-12-25 | Bloomberg | LinkedIn | unknown |
+| 2026-12-25 | OpenText | LinkedIn | unknown |
+| 2026-12-25 | Virtu Financial | LinkedIn | unknown |
+| 2026-12-25 | Unum Ireland | LinkedIn | unknown |
+| 2026-12-25 | Turner & Townsend | LinkedIn | unknown |

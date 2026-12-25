@@ -2629,7 +2629,7 @@
       "needs_discovery": true,
       "active": true,
       "jobs_seen": 0,
-      "last_seen_in_jobs": "2026-12-24"
+      "last_seen_in_jobs": "2026-12-25"
     },
     {
       "name": "mthree",
@@ -3837,6 +3837,72 @@
     },
     {
       "name": "Bloomberg",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "OpenText",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Cork"
+      ],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Virtu Financial",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true,
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-25"
+    },
+    {
+      "name": "Unum Ireland",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Turner & Townsend",
       "aliases": [],
       "domain": "",
       "tier": 3,
