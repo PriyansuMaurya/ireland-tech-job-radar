@@ -16,14 +16,14 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 
 | Metric | Value |
 | --- | --- |
-| Last cycle | 2026-12-25T04:59:29Z |
+| Last cycle | 2026-12-25T12:02:07Z |
 | Journal date | 2026-12-25 |
-| Verified unique jobs (new to this repo) | 36 |
-| Strong open jobs | 8 |
-| Rejected false positives | 83 |
-| Candidate attempts | 600 |
+| Verified unique jobs (new to this repo) | 37 |
+| Strong open jobs | 9 |
+| Rejected false positives | 102 |
+| Candidate attempts | 740 |
 | Seed roles loaded | 353 |
-| Runs logged | 14 |
+| Runs logged | 16 |
 
 ## Commands
 
@@ -153,8 +153,8 @@ Rank tiers:
 | 0.899 | 1 | Dun & Bradstreet | Associate Data Engineer (R-20378) | Dublin - Ireland | Hybrid | Entry level / associate | Contract | 2026-12-18 | Sponsorship possible or unclear | Lever | https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961 | https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961/apply |
 | 0.934 | 1 | McKesson | Associate Software Engineer, Incentives | Cork, IE | Hybrid | 0-2 years (entry or graduate targeted) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/associate-software-engineer-incentives-at-mckesson-4506166336 | https://ie.linkedin.com/jobs/view/associate-software-engineer-incentives-at-mckesson-4506166336 |
 | 0.909 | 1 | Demonware | 2027 Summer Co-Ops - Software Development - Demonware (Dublin) | Dublin, Ireland | Onsite | Graduate or entry level (description) | Internship | 2026-12-23 | Sponsorship possible or unclear | Workday | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 | https://xboxgaming.wd1.myworkdayjobs.com/External/job/Dublin/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Dublin-_R028401 |
+| 0.925 | 1 | Autodesk | Intern, Software Engineer | Dublin, IE | Onsite | Graduate / intern / junior | Internship | 2026-12-25 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/intern-software-engineer-at-autodesk-4497327019 | https://ie.linkedin.com/jobs/view/intern-software-engineer-at-autodesk-4497327019 |
 | 0.847 | 1 | Aptiv | Enterprise Architect Analyst | Dublin 2, IE | Onsite | Graduate or entry level (description) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/enterprise-architect-analyst-at-aptiv-4481591526 | https://ie.linkedin.com/jobs/view/enterprise-architect-analyst-at-aptiv-4481591526 |
-| 0.835 | 2 | NNIT | POMS MES Engineer | Dublin, IE | Onsite | Graduate or entry level (description) | Full-time (assumed) | 2026-12-24 | Sponsorship possible or unclear | LinkedIn | https://ie.linkedin.com/jobs/view/poms-mes-engineer-at-nnit-4488228877 | https://ie.linkedin.com/jobs/view/poms-mes-engineer-at-nnit-4488228877 |
 
 ## Repo layout
 
