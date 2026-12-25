@@ -1412,7 +1412,9 @@
       "discovered_via": "seed",
       "needs_discovery": true,
       "active": true,
-      "notes": "Needs ATS or careers page discovery."
+      "notes": "Needs ATS or careers page discovery.",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-25"
     },
     {
       "name": "PwC",
@@ -3502,6 +3504,36 @@
         "Dublin"
       ],
       "discovered_at": "2026-12-24",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "CNTXT AI",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Broadridge",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
       "discovered_via": "LinkedIn",
       "needs_discovery": true,
       "active": true

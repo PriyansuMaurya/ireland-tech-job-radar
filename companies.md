@@ -146,6 +146,8 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | BNY | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Bentley Systems | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Blacknight | Hosting and domains | 3 | - | no | https://www.blacknight.com/careers | Carlow | seed | 2026-12-24 |
+| Broadridge | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
+| CNTXT AI | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | CSC | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Camunda | discovered employer | 3 | - | no |  | Galway | LinkedIn | 2026-12-24 |
 | Canonical | discovered employer | 3 | greenhouse | yes | https://canonical.com/careers | Remote EMEA | LinkedIn | 2026-12-24 |
@@ -195,7 +197,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
 | mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 190. Verified ATS boards: 29.
+Total employers: 192. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -264,3 +266,5 @@ Total employers: 190. Verified ATS boards: 29.
 | 2026-12-24 | Ponsse | LinkedIn | unknown |
 | 2026-12-24 | Johnson Controls | LinkedIn | unknown |
 | 2026-12-24 | Alignerr | LinkedIn | unknown |
+| 2026-12-25 | CNTXT AI | LinkedIn | unknown |
+| 2026-12-25 | Broadridge | LinkedIn | unknown |
