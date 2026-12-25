@@ -554,7 +554,9 @@
       "discovered_via": "seed",
       "needs_discovery": true,
       "active": true,
-      "notes": "Needs ATS or careers page discovery."
+      "notes": "Needs ATS or careers page discovery.",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-25"
     },
     {
       "name": "Meta",
@@ -705,7 +707,9 @@
       "discovered_via": "seed",
       "needs_discovery": true,
       "active": true,
-      "notes": "Needs ATS or careers page discovery."
+      "notes": "Needs ATS or careers page discovery.",
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-25"
     },
     {
       "name": "Workday",
@@ -2980,7 +2984,9 @@
       "discovered_at": "2026-12-24",
       "discovered_via": "LinkedIn",
       "needs_discovery": true,
-      "active": true
+      "active": true,
+      "jobs_seen": 0,
+      "last_seen_in_jobs": "2026-12-25"
     },
     {
       "name": "Northern Trust",
@@ -3707,6 +3713,130 @@
     },
     {
       "name": "Glanua",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Honeywell Technologies",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Tower Research Capital",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Accenture UK & Ireland",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "The Clorox Company",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [
+        "Dublin"
+      ],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Kroll",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Integer Holdings Corporation",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Valeo",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-25",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Bloomberg",
       "aliases": [],
       "domain": "",
       "tier": 3,

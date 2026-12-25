@@ -12,7 +12,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:06Z",
+        "at": "2026-12-25T18:38:35Z",
         "cards": 5,
         "window_hours": 2.0
       }
@@ -29,7 +29,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:14Z",
+        "at": "2026-12-25T18:38:43Z",
         "cards": 5,
         "window_hours": 2.0
       }
@@ -46,7 +46,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:25Z",
+        "at": "2026-12-25T18:38:49Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -65,7 +65,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:34Z",
+        "at": "2026-12-25T18:38:58Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -84,9 +84,9 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:40Z",
-        "cards": 1,
-        "window_hours": 12.0
+        "at": "2026-12-25T18:39:05Z",
+        "cards": 2,
+        "window_hours": 2.0
       },
       "tuned_at": "2026-12-24T18:26:58Z",
       "tuning_note": "precision 0.75 with 6 new jobs"
@@ -103,7 +103,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:42Z",
+        "at": "2026-12-25T18:39:11Z",
         "cards": 5,
         "window_hours": 2.0
       }
@@ -120,8 +120,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:58:53Z",
-        "cards": 5,
+        "at": "2026-12-25T18:39:21Z",
+        "cards": 4,
         "window_hours": 2.0
       }
     },
@@ -137,7 +137,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:04Z",
+        "at": "2026-12-25T18:39:29Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -156,8 +156,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:10Z",
-        "cards": 2,
+        "at": "2026-12-25T18:39:37Z",
+        "cards": 3,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-25T12:01:37Z",
@@ -175,7 +175,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:13Z",
+        "at": "2026-12-25T18:39:44Z",
         "cards": 2,
         "window_hours": 2.0
       }
@@ -192,8 +192,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:17Z",
-        "cards": 3,
+        "at": "2026-12-25T18:39:47Z",
+        "cards": 1,
         "window_hours": 2.0
       }
     },
@@ -209,8 +209,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:21Z",
-        "cards": 4,
+        "at": "2026-12-25T18:39:48Z",
+        "cards": 2,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-25T12:01:37Z",
@@ -228,7 +228,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:26Z",
+        "at": "2026-12-25T18:39:52Z",
         "cards": 3,
         "window_hours": 2.0
       },
@@ -247,8 +247,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:30Z",
-        "cards": 2,
+        "at": "2026-12-25T18:39:59Z",
+        "cards": 5,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-24T23:24:53Z",
@@ -266,8 +266,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:32Z",
-        "cards": 4,
+        "at": "2026-12-25T18:40:09Z",
+        "cards": 5,
         "window_hours": 2.0
       }
     },
@@ -283,8 +283,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:39Z",
-        "cards": 1,
+        "at": "2026-12-25T18:40:15Z",
+        "cards": 5,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-25T04:59:07Z",
@@ -302,7 +302,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:41Z",
+        "at": "2026-12-25T18:40:24Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -321,8 +321,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:48Z",
-        "cards": 4,
+        "at": "2026-12-25T18:40:33Z",
+        "cards": 3,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-24T23:24:53Z",
@@ -340,7 +340,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T11:59:55Z",
+        "at": "2026-12-25T18:40:40Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -359,8 +359,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:02Z",
-        "cards": 4,
+        "at": "2026-12-25T18:40:46Z",
+        "cards": 2,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-24T23:24:53Z",
@@ -378,8 +378,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:07Z",
-        "cards": 2,
+        "at": "2026-12-25T18:40:49Z",
+        "cards": 4,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-25T12:01:37Z",
@@ -397,9 +397,9 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:10Z",
+        "at": "2026-12-25T18:40:56Z",
         "cards": 1,
-        "window_hours": 2.0
+        "window_hours": 12.0
       },
       "tuned_at": "2026-12-24T23:24:53Z",
       "tuning_note": "precision 0.12 over 8 candidates with 0 new"
@@ -416,7 +416,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:11Z",
+        "at": "2026-12-25T18:40:59Z",
         "cards": 5,
         "window_hours": 2.0
       }
@@ -433,8 +433,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:17Z",
-        "cards": 2,
+        "at": "2026-12-25T18:41:10Z",
+        "cards": 3,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-24T23:24:53Z",
@@ -452,8 +452,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:23Z",
-        "cards": 5,
+        "at": "2026-12-25T18:41:17Z",
+        "cards": 4,
         "window_hours": 2.0
       }
     },
@@ -469,9 +469,9 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:32Z",
-        "cards": 2,
-        "window_hours": 2.0
+        "at": "2026-12-25T18:41:27Z",
+        "cards": 4,
+        "window_hours": 12.0
       }
     },
     {
@@ -486,8 +486,8 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:38Z",
-        "cards": 4,
+        "at": "2026-12-25T18:41:37Z",
+        "cards": 5,
         "window_hours": 2.0
       },
       "tuned_at": "2026-12-24T23:24:53Z",
@@ -505,7 +505,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:47Z",
+        "at": "2026-12-25T18:41:48Z",
         "cards": 5,
         "window_hours": 2.0
       }
@@ -522,7 +522,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:00:57Z",
+        "at": "2026-12-25T18:41:55Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -541,7 +541,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:01:06Z",
+        "at": "2026-12-25T18:42:02Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -560,7 +560,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:01:17Z",
+        "at": "2026-12-25T18:42:12Z",
         "cards": 5,
         "window_hours": 2.0
       },
@@ -579,7 +579,7 @@
       "interval_hours": 2,
       "notes": "Keyword sweep against LinkedIn guest search for Ireland.",
       "stats_last": {
-        "at": "2026-12-25T12:01:28Z",
+        "at": "2026-12-25T18:42:21Z",
         "cards": 5,
         "window_hours": 2.0
       },
