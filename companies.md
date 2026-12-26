@@ -140,6 +140,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Anduril Industries | Defense technology | 3 | greenhouse | yes | https://www.anduril.com/careers | Dublin | Greenhouse | 2026-12-24 |
 | Anord Mardix | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Aptiv | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Arcadis | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Archer Recruitment | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Ashby | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Astreya | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
@@ -162,6 +163,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Demonware | discovered employer | 3 | workday | yes | https://careers.activision.com | Dublin | LinkedIn | 2026-12-24 |
 | Dexcom Ireland - Athenry | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | EPRI | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Ecolyptus | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Ekco | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Fluke Corporation | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Foxit | discovered employer | 3 | lever | yes | https://jobs.lever.co/foxitsoftware | Dublin | Lever | 2026-12-24 |
@@ -172,6 +174,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Hopper | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Impact Engineering | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Indra Group UK & Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Ingersoll Rand Compressor Systems & Services | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Integer Holdings Corporation | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Integrity360 | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | JPMorganChase | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
@@ -184,6 +187,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Marsh | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | McKesson | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
 | Morgan McKinley | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| My Social Meet | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | NETGEAR | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | NNIT | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | NetApp | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
@@ -221,7 +225,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
 | mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 216. Verified ATS boards: 29.
+Total employers: 220. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -316,3 +320,7 @@ Total employers: 216. Verified ATS boards: 29.
 | 2026-12-25 | Virtu Financial | LinkedIn | unknown |
 | 2026-12-25 | Unum Ireland | LinkedIn | unknown |
 | 2026-12-25 | Turner & Townsend | LinkedIn | unknown |
+| 2026-12-26 | My Social Meet | LinkedIn | unknown |
+| 2026-12-26 | Arcadis | LinkedIn | unknown |
+| 2026-12-26 | Ingersoll Rand Compressor Systems & Services | LinkedIn | unknown |
+| 2026-12-26 | Ecolyptus | LinkedIn | unknown |

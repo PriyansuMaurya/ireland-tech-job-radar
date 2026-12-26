@@ -3915,6 +3915,66 @@
       "discovered_via": "LinkedIn",
       "needs_discovery": true,
       "active": true
+    },
+    {
+      "name": "My Social Meet",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-26",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Arcadis",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-26",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Ingersoll Rand Compressor Systems & Services",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-26",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
+    },
+    {
+      "name": "Ecolyptus",
+      "aliases": [],
+      "domain": "",
+      "tier": 3,
+      "category": "discovered employer",
+      "ats": null,
+      "ats_verified": false,
+      "careers_url": "",
+      "locations": [],
+      "discovered_at": "2026-12-26",
+      "discovered_via": "LinkedIn",
+      "needs_discovery": true,
+      "active": true
     }
   ]
 }
