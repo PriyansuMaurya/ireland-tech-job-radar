@@ -8,11 +8,11 @@ Access legend: `api` = public JSON endpoint used by the pipeline; `html` = publi
 
 | Source | Access | Adapter | Priority | Enabled | URL | Candidates | New | Valid rate | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Greenhouse | api | greenhouse | high | yes | https://boards-api.greenhouse.io/v1/boards/{token}/jobs | 121 | 8 | 73% | Public board and job API with full descriptions and posting dates. |
-| Workday | api | workday | high | yes | https://myworkdayjobs.com | 2 | 0 | 0% | Public CXS list and job detail API on each tenant; can return HTTP 429. |
-| Lever | api | lever | high | yes | https://api.lever.co/v0/postings/{token}?mode=json | 29 | 3 | 100% | Public postings API with full descriptions and creation times. |
+| Greenhouse | api | greenhouse | high | yes | https://boards-api.greenhouse.io/v1/boards/{token}/jobs | 135 | 8 | 73% | Public board and job API with full descriptions and posting dates. |
+| Workday | api | workday | high | yes | https://myworkdayjobs.com | 3 | 0 | 0% | Public CXS list and job detail API on each tenant; can return HTTP 429. |
+| Lever | api | lever | high | yes | https://api.lever.co/v0/postings/{token}?mode=json | 32 | 3 | 100% | Public postings API with full descriptions and creation times. |
 | SmartRecruiters | api | smartrecruiters | high | yes | https://api.smartrecruiters.com/v1/companies/{company}/postings | 0 | 0 | n/a | Public postings API. |
-| Ashby | api | ashby | high | yes | https://api.ashbyhq.com/posting-api/job-board/{token} | 17 | 2 | 100% | Public job board API. |
+| Ashby | api | ashby | high | yes | https://api.ashbyhq.com/posting-api/job-board/{token} | 19 | 2 | 100% | Public job board API. |
 | Teamtailor | submit | - | normal | yes | https://*.teamtailor.com | 0 | 0 | n/a | Manual discovery. Submit the original posting URL. |
 | Workable | submit | - | normal | yes | https://apply.workable.com | 0 | 0 | n/a | Manual discovery. Submit the original posting URL. |
 | Personio | submit | - | normal | yes | https://*.personio.de | 0 | 0 | n/a | Manual discovery. Submit the original posting URL. |
@@ -67,7 +67,7 @@ Access legend: `api` = public JSON endpoint used by the pipeline; `html` = publi
 
 | Source | Access | Adapter | Priority | Enabled | URL | Candidates | New | Valid rate | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LinkedIn Jobs | html | linkedin-guest | high | yes | https://ie.linkedin.com/jobs | 925 | 32 | 30% | Guest job search API and public job pages. Default sweep source. Use low volume. |
+| LinkedIn Jobs | html | linkedin-guest | high | yes | https://ie.linkedin.com/jobs | 1060 | 34 | 28% | Guest job search API and public job pages. Default sweep source. Use low volume. |
 | Indeed Ireland | submit | - | high | yes | https://ie.indeed.com | 0 | 0 | n/a | Discovery in manual sweeps. Submit the original employer or ATS URL. |
 | IrishJobs.ie | blocked | - | high | yes | https://www.irishjobs.ie | 0 | 0 | n/a | HTTP 403 to automated requests in the pilot. Manual sweep and submit the original URL. |
 | Jobs.ie | blocked | - | normal | yes | https://www.jobs.ie | 0 | 0 | n/a | Returned a JavaScript shell in the pilot. Manual sweep and submit the original URL. |

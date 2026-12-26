@@ -8,38 +8,38 @@ Status: `active` = every cycle; `priority` = every cycle, high value; `low_prior
 
 | ID | Adapter or engine | Query | Status | Runs | Found | Valid | Duplicates | False positives | New | Entry accuracy | Tech relevance | Precision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| linkedin-graduate-software | linkedin-guest | graduate software engineer | active | 9 | 35 | 13 | 8 | 17 | 10 | 14% | 91% | 37% |
-| linkedin-new-grad-software | linkedin-guest | new grad software engineer | active | 9 | 36 | 12 | 31 | 4 | 1 | 8% | 97% | 33% |
-| linkedin-junior-developer | linkedin-guest | junior developer | low_priority | 8 | 28 | 10 | 28 | 0 | 0 | 7% | 89% | 36% |
-| linkedin-junior-software | linkedin-guest | junior software engineer | low_priority | 8 | 29 | 10 | 29 | 0 | 0 | 3% | 93% | 34% |
-| linkedin-software-intern | linkedin-guest | software engineer intern | priority | 9 | 19 | 11 | 10 | 2 | 7 | 89% | 68% | 58% |
-| linkedin-graduate-data-analyst | linkedin-guest | graduate data analyst | active | 8 | 36 | 5 | 14 | 20 | 2 | 11% | 36% | 14% |
-| linkedin-graduate-data-engineer | linkedin-guest | graduate data engineer | active | 8 | 35 | 8 | 29 | 4 | 2 | 14% | 77% | 23% |
-| linkedin-junior-data-analyst | linkedin-guest | junior data analyst | low_priority | 8 | 38 | 5 | 32 | 6 | 0 | 21% | 32% | 13% |
-| linkedin-graduate-devops | linkedin-guest | graduate devops engineer | low_priority | 8 | 26 | 11 | 25 | 1 | 0 | 8% | 96% | 42% |
-| linkedin-junior-cloud | linkedin-guest | junior cloud engineer | active | 8 | 25 | 12 | 25 | 0 | 0 | 8% | 96% | 48% |
-| linkedin-graduate-cyber | linkedin-guest | graduate cybersecurity analyst | active | 8 | 19 | 8 | 11 | 7 | 1 | 0% | 89% | 42% |
-| linkedin-junior-security | linkedin-guest | junior security engineer | low_priority | 8 | 25 | 6 | 21 | 4 | 0 | 0% | 92% | 24% |
-| linkedin-graduate-qa | linkedin-guest | graduate qa engineer | low_priority | 8 | 30 | 6 | 20 | 10 | 0 | 13% | 73% | 20% |
-| linkedin-junior-test | linkedin-guest | junior test engineer | low_priority | 8 | 33 | 6 | 23 | 10 | 0 | 27% | 61% | 18% |
-| linkedin-graduate-ai | linkedin-guest | graduate ai engineer | active | 8 | 30 | 10 | 26 | 3 | 1 | 20% | 87% | 33% |
-| linkedin-junior-ml | linkedin-guest | junior machine learning engineer | low_priority | 8 | 27 | 8 | 25 | 2 | 0 | 22% | 89% | 30% |
-| linkedin-associate-software | linkedin-guest | associate software engineer | low_priority | 8 | 29 | 9 | 29 | 0 | 0 | 3% | 97% | 31% |
-| linkedin-associate-data | linkedin-guest | associate data engineer | low_priority | 8 | 30 | 4 | 29 | 1 | 0 | 7% | 67% | 13% |
-| linkedin-software-engineer-i | linkedin-guest | software engineer I | low_priority | 8 | 30 | 9 | 30 | 0 | 0 | 3% | 97% | 30% |
-| linkedin-graduate-fullstack | linkedin-guest | graduate full stack developer | low_priority | 8 | 19 | 3 | 19 | 0 | 0 | 0% | 100% | 16% |
-| linkedin-junior-backend | linkedin-guest | junior backend developer | low_priority | 8 | 21 | 8 | 21 | 0 | 0 | 10% | 95% | 38% |
-| linkedin-junior-frontend | linkedin-guest | junior frontend developer | low_priority | 8 | 14 | 1 | 11 | 3 | 0 | 0% | 100% | 7% |
-| linkedin-graduate-tech-support | linkedin-guest | graduate technical support | active | 8 | 31 | 5 | 19 | 11 | 1 | 16% | 23% | 16% |
-| linkedin-junior-it-support | linkedin-guest | junior IT support | low_priority | 8 | 27 | 8 | 24 | 1 | 2 | 15% | 48% | 30% |
-| linkedin-graduate-sysadmin | linkedin-guest | graduate systems administrator | active | 8 | 37 | 17 | 36 | 0 | 1 | 19% | 65% | 46% |
-| linkedin-graduate-embedded | linkedin-guest | graduate embedded software engineer | active | 8 | 18 | 5 | 14 | 3 | 1 | 6% | 94% | 28% |
-| linkedin-graduate-fintech | linkedin-guest | graduate fintech software | low_priority | 8 | 33 | 6 | 23 | 10 | 0 | 3% | 94% | 18% |
-| linkedin-associate-solutions | linkedin-guest | associate solutions engineer | active | 8 | 35 | 14 | 25 | 7 | 3 | 11% | 83% | 40% |
-| linkedin-trainee-developer | linkedin-guest | trainee software developer | low_priority | 8 | 30 | 10 | 30 | 0 | 0 | 13% | 83% | 33% |
-| linkedin-early-career | linkedin-guest | early career software engineer | low_priority | 8 | 32 | 11 | 32 | 0 | 0 | 6% | 91% | 34% |
-| linkedin-university-graduate | linkedin-guest | university graduate software | low_priority | 8 | 32 | 11 | 32 | 0 | 0 | 6% | 88% | 34% |
-| linkedin-graduate-programme | linkedin-guest | technology graduate programme | low_priority | 8 | 36 | 11 | 28 | 8 | 0 | 42% | 39% | 31% |
+| linkedin-graduate-software | linkedin-guest | graduate software engineer | active | 10 | 40 | 15 | 9 | 20 | 11 | 15% | 90% | 38% |
+| linkedin-new-grad-software | linkedin-guest | new grad software engineer | active | 10 | 41 | 13 | 36 | 4 | 1 | 10% | 95% | 32% |
+| linkedin-junior-developer | linkedin-guest | junior developer | low_priority | 9 | 33 | 11 | 33 | 0 | 0 | 9% | 88% | 33% |
+| linkedin-junior-software | linkedin-guest | junior software engineer | low_priority | 9 | 34 | 12 | 34 | 0 | 0 | 6% | 91% | 35% |
+| linkedin-software-intern | linkedin-guest | software engineer intern | priority | 10 | 20 | 11 | 11 | 2 | 7 | 90% | 65% | 55% |
+| linkedin-graduate-data-analyst | linkedin-guest | graduate data analyst | active | 9 | 41 | 5 | 15 | 24 | 2 | 15% | 32% | 12% |
+| linkedin-graduate-data-engineer | linkedin-guest | graduate data engineer | active | 9 | 39 | 8 | 33 | 4 | 2 | 15% | 74% | 21% |
+| linkedin-junior-data-analyst | linkedin-guest | junior data analyst | low_priority | 9 | 43 | 5 | 37 | 6 | 0 | 23% | 30% | 12% |
+| linkedin-graduate-devops | linkedin-guest | graduate devops engineer | low_priority | 9 | 30 | 11 | 27 | 3 | 0 | 10% | 90% | 37% |
+| linkedin-junior-cloud | linkedin-guest | junior cloud engineer | active | 9 | 29 | 12 | 28 | 1 | 0 | 10% | 93% | 41% |
+| linkedin-graduate-cyber | linkedin-guest | graduate cybersecurity analyst | active | 9 | 23 | 8 | 14 | 8 | 1 | 4% | 78% | 35% |
+| linkedin-junior-security | linkedin-guest | junior security engineer | low_priority | 9 | 30 | 6 | 24 | 6 | 0 | 3% | 87% | 20% |
+| linkedin-graduate-qa | linkedin-guest | graduate qa engineer | low_priority | 9 | 35 | 7 | 22 | 13 | 0 | 14% | 66% | 20% |
+| linkedin-junior-test | linkedin-guest | junior test engineer | low_priority | 9 | 37 | 7 | 27 | 10 | 0 | 27% | 59% | 19% |
+| linkedin-graduate-ai | linkedin-guest | graduate ai engineer | active | 9 | 35 | 11 | 31 | 3 | 1 | 20% | 86% | 31% |
+| linkedin-junior-ml | linkedin-guest | junior machine learning engineer | low_priority | 9 | 30 | 8 | 28 | 2 | 0 | 23% | 87% | 27% |
+| linkedin-associate-software | linkedin-guest | associate software engineer | low_priority | 9 | 34 | 10 | 34 | 0 | 0 | 6% | 94% | 29% |
+| linkedin-associate-data | linkedin-guest | associate data engineer | low_priority | 9 | 33 | 4 | 32 | 1 | 0 | 9% | 64% | 12% |
+| linkedin-software-engineer-i | linkedin-guest | software engineer I | low_priority | 9 | 35 | 10 | 35 | 0 | 0 | 6% | 94% | 29% |
+| linkedin-graduate-fullstack | linkedin-guest | graduate full stack developer | low_priority | 9 | 23 | 4 | 23 | 0 | 0 | 4% | 96% | 17% |
+| linkedin-junior-backend | linkedin-guest | junior backend developer | low_priority | 9 | 24 | 9 | 24 | 0 | 0 | 12% | 92% | 38% |
+| linkedin-junior-frontend | linkedin-guest | junior frontend developer | low_priority | 9 | 15 | 1 | 12 | 3 | 0 | 7% | 93% | 7% |
+| linkedin-graduate-tech-support | linkedin-guest | graduate technical support | active | 9 | 36 | 6 | 23 | 12 | 1 | 17% | 25% | 17% |
+| linkedin-junior-it-support | linkedin-guest | junior IT support | low_priority | 9 | 29 | 8 | 26 | 1 | 2 | 17% | 48% | 28% |
+| linkedin-graduate-sysadmin | linkedin-guest | graduate systems administrator | active | 9 | 42 | 18 | 41 | 0 | 1 | 19% | 62% | 43% |
+| linkedin-graduate-embedded | linkedin-guest | graduate embedded software engineer | active | 9 | 22 | 7 | 17 | 3 | 2 | 9% | 86% | 32% |
+| linkedin-graduate-fintech | linkedin-guest | graduate fintech software | low_priority | 9 | 38 | 6 | 26 | 12 | 0 | 5% | 92% | 16% |
+| linkedin-associate-solutions | linkedin-guest | associate solutions engineer | active | 9 | 40 | 15 | 30 | 7 | 3 | 10% | 82% | 38% |
+| linkedin-trainee-developer | linkedin-guest | trainee software developer | low_priority | 9 | 34 | 11 | 34 | 0 | 0 | 15% | 82% | 32% |
+| linkedin-early-career | linkedin-guest | early career software engineer | low_priority | 9 | 37 | 12 | 37 | 0 | 0 | 8% | 89% | 32% |
+| linkedin-university-graduate | linkedin-guest | university graduate software | low_priority | 9 | 37 | 13 | 37 | 0 | 0 | 8% | 86% | 35% |
+| linkedin-graduate-programme | linkedin-guest | technology graduate programme | low_priority | 9 | 41 | 12 | 32 | 9 | 0 | 39% | 39% | 29% |
 
 ## Reddit discovery
 

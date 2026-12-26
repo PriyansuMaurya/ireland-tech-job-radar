@@ -149,6 +149,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | BAM UK & Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | BNY | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Bentley Systems | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Bio-Techne | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Blacknight | Hosting and domains | 3 | - | no | https://www.blacknight.com/careers | Carlow | seed | 2026-12-24 |
 | Bloomberg | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Broadridge | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
@@ -156,7 +157,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | CSC | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Camunda | discovered employer | 3 | - | no |  | Galway | LinkedIn | 2026-12-24 |
 | Canonical | discovered employer | 3 | greenhouse | yes | https://canonical.com/careers | Remote EMEA | LinkedIn | 2026-12-24 |
-| Cognizant | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Cognizant | discovered employer | 3 | - | no |  | Cork, Limerick | LinkedIn | 2026-12-24 |
 | Cpl | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | CrowdStrike | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Currys plc | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
@@ -165,9 +166,11 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | EPRI | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | Ecolyptus | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Ekco | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Fin | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Fluke Corporation | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Foxit | discovered employer | 3 | lever | yes | https://jobs.lever.co/foxitsoftware | Dublin | Lever | 2026-12-24 |
 | GRUNDFOS | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Getinge | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Glanua | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Grant Thornton Ireland | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Honeywell Technologies | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-25 |
@@ -180,10 +183,12 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | JPMorganChase | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Johnson Controls | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
 | KLA | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
+| Keelings | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Kirby Group Engineering | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Kroll | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Logitech | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | MEG Support Tools | Healthcare software | 3 | - | no | https://www.megsupporttools.com/careers | Dublin | seed | 2026-12-24 |
+| MUFG Investor Services | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Marsh | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | McKesson | discovered employer | 3 | - | no |  | Cork | LinkedIn | 2026-12-24 |
 | Morgan McKinley | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
@@ -201,6 +206,8 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Ponsse | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Quora | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | Realta | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
+| Ryanair - Europe's Favourite Airline | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
+| SACYR | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | SEI | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | SLB | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | South East Energy Agency | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
@@ -213,6 +220,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | Telnyx | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-24 |
 | The Clorox Company | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-25 |
 | TikTok | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
+| Toast | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-26 |
 | Tower Research Capital | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Turner & Townsend | discovered employer | 3 | - | no |  |  | LinkedIn | 2026-12-25 |
 | Two Wombats | discovered employer | 3 | - | no |  | Dublin | LinkedIn | 2026-12-24 |
@@ -225,7 +233,7 @@ Living employer registry. Tier 1 is a large global technology, fintech or cloud 
 | eBay | discovered employer | 3 | workday | no | https://careers.ebayinc.com | Dublin | LinkedIn | 2026-12-24 |
 | mthree | Graduate training and placement | 3 | greenhouse | yes | https://job-boards.greenhouse.io/mthreerecruitingportal | Dublin | Greenhouse | 2026-12-24 |
 
-Total employers: 220. Verified ATS boards: 29.
+Total employers: 228. Verified ATS boards: 29.
 
 ## Discovery log
 
@@ -324,3 +332,11 @@ Total employers: 220. Verified ATS boards: 29.
 | 2026-12-26 | Arcadis | LinkedIn | unknown |
 | 2026-12-26 | Ingersoll Rand Compressor Systems & Services | LinkedIn | unknown |
 | 2026-12-26 | Ecolyptus | LinkedIn | unknown |
+| 2026-12-26 | Ryanair - Europe's Favourite Airline | LinkedIn | unknown |
+| 2026-12-26 | Bio-Techne | LinkedIn | unknown |
+| 2026-12-26 | MUFG Investor Services | LinkedIn | unknown |
+| 2026-12-26 | Toast | LinkedIn | unknown |
+| 2026-12-26 | Fin | LinkedIn | unknown |
+| 2026-12-26 | Keelings | LinkedIn | unknown |
+| 2026-12-26 | SACYR | LinkedIn | unknown |
+| 2026-12-26 | Getinge | LinkedIn | unknown |

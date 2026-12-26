@@ -16,14 +16,14 @@ Pre is an Irish MSc Financial Technology graduate (University of Galway, Decembe
 
 | Metric | Value |
 | --- | --- |
-| Last cycle | 2026-12-26T04:55:27Z |
+| Last cycle | 2026-12-26T11:33:15Z |
 | Journal date | 2026-12-26 |
-| Verified unique jobs (new to this repo) | 45 |
+| Verified unique jobs (new to this repo) | 47 |
 | Strong open jobs | 8 |
-| Rejected false positives | 138 |
-| Candidate attempts | 1094 |
+| Rejected false positives | 159 |
+| Candidate attempts | 1249 |
 | Seed roles loaded | 353 |
-| Runs logged | 22 |
+| Runs logged | 24 |
 
 ## Commands
 
