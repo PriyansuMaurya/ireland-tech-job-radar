@@ -39,10 +39,15 @@ jobs:
         run: python3 radar.py watch --all --no-commit
       - name: Regenerate journal and daily report
         run: python3 radar.py journal --no-commit
-      - name: Commit journal and data
+      - name: Commit journal and data (once a day at 19 UTC)
         run: |
           git config user.name "Job Radar"
           git config user.email "actions@users.noreply.github.com"
+          # Sweeps still run every hour, but only the 19 UTC run pushes, so the repo gets one commit a day.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" != "19" ]; then
+            echo "Hourly run, no commit until 19 UTC"
+            exit 0
+          fi
           git add -A
           if git diff --cached --quiet; then
             echo "No changes"
